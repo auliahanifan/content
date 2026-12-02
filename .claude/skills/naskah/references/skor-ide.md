@@ -25,6 +25,8 @@ Mengukur berapa banyak orang yang sudah peduli dengan topik ini sebelum Aul memb
 
 **Keramaian sosmed (0-15).** Dari post pemicu (thread, tweet, Reddit) yang benar-benar dibuka:
 - ≥1.000 like/upvote atau ≥200 balasan = 15; ≥200 like atau ≥50 balasan = 10; ada keramaian kecil = 5; tidak ada pemicu sosmed = 0.
+- Bila pemicunya video (TikTok, Reels): ≥500 rb views = 15; ≥100 rb views = 10. Video pemicu itu juga dihitung sebagai Video serupa.
+- Angka pemicu yang tidak tercatat di baris (Kenapa bisa viral, Sudut Aul, Alasan) dinilai 0 dan ditulis "angka pemicu tidak tercatat". Jangan menebak. Karena itu, `/ide-konten` wajib menulis angka keramaian pemicu di kolom Kenapa bisa viral.
 
 **Pertanyaan nyata (0-10).** Orang yang benar-benar bertanya atau meminta topik ini, di komentar akun Aul (ditempel pengguna) atau di balasan post pemicu:
 - ≥3 orang = 10; 1-2 orang = 6; tidak ada = 0. Jangan mengarang pertanyaan.
