@@ -1,48 +1,76 @@
-# Skor ide (0-100 per elemen, total tertimbang)
+# Skor peluang tembus (0-100)
 
-Dipakai oleh `/ide-konten` (skor tahap ide), `/naskah` (skor tahap naskah), dan `/belajar` (kalibrasi). Disepakati dengan Aul, 14 Nov 2026.
+Dipakai oleh `/ide-konten` (skor tahap ide), `/naskah` (skor Hook tahap naskah), dan `/belajar` (kalibrasi). Dirombak bersama Aul, 2 Des 2026, menggantikan rubrik 14 Nov.
+
+## Kenapa dirombak
+Skor lama (Hook 35, Kedalaman 30, Potensi 20, Produksi 15) berkorelasi **terbalik** dengan views IG: Spearman Total -0,61 (n=8). Kedalaman -0,59, Produksi -0,60, Hook rubrik -0,44. Contohnya TH-099 dapat skor terendah (65) tapi tembus 46x median, sedangkan TH-118 berlabel prioritas (80) cuma dapat 0,45x. Masalahnya: skor lama menilai mutu tulisan dan kesiapan fakta (verifikasi dihitung tiga kali), bukan minat penonton. Skornya juga menumpuk di 65-80 sehingga tidak bisa membedakan ide.
 
 ## Prinsip
-- **Gerbang lama tetap menggugurkan.** Ide yang gagal tiga uji kedalaman, syarat produksi, atau gerbang hook tidak dinilai (tetap `arsip`). Skor hanya mengurutkan ide yang lolos.
-- **Total = 0,35 Hook + 0,30 Kedalaman + 0,20 Potensi + 0,15 Produksi.** Bulatkan ke bilangan bulat.
-- **Pita total:** ≥80 prioritas, 65-79 layak, <65 tinjau ulang. Pita hanya label; tidak menggugurkan.
-- **Patokan kalibrasi:** rasio views Instagram terhadap median 15 post sebelumnya (tab Performa, kolom Rasio), `tembus` ≥3. TikTok tidak dipakai (pola berlawanan dengan IG, data tipis).
-- **Label "belum terkalibrasi"** tetap tertera di kolom Tahap sampai ada 20 post IG yang cocok ke ide. Tiap `/belajar` menghitung korelasi peringkat (Spearman) skor Total dengan Rasio, dan melaporkan n. Bobot hanya diubah dengan persetujuan Aul.
-- Skor diberi alasan singkat per elemen. Aul boleh menimpa angka langsung di sheet; penimpaan Aul tidak ditimpa balik oleh Claude.
+- **Skor hanya menebak satu hal:** peluang rasio views IG ≥3x median 15 post sebelumnya (`tembus` di tab Performa). Mutu dan kebenaran isi diurus gerbang, bukan skor.
+- **Gerbang tetap menggugurkan dan tidak ikut skor:** tiga uji kedalaman, syarat produksi, dan bukti padahal (`tab-talking-head.md`). Status verifikasi fakta diurus `/challenge` dan `/naskah`, tidak mengurangi skor.
+- **Total = Minat (45) + Hook (30) + Segmen (15) + Kesegaran (10).** Semua butir memakai ambang angka di bawah. Jangan memberi nilai tengah karena ragu; pilih tingkat yang buktinya ada.
+- **Produksi bukan bagian skor.** Ditulis sebagai label terpisah (kolom AA) supaya Aul yang menimbang peluang lawan beban kerja.
+- **Pita total:** ≥70 prioritas, 45-69 layak, <45 tinjau ulang. Pita hanya label dan tidak menggugurkan.
+- **Label `belum terkalibrasi`** tetap tertera di kolom Tahap sampai ada 20 post IG yang dinilai **sebelum** tayang. Tiap `/belajar` menghitung Spearman Total dan tiap elemen terhadap Rasio, lalu melaporkan n. Bobot hanya diubah dengan persetujuan Aul. TikTok tidak dipakai untuk kalibrasi.
+- **Nilai retro tidak dipakai untuk kalibrasi.** Ide yang dinilai setelah videonya tayang ditandai `retro` di kolom Tahap, karena penilainya sudah tahu hasilnya.
+- Tiap elemen diberi alasan singkat beserta bukti angkanya. Aul boleh menimpa angka langsung di sheet; penimpaan Aul tidak ditimpa balik oleh Claude.
 
-## Kedalaman (5 sub-uji x 20; nilai 0, 5, 10, 15, 20)
-1. **Orang pintar pun percaya anggapannya.** 20: ada bukti nyata (komentar, thread, survei) bahwa orang pintar memegangnya. 10: masuk akal tapi tanpa bukti. 0: hanya dipegang orang yang malas berpikir.
-2. **Terus kenapa.** 20: tindakan spesifik yang langsung dipakai (aturan satu kalimat, langkah, pengaturan). 10: keputusan umum. 0: informasi saja.
-3. **Ohh relevan.** 20: perilaku AI terbukti atau trade-off tersembunyi dengan angka. 10: salah satunya tanpa angka. 0: tidak ada.
-4. **Bukti padahal.** 20: sumber primer terbuka, ≤14 hari, atau studi ≤6 bulan. 15: primer lebih lama tapi masih berlaku. 10: sekunder terverifikasi. 5: ada tanda `(belum diverifikasi)`. 0: opini.
-5. **Mekanisme "kenapa".** 20: dijelaskan dan ada analogi aman. 10: disebut tanpa penjelasan. 0: tidak ada.
+## Minat topik (0-45)
+Mengukur berapa banyak orang yang sudah peduli dengan topik ini sebelum Aul membuatnya.
 
-## Hook (0-100)
-**Tahap ide: rubrik 100 poin** (dinilai dari satu hook di kolom Hook):
-| Butir | Poin |
-|---|---|
-| Kalimat pertama ≤7 kata = 15; 8-9 kata = 10; >9 kata = 0 | 15 |
-| Taruhan atau untung dan benda penonton sudah ada dalam 4 kata pertama (15, 8, 0) | 15 |
-| Uji scroll: dari kalimat pertama saja jelas penonton dapat atau terhindar dari apa (15, 8, 0) | 15 |
-| Milik penonton: menyebut benda, kebiasaan, atau anggapan dengan "Anda" (15, 8, 0) | 15 |
-| Tanpa pemanasan ("Coba tebak", "Jadi gini", "Tahukah Anda"): 10, 5, 0 | 10 |
-| Berdasar fakta, tanpa klaim absolut: 10, 5, 0 | 10 |
-| Bisa digambar di detik 0-3: 10, 5, 0 | 10 |
-| Segmen jelas (siapa yang kena): 10, 5, 0 | 10 |
+**Video serupa tembus (0-20).** Cari 1-2 kata kunci topik di TikTok lewat instan.ai (`/v1/tiktok/search/keyword`, `region=ID`, `date_posted=last-3-months`, `trim=true`). Simpan hasilnya ke file, jangan dibaca ke konteks.
+- **Hanya hitung video yang relevan:** membahas tool, fitur, atau masalah yang sama dengan ide. Nilai dari caption. Video affiliate, tutorial generik "AI tools gratis", atau topik lain yang kebetulan cocok kata kuncinya **tidak dihitung**. (Pelajaran 2 Des: pencarian "AI balas komentar pelanggan" menghasilkan video affiliate 911 rb views yang tidak ada hubungannya dengan TH-174.)
+- Views video relevan tertinggi: ≥500 rb = 20; ≥100 rb = 15; ≥20 rb = 8; di bawah itu atau tidak ada yang relevan = 0.
+- Tulis di Alasan: views tertinggi, kata kunci, dan satu link video relevan.
 
-**Tahap naskah:** 50% rubrik ditambah 50% uji buta. Uji buta per persona: BERHENTI di putaran 1 = 100, putaran 2 = 60, SCROLL = 0. Rata-rata persona Owner dan Pemula AI (bobot sama). Bila uji buta asli tidak tersedia, skor dari label Potensi ditandai `proksi`: Tertinggi 100, Tinggi 85, Tinggi (pemula/umum) 75, Sedang (owner) 50, Rendah 0.
+**Keramaian sosmed (0-15).** Dari post pemicu (thread, tweet, Reddit) yang benar-benar dibuka:
+- ≥1.000 like/upvote atau ≥200 balasan = 15; ≥200 like atau ≥50 balasan = 10; ada keramaian kecil = 5; tidak ada pemicu sosmed = 0.
 
-## Produksi (0-100)
-- **Waktu kerja Aul** (35): ≤15 menit 35; ≤45 menit 25; ≤90 menit 15; lebih dari itu 5 (butuh hasil tes panjang = CORE, bukan ide cepat).
-- **Barang bawa pulang** (25): prompt atau template lengkap di caption 25; langkah bernomor 20; aturan satu kalimat 15; tidak ada 0.
-- **Kelayakan penonton** (20): bisa dengan akun gratis 20; paket disebut jelas 15; paket mahal atau region khusus 5.
-- **Kesiapan fakta** (20): terverifikasi sampai praktik atau sudah tayang 20; hanya dokumentasi (lolos challenge) 12; ada tanda `(belum diverifikasi)` 4.
+**Pertanyaan nyata (0-10).** Orang yang benar-benar bertanya atau meminta topik ini, di komentar akun Aul (ditempel pengguna) atau di balasan post pemicu:
+- ≥3 orang = 10; 1-2 orang = 6; tidak ada = 0. Jangan mengarang pertanyaan.
 
-## Potensi (0-100)
-- **Audiens brand: owner dan pemula AI** (40): seri Bukan Sulap, Garapan Weekend, Nitip, Mas = 40; Katanya Nyatanya dan Sing Murah Wae = 30; AI Umum = 15.
-- **Kesegaran** (30): dihitung ulang dari Tanggal pemicu terhadap hari penilaian. ≤7 hari 30; ≤14 hari 25; Evergreen 20; Basi 0.
-- **Dorongan sosial** (30): ada Peminta nyata atau voting episode 30. Bila tidak ada, hitung elemen STEPPS yang **kuat** (`stepps.md`; Social Currency, Triggers, Emotion, Public, Stories; Practical Value tidak dihitung karena sudah di Produksi): 3 elemen atau lebih 20; 2 elemen 15; 1 atau tidak ada 5. Tulis elemennya di Alasan Skor, contoh `STEPPS: S,T,E`.
+**Potongan jenuh (0 sampai -10).** Bila ada ≥5 video relevan berbahasa Indonesia dengan ≥20 rb views dalam 30 hari terakhir **dan** sudut ide tidak berbeda dari video-video itu: -10. Bila sudutnya jelas berbeda (sebutkan bedanya di Alasan): tanpa potongan. (Pelajaran TH-118: topik "limit Claude" punya video relevan 634 rb views, tapi versi Aul hanya 0,45x median.)
+
+Minat minimal 0.
+
+## Hook (0-30)
+Dinilai dengan **membandingkan hook ide dengan bank hook tembus**, bukan dari jumlah kata.
+
+**Bank hook tembus:**
+1. Hook tayang di tab Performa (Instagram) dengan Rasio ≥3. Per 2 Des 2026: TH-098 ("Lagi ramai 'bikin video animasi pakai Claude gratisan'."), TH-099 v3 ("Dua-duanya gratis. Satu berhenti gratis di orang keempat."), TH-099 v2 (hook "sama aja... kecuali di empat kasus", menurut Catatan Performa), TH-071 (kalimat caption "Sejak 7 Oktober 2026, paket Claude Max dan Team menyertakan kredit API...", masih `dugaan`). Hook tayang di Performa diambil dari caption; bila ucapan videonya berbeda, pakai ucapan videonya.
+2. Kalimat pembuka video relevan berviews tertinggi dari cek Video serupa di batch yang sama.
+
+Bukti bahwa hook menentukan: TH-099 diposting dua kali dengan isi hampir sama. Hook "Dua-duanya gratis. Satu berhenti gratis di orang keempat" dapat 16.076 views; versi satunya 983.
+
+**Butir:**
+- **Pola sama dengan hook tembus (0-12).** 12: mekanismenya sama dengan hook tembus milik Aul (sebut ID-nya), misalnya pilihan dua tool yang dikenal, "gratis" dengan syarat tersembunyi, atau sesuatu yang lagi ramai lalu dibongkar. 8: sama dengan hook video serupa yang tembus (sebut link-nya). 0: tidak ada padanannya.
+- **Benda yang dikenal di kalimat pertama (0-8).** 8: nama tool, fitur, atau benda yang sudah dipakai atau dicari penonton (Claude, ChatGPT, CapCut, WhatsApp, limit, gratis). 4: kategori umum ("AI", "chatbot"). 0: istilah yang belum dikenal penonton.
+- **Celah penasaran (0-10).** 10: hook memancing pertanyaan yang baru terjawab di tengah video ("satu berhenti gratis di orang keempat": yang mana, kenapa?). 5: ada janji manfaat tapi jawabannya bisa ditebak. 0: hook sudah berisi jawabannya atau hanya mengumumkan fakta ("Sejak 6 Oktober, X tersedia untuk...").
+
+**Tahap naskah** (diperbarui `/naskah` setelah uji buta): Hook = 50% skor Hook tahap ide di atas (dinilai ulang dari hook utama yang terpilih) + 50% hasil uji buta yang diskalakan ke 30 (rata-rata persona Owner dan Pemula AI: BERHENTI putaran 1 = 30, putaran 2 = 18, SCROLL = 0). Bila uji buta asli tidak ada, pakai label Potensi tab Naskah dan tandai `proksi`: Tertinggi 30, Tinggi 25, Tinggi (pemula) 25, Sedang (owner) 12, Rendah 0.
+
+## Segmen (0-15)
+Data Performa Okt-Nov 2026: ide untuk pemula (TH-098, TH-099) tembus, ide khusus owner (TH-095, TH-118, TH-174) rendah.
+- Pemula AI atau umum (siapa pun yang memakai tool AI) = 15.
+- Campuran: pemula bisa memakai, tapi contohnya soal usaha = 8.
+- Khusus owner atau tim (chatbot toko, operasional, rekrutmen) = 3.
+
+Segmen tidak menggugurkan ide owner; owner tetap audiens brand. Skor hanya mencatat bahwa peluang tembusnya lebih kecil.
+
+## Kesegaran (0-10)
+Dihitung ulang dari Tanggal pemicu terhadap hari penilaian: ≤3 hari = 10; ≤7 hari = 7; ≤14 hari = 4; Evergreen = 2; Basi = 0.
+
+## Label produksi (kolom AA, di luar skor)
+- `cepat`: ≤15 menit kerja Aul, akun gratis atau paket yang umum, fakta sudah dari sumber primer.
+- `sedang`: ≤45 menit, perlu rekam layar beberapa langkah, atau butuh paket berbayar yang disebut jelas.
+- `berat`: lebih dari 45 menit, banyak rekaman, butuh paket mahal atau region khusus, atau butuh hasil tes (cenderung ide CORE).
 
 ## Kolom di tab Talking Head
-S Skor Kedalaman, T Skor Hook, U Skor Potensi, V Skor Produksi, W Skor Total, X Tahap Skor (`ide` atau `naskah`, ditambah `belum terkalibrasi` dan `proksi` bila berlaku), Y Skor Diperbarui (`YYYY-MM-DD`), Z Alasan Skor (satu kalimat per elemen).
-Ide berstatus `arsip` tidak dinilai. Kolom S sampai Z ikut dipindah oleh `/arsip` (jumlah kolom sumber dan arsip harus sama).
+S Skor Minat, T Skor Hook, U Skor Segmen, V Skor Kesegaran, W Skor Total, X Tahap Skor (`ide`, `naskah`, atau `retro`, ditambah `belum terkalibrasi` dan `proksi` bila berlaku), Y Skor Diperbarui (`YYYY-MM-DD`), Z Alasan Skor, AA Produksi (`cepat`/`sedang`/`berat`).
+
+Alasan Skor memakai format tetap supaya bisa dibaca `/belajar`:
+`Minat: serupa <views> (<kata kunci>, <link>), sosmed <angka>, tanya <n>, jenuh <0/-10>. Hook: pola <ID/link/->, benda <8/4/0>, celah <10/5/0>. Segmen: <pemula/campuran/owner>. Segar: <n> hari. STEPPS: <elemen kuat>.`
+
+STEPPS tetap dicatat untuk analisis share dan simpan di `/belajar`, tapi tidak lagi menambah skor.
+
+Ide berstatus `arsip` tidak dinilai. Kolom S sampai AA ikut dipindah oleh `/arsip` (jumlah kolom sumber dan arsip harus sama). Baris yang dinilai dengan rubrik lama (sebelum 2 Des 2026) tidak dipakai untuk kalibrasi.

@@ -17,9 +17,9 @@ Aturan `aulia-brand` tetap menang. Terutama aturan wajib 5: tidak memakai tekana
 
 ## Cara pakai per tahap
 
-**`/ide-konten` (saringan):** untuk tiap ide yang lolos kedalaman, tulis elemen STEPPS yang **kuat** (bukan sekadar ada). Practical Value tidak dihitung di sini karena sudah masuk skor Produksi. Elemen yang dihitung: Social Currency, Triggers, Emotion, Public, Stories. Catat di Alasan Skor, contoh: `STEPPS: S,T,E`.
+**`/ide-konten` (saringan):** untuk tiap ide yang lolos kedalaman, tulis elemen STEPPS yang **kuat** (bukan sekadar ada). Elemen yang dicatat: Social Currency, Triggers, Emotion, Public, Stories (Practical Value sudah tercermin di barang bawa pulang). Catat di Alasan Skor, contoh: `STEPPS: S,T,E`.
 
-**Skor Potensi, butir Dorongan sosial (30)** di `skor-ide.md` memakai hitungan ini.
+Sejak 2 Des 2026 STEPPS **tidak menambah skor** peluang tembus di `skor-ide.md`. Catatannya dipakai sebagai pembanding saat dua ide sama kuat dan untuk analisis share/simpan di `/belajar`.
 
 **`/naskah` (tulis):** sebelum menulis, pilih satu elemen utama selain Practical Value dan pastikan ada wujudnya di naskah: kalimat yang membuat penonton ingin meneruskan ke orang tertentu ("kirim ke admin toko Anda"), pemicu harian yang disebut, atau momen kagum di bagian "kenapa". Jangan memaksakan keenamnya dalam satu video.
 
