@@ -9,7 +9,7 @@ import {A, bigCard, cardSkin, FONT_HEAD, K, SHADOW} from './theme';
  * Ilustrasi vektor beranimasi untuk panggung kanvas. Tiap ilustrasi digerakkan oleh `steps` (indeks kata):
  * tahap ke-n mulai saat kata steps[n] diucapkan. Semua digambar dengan kode (SVG/CSS), tanpa aset.
  */
-export type IllusName = 'flipbook' | 'recipe-code' | 'render' | 'skill-folder' | 'tiers' | 'screenrec' | 'doors' | 'recipe-kitchen' | 'mold' | 'snap' | 'effort-dial';
+export type IllusName = 'flipbook' | 'recipe-code' | 'render' | 'skill-folder' | 'tiers' | 'screenrec' | 'doors' | 'recipe-kitchen' | 'mold' | 'snap' | 'effort-dial' | 'toc';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
@@ -562,7 +562,58 @@ const EffortDial: React.FC<{steps?: number[]; start: number; labels?: string[]}>
   );
 };
 
-export const ILLUS_W: Record<IllusName, number> = {flipbook: 600, 'recipe-code': 620, render: 640, 'skill-folder': 600, tiers: 940, screenrec: 340, doors: 940, 'recipe-kitchen': 600, mold: 600, snap: 600, 'effort-dial': 600};
+
+/* ---------- toc: daftar skill seperti daftar isi; permintaan masuk, entri yang cocok menyala, babnya terbuka ---------- */
+// labels: [entri1, entri2, entri3, permintaan, judul bab]; steps: 0 daftar muncul · 1 permintaan masuk + entri cocok menyala · 2 bab terbuka
+const Toc: React.FC<{steps?: number[]; start: number; labels?: string[]}> = ({steps, start, labels}) => {
+  const frame = useCurrentFrame();
+  const at = useSteps(steps, start);
+  const L = labels ?? ['balas-chat · balas chat pelanggan', 'bikin-caption · caption jualan', 'rekap-order · rekap pesanan WA', 'Tolong balas chat ini', 'balas-chat / SKILL.md'];
+  const entries = L.slice(0, 3);
+  const ask = useSpringAt(at(1));
+  const open = useSpringAt(at(2));
+  const hit = 0; // entri pertama yang cocok
+  return (
+    <div style={{position: 'relative', width: 600, height: 560, fontFamily: FONT_BODY}}>
+      {/* buku daftar isi */}
+      <div style={{...cardSkin, position: 'absolute', left: 20, top: 20, width: 560, borderRadius: 18, padding: '22px 26px', transform: `translateX(${-open * 30}px) scale(${1 - open * 0.08})`, transformOrigin: 'left top'}}>
+        <div style={{fontFamily: FONT_HEAD, fontSize: 32, fontWeight: 800, color: K.ink, marginBottom: 12}}>Daftar isi skill</div>
+        {entries.map((e, i) => {
+          const p = useSpringAtToc(at(0) + i * 5);
+          const lit = i === hit ? ask : 0;
+          const [nm, ds] = e.split(' · ');
+          return (
+            <div key={e} style={{display: 'flex', alignItems: 'baseline', gap: 10, padding: '10px 12px', borderRadius: 12, marginBottom: 6, opacity: Math.min(1, p * 1.5) * (1 - (i !== hit ? ask * 0.45 : 0)), transform: `translateY(${(1 - p) * 20}px)`, background: lit > 0.05 ? `rgba(251,235,194,${lit})` : 'transparent', border: `3px solid ${lit > 0.5 ? A() : 'transparent'}`}}>
+              <span style={{fontSize: 30, fontWeight: 800, color: K.ink}}>{nm}</span>
+              <span style={{flex: 1, borderBottom: `3px dotted ${K.line}`, transform: 'translateY(-6px)'}} />
+              <span style={{fontSize: 24, color: K.soft}}>{ds}</span>
+            </div>
+          );
+        })}
+        <div style={{fontSize: 22, color: K.soft, marginTop: 6}}>Claude cuma membaca nama + deskripsi</div>
+      </div>
+      {/* permintaan masuk */}
+      <div style={{position: 'absolute', right: 20, top: 300, opacity: ask, transform: `translateY(${(1 - ask) * 30}px) scale(${0.9 + ask * 0.1})`, background: A(), color: '#fff', fontSize: 28, fontWeight: 800, padding: '14px 22px', borderRadius: '22px 22px 4px 22px', boxShadow: SHADOW, display: open > 0.1 ? 'none' : 'block'}}>
+        “{L[3]}”
+      </div>
+      {/* bab yang dibuka */}
+      <div style={{...cardSkin, position: 'absolute', left: 130, top: 170, width: 450, borderRadius: 18, padding: '20px 24px', opacity: open, transform: `translateY(${(1 - open) * 60}px) rotate(${(1 - open) * 4}deg)`, background: K.sunSoft}}>
+        <div style={{display: 'flex', alignItems: 'center', gap: 10, marginBottom: 12}}>
+          <VIcon name="file" size={44} color={K.sun} />
+          <span style={{fontSize: 26, fontWeight: 800, color: K.ink}}>{L[4]}</span>
+        </div>
+        {[0.95, 0.8, 0.9, 0.6].map((w, i) => {
+          const p = interpolate(frame, [at(2) + 8 + i * 5, at(2) + 16 + i * 5], [0, 1], clamp);
+          return <div key={i} style={{height: 14, width: `${w * 100 * p}%`, background: K.ink, opacity: 0.35, borderRadius: 7, marginBottom: 14}} />;
+        })}
+        <div style={{fontSize: 22, color: K.soft}}>isi baru dibuka saat cocok</div>
+      </div>
+    </div>
+  );
+};
+const useSpringAtToc = (start: number) => useSpringAt(start);
+
+export const ILLUS_W: Record<IllusName, number> = {flipbook: 600, 'recipe-code': 620, render: 640, 'skill-folder': 600, tiers: 940, screenrec: 340, doors: 940, 'recipe-kitchen': 600, mold: 600, snap: 600, 'effort-dial': 600, toc: 600};
 
 export const Illus: React.FC<{name: IllusName; steps?: number[]; start: number; labels?: string[]}> = ({name, steps, start, labels}) => {
   switch (name) {
@@ -586,6 +637,8 @@ export const Illus: React.FC<{name: IllusName; steps?: number[]; start: number; 
       return <Mold steps={steps} start={start} labels={labels} />;
     case 'effort-dial':
       return <EffortDial steps={steps} start={start} labels={labels} />;
+    case 'toc':
+      return <Toc steps={steps} start={start} labels={labels} />;
     case 'snap':
       return <Snap steps={steps} start={start} labels={labels} />;
   }
