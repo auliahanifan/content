@@ -14,6 +14,14 @@
 - **Lisensi:** kode OmniVoice Apache 2.0, **bobot model CC-BY-NC (non-komersial)**. Untuk konten yang menjual jasa/produk, putuskan dulu atau ganti mesin.
 - Ucapan: tulis angka sebagai kata; kata asing (Claude, effort, API) tes dengar. Ejaan tampilan diatur di caption/headline (`captionFix`/`captionMerge`), bukan lewat teks TTS.
 
+## Alternatif: Gemini-TTS (`scripts/tts-gemini.sh`, sejak 3 Des 2026)
+
+Hanya bila pengguna memintanya. Keluarannya sama dengan `tts-omni.sh` (`final.mp3`, `words.json`, `final.paras.json`), jadi storyboard tidak berubah.
+- **Perintah:** `TEMPO=1.18 PY=<python dengan faster-whisper> scripts/tts-gemini.sh tts/final.txt tts/final`. Kredensial dari `GOOGLE_ADC_JSON_B64` (ADC authorized_user); kunci API saja ditolak untuk model Gemini-TTS.
+- **Suara default `Zubenelgenubi`:** paling mirip contoh suara Aulia dari 16 suara pria Gemini (uji 3 Des 2026, ECAPA speechbrain: 0,45; Alnilam 0,42; Puck 0,39; dua potongan rekaman Aulia sendiri 0,84; nada 150 Hz vs Aulia 160 Hz). Semua suara bawaan Gemini masih jauh dari suara Aulia.
+- **Tempo:** Gemini lebih lambat (±2,4 kata/dtk dengan instruksi gaya santai) dan berubah-ubah antar panggilan. Cek kata/dtk di keluaran; bila di bawah 2,6, percepat `final.mp3` dengan `atempo` dan bagi timestamp `words.json` dengan faktor yang sama (TH-181: 1,08).
+- **Gaya:** env `STYLE` (default: engineer Jogja menjelaskan ke teman, santai, hangat, tidak seperti penyiar). Cache per paragraf di `tts/.gemini-cache/` (di-gitignore).
+
 ## Cadangan: ElevenLabs (`scripts/tts.sh`)
 
 Hanya bila pengguna memintanya. Kunci `ELEVENLABS_API_KEY`, `ELEVENLABS_AULIA_RAHMAN_VOICEID` dari environment atau `.env` (Mac); jangan dicetak/dikomit.

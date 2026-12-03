@@ -87,6 +87,7 @@ Semua punya `at` (muncul; default awal panel), `out` (memudar), `dimAt` (redup 3
 | `screenrec` | 0: mulai merekam (REC) | - | rekam layar HP |
 | `mold` | tiap tahap: cetakan menekan lalu satu video baru masuk tumpukan (satu tahap per label) | nama tiap hasil (default Video 1-3) | satu template dipakai berulang: isi beda, gaya sama |
 | `snap` | 0: playhead digeser · 1: kamera menjepret, foto keluar · 2: playhead geser sedikit lagi | 0: label waktu (default "detik 3"), 1: label sesudah geser (default "detik 3,03") | video di-pause lalu dipotret per frame |
+| `toc` | 0: daftar isi skill muncul · 1: permintaan masuk, entri yang cocok menyala · 2: bab (SKILL.md) terbuka | 0-2: tiga entri `nama · deskripsi`, 3: kalimat permintaan, 4: judul bab | daftar isi buku panduan: Claude membaca nama + deskripsi dulu, isinya dibuka saat cocok (skill, progressive disclosure) |
 Tambah ilustrasi baru di `remotion/src/kanvas/Illus.tsx` (+ `ILLUS_W` lebar aslinya) dan tabel ini.
 
 ### Ikon vektor
