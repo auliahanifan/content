@@ -37,3 +37,4 @@ dates/*/*/rekam/*.mov
 # lingkungan suara OmniVoice (setup-voice.sh) dan cache per paragraf
 .venv-voice/
 **/tts/.omni-cache/
+.gemini-cache/
