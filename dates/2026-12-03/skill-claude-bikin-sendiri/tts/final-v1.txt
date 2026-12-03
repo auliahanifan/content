@@ -1,0 +1,17 @@
+Anda nggak usah beli skill Claude. Bikinnya gratis, saya tunjukkan. Prompt-nya di caption.
+
+Skill itu sebenarnya cuma folder. Isinya satu file teks bernama SKILL titik em de. Di atasnya ada nama dan deskripsi singkat, lalu instruksi. Kadang ditambah script.
+
+Kenapa cukup teks? Claude awalnya cuma membaca nama dan deskripsi tiap skill. Isinya baru dibuka kalau permintaan Anda cocok. Mirip catatan serah terima buat karyawan baru: dibaca pas tugasnya datang.
+
+Jadi yang bikin skill berharga bukan filenya. Tapi cara kerja Anda di dalamnya. Dan itu nggak bisa dibeli dari orang lain.
+
+Nah, cara bikinnya gampang. Anthropic sendiri bilang, nggak perlu prompt khusus. Kerjakan satu tugas bareng Claude, misalnya balas chat pelanggan. Lalu minta Claude jadikan cara kerja barusan skill, dalam file zip. Unduh, terus unggah di menu Customize, Skills.
+
+Bisa di paket Free, asal fitur bikin file di pengaturan Capabilities menyala.
+
+Satu lagi. Anthropic menyarankan pakai skill buatan sendiri, atau dari Anthropic. Skill dari orang lain bisa membawa script, jadi buka dulu isinya.
+
+Beli skill orang, atau bikin sendiri dari cara kerja Anda? Kalau sama-sama beres... Sing Murah Wae.
+
+Mau contoh skill balas chat pelanggan, atau skill bikin caption? Tulis di komentar.

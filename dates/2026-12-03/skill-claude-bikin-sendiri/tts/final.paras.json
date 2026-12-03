@@ -1,0 +1,42 @@
+[
+ {
+  "text": "Anda nggak usah beli skill Claude. Skill yang dijual orang itu, kebanyakan bisa Anda bikin sendiri. Di paket Free pun bisa. Kalimat permintaannya saya taruh di caption.",
+  "start": 0.0,
+  "end": 7.549
+ },
+ {
+  "text": "Skill itu cara kerja yang disimpan, supaya Claude nggak mulai dari nol. Wujudnya folder, intinya satu file teks bernama SKILL titik em de: nama, deskripsi, lalu instruksi.",
+  "start": 7.808,
+  "end": 21.282
+ },
+ {
+  "text": "Kenapa kebanyakan skill cukup teks? Karena yang membacanya Claude, dan Claude paham instruksi biasa. Di awal, Claude cuma melihat nama dan deskripsi tiap skill. Isinya baru dibuka kalau permintaan Anda cocok dengan deskripsinya. Mirip daftar isi buku panduan: lihat daftar isinya dulu, baru buka bab yang pas.",
+  "start": 21.542,
+  "end": 35.914
+ },
+ {
+  "text": "Nah, bagian yang sering dilewatkan. Anthropic sendiri bilang, nggak perlu trik khusus. Kerjakan satu tugas bareng Claude, misalnya balas chat pelanggan. Lalu minta Claude menjadikannya skill, dalam file zip. Unduh, terus unggah di menu Customize, Skills. Hasil pertama bisa meleset, tinggal minta Claude memperbaikinya.",
+  "start": 36.173,
+  "end": 52.429
+ },
+ {
+  "text": "Syaratnya, fitur bikin file di pengaturan Capabilities menyala.",
+  "start": 52.688,
+  "end": 55.394
+ },
+ {
+  "text": "Skill dari orang lain? Anthropic menyarankan pakai buatan sendiri atau dari Anthropic. Skill orang bisa membawa script, atau instruksi yang melenceng dari tujuannya. Jadi buka dulu isinya, termasuk scriptnya.",
+  "start": 55.654,
+  "end": 65.91
+ },
+ {
+  "text": "Intinya sama-sama folder skill. Kalau beli, Anda bayar, dan cara kerjanya belum tentu cocok. Kalau bikin sendiri, ongkosnya satu sesi kerja bareng Claude, plus sedikit waktu buat menguji. Kalau sama-sama beres... Sing Murah Wae.",
+  "start": 66.169,
+  "end": 79.031
+ },
+ {
+  "text": "Mau contoh skill balas chat pelanggan, atau skill bikin caption? Tulis di komentar.",
+  "start": 79.29,
+  "end": 83.784
+ }
+]

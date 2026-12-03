@@ -1,17 +1,15 @@
-Anda nggak usah beli skill Claude. Bikinnya gratis, saya tunjukkan. Prompt-nya di caption.
+Anda nggak usah beli skill Claude. Skill yang dijual orang itu, kebanyakan bisa Anda bikin sendiri. Di paket Free pun bisa. Kalimat permintaannya saya taruh di caption.
 
-Skill itu sebenarnya cuma folder. Isinya satu file teks bernama SKILL titik em de. Di atasnya ada nama dan deskripsi singkat, lalu instruksi. Kadang ditambah script.
+Skill itu cara kerja yang disimpan, supaya Claude nggak mulai dari nol. Wujudnya folder, intinya satu file teks bernama SKILL titik em de: nama, deskripsi, lalu instruksi.
 
-Kenapa cukup teks? Claude awalnya cuma membaca nama dan deskripsi tiap skill. Isinya baru dibuka kalau permintaan Anda cocok. Mirip catatan serah terima buat karyawan baru: dibaca pas tugasnya datang.
+Kenapa kebanyakan skill cukup teks? Karena yang membacanya Claude, dan Claude paham instruksi biasa. Di awal, Claude cuma melihat nama dan deskripsi tiap skill. Isinya baru dibuka kalau permintaan Anda cocok dengan deskripsinya. Mirip daftar isi buku panduan: lihat daftar isinya dulu, baru buka bab yang pas.
 
-Jadi yang bikin skill berharga bukan filenya. Tapi cara kerja Anda di dalamnya. Dan itu nggak bisa dibeli dari orang lain.
+Nah, bagian yang sering dilewatkan. Anthropic sendiri bilang, nggak perlu trik khusus. Kerjakan satu tugas bareng Claude, misalnya balas chat pelanggan. Lalu minta Claude menjadikannya skill, dalam file zip. Unduh, terus unggah di menu Customize, Skills. Hasil pertama bisa meleset, tinggal minta Claude memperbaikinya.
 
-Nah, cara bikinnya gampang. Anthropic sendiri bilang, nggak perlu prompt khusus. Kerjakan satu tugas bareng Claude, misalnya balas chat pelanggan. Lalu minta Claude jadikan cara kerja barusan skill, dalam file zip. Unduh, terus unggah di menu Customize, Skills.
+Syaratnya, fitur bikin file di pengaturan Capabilities menyala.
 
-Bisa di paket Free, asal fitur bikin file di pengaturan Capabilities menyala.
+Skill dari orang lain? Anthropic menyarankan pakai buatan sendiri atau dari Anthropic. Skill orang bisa membawa script, atau instruksi yang melenceng dari tujuannya. Jadi buka dulu isinya, termasuk scriptnya.
 
-Satu lagi. Anthropic menyarankan pakai skill buatan sendiri, atau dari Anthropic. Skill dari orang lain bisa membawa script, jadi buka dulu isinya.
-
-Beli skill orang, atau bikin sendiri dari cara kerja Anda? Kalau sama-sama beres... Sing Murah Wae.
+Intinya sama-sama folder skill. Kalau beli, Anda bayar, dan cara kerjanya belum tentu cocok. Kalau bikin sendiri, ongkosnya satu sesi kerja bareng Claude, plus sedikit waktu buat menguji. Kalau sama-sama beres... Sing Murah Wae.
 
 Mau contoh skill balas chat pelanggan, atau skill bikin caption? Tulis di komentar.
