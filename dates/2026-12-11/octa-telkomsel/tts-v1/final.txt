@@ -1,0 +1,15 @@
+Beli AI pakai pulsa Telkomsel, tanpa langganan. Tapi ini bukan aplikasi chat.
+
+Namanya OCTA. Paket token Rp100.000, Rp250.000, atau Rp500.000, sekali bayar, dan tokennya tidak kedaluwarsa. Bisa dibayar pulsa lewat MyTelkomsel, untuk nomor Telkomsel aktif.
+
+Isinya akses ke 69 model AI, termasuk dari OpenAI, Google, dan Anthropic. Tapi halaman OCTA sendiri menulis: hanya akses API, tanpa aplikasi chat.
+
+Nah, API key itu kunci akses yang Anda buat sendiri di OCTA. Anggap saja kunci rumah. Tanpa rumahnya, kuncinya tidak membuka apa-apa. Rumahnya adalah alat yang menerima API key, misalnya aplikasi chat buatan pihak lain, otomasi, atau chatbot toko.
+
+Pemakaiannya dihitung per token, tarifnya beda tiap model, dan bisa berubah. Token habis, permintaan ditolak sampai Anda beli lagi.
+
+Jadi pekerjaan yang sama bisa beres lewat langganan, atau lewat token. Bedanya cara pakai dan cara bayar. Mau aplikasi siap pakai, langganan. Mau AI di dalam alat Anda dan bayar sesuai pakai, token OCTA.
+
+Hitung dulu tagihan AI Anda bulan lalu, baru pilih. Kalau sama-sama beres... Sing Murah Wae.
+
+Ingat, OCTA bukan aplikasi chat. Anda memakai AI berapa kali sebulan, dan lewat aplikasi apa? Tulis di komentar.

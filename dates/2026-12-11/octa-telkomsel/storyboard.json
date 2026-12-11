@@ -1,0 +1,456 @@
+{
+ "style": "kanvas",
+ "series": "sing-murah-wae",
+ "topic": "Sing Murah Wae · OCTA",
+ "tail": 1.5,
+ "keywords": [
+  9
+ ],
+ "seriesLine": {
+  "from": 162,
+  "to": 164
+ },
+ "hook": {
+  "until": 12,
+  "items": [
+   {
+    "kind": "card",
+    "tag": "TOKEN AI PAKAI PULSA",
+    "title": "Aplikasi chat?",
+    "value": "Ya",
+    "swap": {
+     "at": 9,
+     "value": "Bukan",
+     "tone": "warn"
+    },
+    "w": 620
+   }
+  ]
+ },
+ "punch": [
+  9,
+  47,
+  62,
+  100,
+  162,
+  170
+ ],
+ "lines": [
+  {
+   "from": 0,
+   "split": 4,
+   "key": [
+    9
+   ]
+  },
+  {
+   "from": 12,
+   "split": 12,
+   "to": 13,
+   "key": [
+    13
+   ]
+  },
+  {
+   "from": 14,
+   "split": 14,
+   "to": 19
+  },
+  {
+   "from": 20,
+   "split": 20,
+   "to": 25
+  },
+  {
+   "from": 26,
+   "split": 28,
+   "to": 30
+  },
+  {
+   "from": 31,
+   "split": 32,
+   "to": 34
+  },
+  {
+   "from": 35,
+   "split": 36,
+   "to": 40
+  },
+  {
+   "from": 41,
+   "split": 41,
+   "to": 46
+  },
+  {
+   "from": 47,
+   "split": 52,
+   "to": 57,
+   "key": [
+    52
+   ]
+  },
+  {
+   "from": 58,
+   "split": 63,
+   "to": 69
+  },
+  {
+   "from": 70,
+   "split": 73,
+   "to": 73
+  },
+  {
+   "from": 74,
+   "split": 76,
+   "to": 79
+  },
+  {
+   "from": 80,
+   "split": 82,
+   "to": 86
+  },
+  {
+   "from": 87,
+   "split": 88,
+   "to": 96
+  },
+  {
+   "from": 97,
+   "split": 101,
+   "to": 107
+  },
+  {
+   "from": 108,
+   "split": 110,
+   "to": 115
+  },
+  {
+   "from": 116,
+   "split": 120,
+   "to": 126
+  },
+  {
+   "from": 127,
+   "split": 127,
+   "to": 132
+  },
+  {
+   "from": 133,
+   "split": 137,
+   "to": 137
+  },
+  {
+   "from": 138,
+   "split": 145,
+   "to": 149
+  },
+  {
+   "from": 150,
+   "split": 152,
+   "to": 158
+  },
+  {
+   "from": 159,
+   "split": 160,
+   "to": 164
+  },
+  {
+   "from": 165,
+   "split": 166,
+   "to": 169
+  },
+  {
+   "from": 170,
+   "split": 173,
+   "to": 179
+  },
+  {
+   "from": 180,
+   "split": 180,
+   "to": 182
+  }
+ ],
+ "panels": [
+  {
+   "at": 12,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "OCTA · TELKOMSEL",
+     "title": "Token AI",
+     "text": "dibayar pulsa",
+     "tone": "accent",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 14,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Paket OCTA Token",
+     "items": [
+      {
+       "at": 16,
+       "text": "Rp100.000",
+       "doneAt": 16
+      },
+      {
+       "at": 17,
+       "text": "Rp250.000",
+       "doneAt": 17
+      },
+      {
+       "at": 19,
+       "text": "Rp500.000",
+       "doneAt": 19
+      },
+      {
+       "at": 20,
+       "text": "Sekali bayar, tanpa langganan",
+       "doneAt": 21
+      },
+      {
+       "at": 23,
+       "text": "Token tidak kedaluwarsa",
+       "doneAt": 25
+      }
+     ],
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 26,
+   "char": "right",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "BAYAR",
+     "title": "Pulsa lewat MyTelkomsel",
+     "text": "untuk nomor Telkomsel aktif",
+     "tone": "good",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 35,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "big",
+     "text": "69",
+     "sub": "model AI",
+     "subAt": 39,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "at": 47,
+   "char": "right",
+   "pose": "stop",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "KATA HALAMAN OCTA",
+     "title": "Hanya akses API",
+     "text": "tidak ada aplikasi chat",
+     "tone": "warn",
+     "stamp": {
+      "at": 55,
+      "text": "TANPA CHAT",
+      "tone": "bad"
+     },
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 58,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "flow",
+     "items": [
+      {
+       "at": 59,
+       "emoji": "🔑",
+       "label": "API key",
+       "tone": "accent"
+      },
+      {
+       "at": 75,
+       "emoji": "🏠",
+       "label": "alat penerima key",
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 80,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Rumah untuk key",
+     "items": [
+      {
+       "at": 88,
+       "text": "Aplikasi chat buatan pihak lain",
+       "doneAt": 92
+      },
+      {
+       "at": 93,
+       "text": "Otomasi",
+       "doneAt": 93
+      },
+      {
+       "at": 95,
+       "text": "Chatbot toko",
+       "doneAt": 96
+      }
+     ],
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 97,
+   "char": "right",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "TARIF",
+     "title": "Per token, beda tiap model",
+     "text": "bisa berubah",
+     "tone": "warn",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 108,
+   "char": "left",
+   "pose": "stop",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "warning",
+      "color": "bad"
+     },
+     "tag": "TOKEN HABIS",
+     "title": "Permintaan ditolak",
+     "text": "sampai Anda beli lagi",
+     "tone": "bad",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 116,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "row",
+     "items": [
+      {
+       "kind": "card",
+       "at": 122,
+       "tag": "LANGGANAN",
+       "title": "Aplikasi siap pakai",
+       "tone": "sky",
+       "w": 420
+      },
+      {
+       "kind": "card",
+       "at": 125,
+       "tag": "TOKEN OCTA",
+       "title": "AI di dalam alat Anda",
+       "text": "bayar sesuai pakai",
+       "tone": "accent",
+       "w": 420
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 133,
+   "char": "left",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "ATURAN",
+     "title": "Siap pakai: langganan",
+     "text": "Di dalam alat: token OCTA",
+     "tone": "accent",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 150,
+   "char": "right",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "clock",
+      "color": "accent"
+     },
+     "tag": "LANGKAH",
+     "title": "Cek tagihan AI bulan lalu",
+     "text": "baru pilih",
+     "tone": "good",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 165,
+   "char": "left",
+   "pose": "stop",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "INGAT",
+     "title": "OCTA bukan aplikasi chat",
+     "tone": "warn",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 170,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "ui",
+     "ui": "comments",
+     "meta": "Komentar",
+     "button": "Saya pakai AI ... kali, lewat ...",
+     "buttonAt": 180
+    }
+   ]
+  }
+ ]
+}

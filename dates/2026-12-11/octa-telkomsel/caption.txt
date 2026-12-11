@@ -1,0 +1,13 @@
+Beli AI pakai pulsa Telkomsel, tanpa langganan. Tapi ini bukan aplikasi chat.
+
+OCTA dari Telkomsel (dicek 11 Des 2026):
+- Paket token Rp100.000, Rp250.000, Rp500.000, sekali bayar, token tidak kedaluwarsa
+- Bayar lewat MyTelkomsel (pulsa, tagihan Halo, QRIS, e-wallet), nomor Telkomsel aktif, usia 18 tahun ke atas
+- 69 model AI, hanya akses API (Anda membuat API key), tanpa aplikasi chat dari OCTA
+- Pemakaian dihitung per token (input dan output), tarif beda tiap model dan bisa berubah
+
+Aturan memilih: mau aplikasi siap pakai, pilih langganan. Mau AI di dalam alat Anda (otomasi, chatbot toko, aplikasi pihak lain) dan bayar sesuai pakai, pilih token OCTA. Biayanya belum saya bandingkan, jadi hitung dulu tagihan AI Anda bulan lalu.
+
+Anda memakai AI berapa kali sebulan, dan lewat aplikasi apa? Tulis di komentar.
+
+#RumitJadiJelas #SingMurahWae
