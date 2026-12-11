@@ -44,14 +44,15 @@ Dari minimal 5 pola, maksimal 3 per pola. Minimal 5 kandidat dari pola 1-6. Sert
 
 1. **Hadiah atau tindakan di 12 kata pertama.** Penonton tahu apa yang dibawa pulang atau apa yang harus dilakukan. "Menarik" saja tidak cukup.
 2. **Kalimat pertama maksimal 9 kata**, terucap dalam 3 detik. Angka, benda, atau hadiah muncul di 4 kata pertama.
-3. **Milik penonton.** Ada "Anda", benda, atau kebiasaan penonton. Nama produk baru (mis. Claude Duet) boleh, tapi hanya bila disambung ke apa yang dilakukannya untuk penonton di kalimat yang sama.
-4. **Tidak ada pemanasan**: "Coba tebak", "Pernah nggak", "Jadi gini", "Halo", "Di video ini", "Tahukah Anda".
-5. **Tidak tergolong yang dilarang** di tahap 2.
-6. **Benar.** Setiap klaim ada di lembar fakta; "bisa" untuk kemungkinan. Hook tidak boleh menjanjikan lebih dari isi (aset yang dijanjikan harus tertulis lengkap di caption atau naskah). Janji "gratis" harus berlaku tanpa tanda bintang.
-7. **Dibayar cepat.** Janji hook terbayar dalam sekitar 40 kata pertama.
-8. **Bisa digambar** di detik 0-3 (sketsa tahap 3).
-9. **Uji salah paham.** Tulis satu kalimat tebakan isi video dari hook saja. Bila beda dari isi naskah, gugur.
-10. **Kalimat 2 tidak boleh mengulang kalimat 1**, dan tidak boleh berupa pemanasan.
+3. **Jangkar dikenal.** Kalimat pertama memuat nama yang sudah ada di kepala penonton (ChatGPT, Claude, prompt, Reels, limit, kelas mahal), bukan hanya nama produk baru. Produk yang baru rilis boleh muncul setelah jangkar atau di kalimat kedua. Hook yang semua pengujinya menilai "produk asing, tidak jelas untungnya buat saya" gugur.
+4. **Milik penonton.** Ada "Anda", benda, atau kebiasaan penonton. Nama produk baru (mis. Claude Duet) boleh, tapi hanya bila disambung ke apa yang dilakukannya untuk penonton di kalimat yang sama.
+5. **Tidak ada pemanasan**: "Coba tebak", "Pernah nggak", "Jadi gini", "Halo", "Di video ini", "Tahukah Anda".
+6. **Tidak tergolong yang dilarang** di tahap 2.
+7. **Benar.** Setiap klaim ada di lembar fakta; "bisa" untuk kemungkinan. Hook tidak boleh menjanjikan lebih dari isi (aset yang dijanjikan harus tertulis lengkap di caption atau naskah). Janji "gratis" harus berlaku tanpa tanda bintang.
+8. **Dibayar cepat.** Janji hook terbayar dalam sekitar 40 kata pertama.
+9. **Bisa digambar** di detik 0-3 (sketsa tahap 3).
+10. **Uji salah paham.** Tulis satu kalimat tebakan isi video dari hook saja. Bila beda dari isi naskah, gugur.
+11. **Kalimat 2 tidak boleh mengulang kalimat 1**, dan tidak boleh berupa pemanasan.
 
 ## 5. Uji buta yang dikalibrasi
 
@@ -62,6 +63,8 @@ Kirim ke subagent baru (`model: sonnet`), tanpa naskah dan tanpa penilaian Anda,
 - **Owner**: pemilik usaha kecil, scroll sambil menunggu pesanan, peduli uang, pelanggan, waktu.
 
 Minta untuk tiap hook: BERHENTI atau SCROLL, tebakan isi video, alasan satu kalimat; lalu peringkat 1-5 hook teratas.
+
+**Pelajaran dari TH-193 (11 Des 2026):** dua putaran dengan set kalibrasi @hisvill gagal memisahkan menang dari kalah. Putaran 1: Pemula berhenti di 3/6 hook menang tapi 6/6 hook kalah. Putaran 2 (kuota berhenti dibatasi, persona dianggap pengikut akun): Pemula 4/6 vs 3/6, Owner 3/6 vs 3/6. Penguji simulasi terlalu menyukai masalah konkret yang terasa dekat (potong video, label AI, kode OTP) dan tidak bisa menilai sambungan seri atau permintaan. Karena itu: **uji buta hanya boleh dipakai untuk menggugurkan**, yaitu membuang hook yang di-SCROLL oleh semua penguji di semua putaran. Jangan dipakai untuk memilih pemenang. Pemenang dipilih dari gerbang dan data tipe hook di `data-hisvill.md`.
 
 **Aturan sah:** hook menang kalibrasi harus mendapat BERHENTI dari persona yang relevan lebih sering daripada hook kalah. Bila penguji tidak bisa memisahkan menang dari kalah, uji dinyatakan tidak sah: ulangi dengan subagent baru dan instruksi yang lebih ketat, maksimal dua kali. Bila tetap tidak sah, laporkan "uji buta tidak sahih" dan pilih hook lewat gerbang saja; jangan menulis "lolos uji".
 
