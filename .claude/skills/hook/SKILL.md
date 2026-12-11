@@ -1,6 +1,6 @@
 ---
 name: hook
-description: Tulis dan uji hook (3 detik pertama) Reels/TikTok Aulia Rahman dari topik, baris Talking Head, atau naskah. Belajar dari data hook @hisvill (hadiah, permintaan dikabulkan, lanjutan seri, hambatan dihapus menang; pertanyaan umum dan pengumuman fitur kalah). Hasilnya 1 hook utama + 2 cadangan beserta sketsa visual detik 0-3, diuji buta dengan set kalibrasi supaya tidak lolos sia-sia. Gunakan ketika pengguna meminta /hook, bikin hook, hook jelek, perbaiki hook, atau saat /naskah dan /auto-post masuk tahap asah hook.
+description: Tulis dan uji hook (3 detik pertama) Reels/TikTok Aulia Rahman dari topik, baris Talking Head, atau naskah. Belajar dari seluruh 65 reels @hisvill (permintaan dikabulkan, anggapan dibalik dengan celah rasa penasaran, lanjutan seri, hadiah menang; pertanyaan umum, pengumuman fitur, peringatan risiko, dan skenario simulasi kalah). Hasilnya 1 hook utama + 2 cadangan beserta sketsa visual detik 0-3, diuji buta dengan set kalibrasi supaya tidak lolos sia-sia. Gunakan ketika pengguna meminta /hook, bikin hook, hook jelek, perbaiki hook, atau saat /naskah dan /auto-post masuk tahap asah hook.
 ---
 
 # Hook
@@ -18,23 +18,25 @@ Jawab tertulis (tidak disimpan):
 2. **Siapa yang ngerasa "ini saya"?** Sebut segmennya dengan kata mereka (owner paket Team, orang yang baru pakai ChatGPT, admin toko). "Semua orang" berarti tidak ada.
 3. **Sambung ke apa?** Episode sebelumnya, komentar nyata (nama peminta), atau kebiasaan penonton. Hook yang berdiri sendiri harus lebih kuat di hadiahnya.
 
-## 2. Pola hook (urut dari yang terbukti di data)
+## 2. Pola hook (urut dari median play di data @hisvill, semua 65 reels)
 
-1. **Hadiah + jangkar harga.** "Masih beli kelas prompt jutaan? Sini, saya kasih gratis." Harga pasar harus nyata dan bersumber; barang gratisnya harus benar ada di video.
-2. **Permintaan dikabulkan.** "Banyak yang minta cara X. Oke, hari ini saya kasih." Hanya bila ada komentar nyata; sebut peminta bila boleh.
-3. **Lanjutan seri.** "Anda sudah tahu A. Sekarang yang berikutnya: B." Hanya bila A memang sudah tayang.
-4. **Hasil + hambatan dihapus.** "Bikin X sendiri, tanpa harus bisa coding."
-5. **Bukti dulu.** "Ini hasilnya. Begini caranya, gratis." Perlu hasil yang terlihat di layar detik 0-3.
-6. **Kebiasaan penonton + akibat yang sudah dirasakan.** "Prompt Anda cuma satu kalimat? Pantas hasilnya setengah matang."
-7. **Anggapan milik penonton dibalik.** "Kalau Anda pikir ChatGPT itu AI-nya, Anda baru melihat bungkusnya."
-8. **Tenggat + tindakan.** "Sebelum 17 Desember, cek satu pengaturan ini di akun Team Anda." Untuk berita yang menyangkut tanggal nyata. Pola rugi hanya boleh bersumber (aturan 5 di `aulia-brand`: tidak memakai rasa takut sebagai pengganti alasan).
-9. **Perintah fisik atau kontras pendek**, bila punya gambar kuat: "Matikan wifi. Notulen AI ini tetap jalan."
+Median akun 9.726. Empat pola pertama jauh di atasnya; semuanya **menyambung ke sesuatu yang sudah ada di kepala penonton**.
 
-Hook yang **dilarang** karena terbukti sepi: pertanyaan umum tanpa hadiah ("Berapa jam kamu habis...?", "Pernah bingung...?"), pengumuman fitur ("X sekarang bisa Y"), adegan atau suasana tanpa taruhan ("Jumat jam tiga, ...bekerja sendiri"), nama produk asing sebagai kata pertama tanpa penjelasan, kalimat kabur ("Jutaan program gratis ada di satu tempat").
+1. **Permintaan atau tantangan dikabulkan** (median 69.833). "Tutor Gems, Bang? Oke, request kalian saya kabulkan." Bisa juga membacakan komentar nyata: "'Prompt framework-nya dijadikan skill aja.' Oke, tantangan diterima." Hanya bila komentar atau permintaan itu nyata (kolom Peminta atau komentar yang ditempel pengguna).
+2. **Anggapan dibalik atau ada urutan tersembunyi** (64.707). Benda yang sering dilihat penonton + celah: "Pernah lihat daftar nama model AI ini? ... Padahal ada urutan yang bikin Anda langsung tahu mana yang paling kuat. Kecuali satu." Boleh berbentuk pertanyaan, asal membawa hadiah ("langsung tahu") dan teka-teki. Atau: "ChatGPT, Claude, dan Gemini itu baru bungkusnya."
+3. **Lanjutan seri** (55.786). "Kemarin kita bahas A. Sekarang muncul B." Hanya bila A memang sudah tayang. Pasang "Episode N" di layar, bukan di kalimat pertama.
+4. **Hadiah + jangkar harga atau bukti hasil** (36.864; satu 307 rb). "Masih beli kelas prompt jutaan? Sini, saya kasih cara gratisnya." Harga pasar nyata dan bersumber; barang gratisnya benar ada di video. Atau bukti dulu: "Ini hasilnya. Begini caranya, gratis."
+5. **Hasil + hambatan dihapus.** "Bikin skill sendiri di Claude, tanpa harus bisa coding." (18 rb, di atas median)
+6. **Kebiasaan penonton + akibat yang sudah dirasakan.** "Prompt Anda cuma satu kalimat? Pantas hasilnya setengah matang." (79 rb)
+7. **Pertanyaan pedas dari penonton, dijawab jujur**, hanya untuk soal yang menyentuh janji akun (gratis, kenapa, dari mana). "Ada yang DM: kalau semuanya gratis, abangnya dapat income dari mana?" (68 rb). Cerita proses tanpa taruhan: jangan.
+8. **Tenggat + tindakan.** "Sebelum 17 Desember, cek satu pengaturan ini di akun Team Anda." Untuk berita bertanggal. Pola rugi hanya bila bersumber (`aulia-brand` aturan 5: bukan rasa takut sebagai pengganti alasan). Belum teruji di data; perlakukan sebagai hipotesis dan kirim ke uji A/B.
+9. **Perintah fisik atau kontras pendek**, bila punya gambar kuat: "Matikan wifi. Notulen AI ini tetap jalan." Belum teruji di data.
+
+Hook yang **dilarang** karena terbukti di bawah median akun: pertanyaan tentang kebingungan atau kebiasaan tanpa hadiah ("Berapa jam kamu habis...?", "Sering lihat 7B dan bingung artinya?"), pengumuman fitur ("X sekarang bisa Y", median 9,7 rb), peringatan risiko tanpa tindakan ("Kamu kasih AI akses... lalu dia ambil kode OTP"), skenario simulasi di luar niche, adegan atau suasana tanpa taruhan ("Jumat jam tiga, ...bekerja sendiri"), nama produk asing sebagai kata pertama tanpa penjelasan, kalimat kabur ("Jutaan program gratis ada di satu tempat"), dan hook berita bertanggal tanpa hadiah ("Sejak 7 Oktober, paket X menyertakan Y", 200-900 views di akun Aulia).
 
 ## 3. Tulis 12 kandidat
 
-Dari minimal 5 pola, maksimal 3 per pola. Minimal 5 kandidat dari pola 1-5 atau 8. Sertakan hook dari sheet bila ada, supaya ikut diuji. Gaya: kalimat pendek, "Anda", kata sehari-hari, tanpa em dash, tanpa pembuka klise. Tulis tiap kandidat dalam dua bagian:
+Dari minimal 5 pola, maksimal 3 per pola. Minimal 5 kandidat dari pola 1-6. Sertakan hook dari sheet bila ada, supaya ikut diuji. Gaya: kalimat pendek, "Anda", kata sehari-hari, tanpa em dash, tanpa pembuka klise. Tulis tiap kandidat dalam dua bagian:
 - **Ucap**: kalimat pertama + kalimat kedua (kalimat kedua membayar atau mempertajam janji).
 - **Layar**: apa yang terlihat di detik 0-3, satu kalimat. Harus bisa dirender `/video-karakter` mode kanvas: kartu harga dicoret jadi Rp0, hasil jadi di layar, dua kartu A lawan B, benda milik penonton, layar HP asli, tanggal besar.
 
