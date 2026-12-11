@@ -4,7 +4,7 @@
  "topic": "Bukan Sulap · Claude Duet",
  "tail": 1.5,
  "keywords": [
-  4
+  5
  ],
  "captionMerge": [
   {
@@ -18,24 +18,25 @@
   "to": 42
  },
  "hook": {
-  "until": 6,
+  "until": 12,
   "items": [
    {
     "kind": "card",
-    "icon": {
-     "name": "clock",
-     "color": "accent"
+    "tag": "CLAUDE DUET BERTANYA DULU?",
+    "title": "Sebelum bertindak",
+    "value": "Selalu",
+    "swap": {
+     "at": 4,
+     "value": "Tidak selalu",
+     "tone": "warn"
     },
-    "tag": "CLAUDE DUET",
-    "title": "Jumat 15.00",
-    "text": "daftar komitmen minggu ini, tanpa disuruh lagi",
-    "w": 700
+    "w": 620
    }
   ]
  },
  "punch": [
-  4,
-  26,
+  5,
+  10,
   42,
   75,
   102,
@@ -44,30 +45,33 @@
  "lines": [
   {
    "from": 0,
-   "split": 2,
+   "split": 4,
    "key": [
-    4
+    4,
+    5
    ]
   },
   {
-   "from": 7,
-   "split": 10,
-   "to": 17
-  },
-  {
-   "from": 18,
-   "split": 18
-  },
-  {
-   "from": 22,
-   "split": 26,
+   "from": 8,
+   "split": 9,
+   "to": 12,
    "key": [
-    27
+    10
    ]
   },
   {
-   "from": 28,
-   "split": 31,
+   "from": 13,
+   "split": 16,
+   "to": 22
+  },
+  {
+   "from": 23,
+   "split": 23,
+   "to": 26
+  },
+  {
+   "from": 27,
+   "split": 32,
    "to": 35
   },
   {
@@ -134,12 +138,12 @@
    "split": 119
   },
   {
-   "from": 123,
-   "split": 123
+   "from": 122,
+   "split": 122
   },
   {
-   "from": 128,
-   "split": 128
+   "from": 129,
+   "split": 129
   },
   {
    "from": 135,
@@ -199,7 +203,7 @@
  ],
  "panels": [
   {
-   "at": 7,
+   "at": 13,
    "char": "left",
    "pose": "menunjuk",
    "items": [
@@ -209,7 +213,7 @@
      "app": "Claude Duet",
      "items": [
       {
-       "at": 11,
+       "at": 16,
        "text": "Tiap Jumat jam 3 sore, daftar komitmen saya minggu ini",
        "side": "out"
       }
@@ -218,26 +222,7 @@
    ]
   },
   {
-   "at": 22,
-   "char": "left",
-   "pose": "berpikir",
-   "items": [
-    {
-     "kind": "card",
-     "tag": "DUET BERTANYA DULU?",
-     "title": "Sebelum bertindak",
-     "value": "Selalu",
-     "swap": {
-      "at": 26,
-      "value": "Tidak selalu",
-      "tone": "warn"
-     },
-     "w": 560
-    }
-   ]
-  },
-  {
-   "at": 28,
+   "at": 27,
    "char": "none",
    "pose": "menunjuk",
    "items": [
@@ -407,23 +392,23 @@
    "at": 115,
    "char": "right",
    "pose": "menunjuk",
-   "topic": "contoh aturan di Settings",
+   "topic": "dua aturan di Settings",
    "items": [
     {
      "kind": "checklist",
-     "title": "Settings > Rules (contoh)",
+     "title": "Dua aturan (contoh, sesuaikan)",
      "items": [
       {
-       "at": 123,
-       "text": "Boleh jalan sendiri: simpan draf",
-       "doneAt": 127,
-       "tone": "good"
+       "at": 122,
+       "text": "1. Tanya saya dulu sebelum kirim email",
+       "doneAt": 128,
+       "tone": "warn"
       },
       {
        "at": 129,
-       "text": "Tunggu persetujuan: kirim email, bayar",
+       "text": "2. Boleh simpan draf, tanpa bertanya",
        "doneAt": 134,
-       "tone": "warn"
+       "tone": "good"
       }
      ]
     }
