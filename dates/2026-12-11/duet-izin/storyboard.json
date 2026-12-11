@@ -1,0 +1,534 @@
+{
+ "style": "kanvas",
+ "series": "bukan-sulap",
+ "topic": "Bukan Sulap · Claude Duet",
+ "tail": 1.5,
+ "keywords": [
+  4
+ ],
+ "captionMerge": [
+  {
+   "from": 153,
+   "to": 154,
+   "text": "17 Desember,"
+  }
+ ],
+ "seriesLine": {
+  "from": 41,
+  "to": 42
+ },
+ "hook": {
+  "until": 6,
+  "items": [
+   {
+    "kind": "card",
+    "icon": {
+     "name": "clock",
+     "color": "accent"
+    },
+    "tag": "CLAUDE DUET",
+    "title": "Jumat 15.00",
+    "text": "daftar komitmen minggu ini, tanpa disuruh lagi",
+    "w": 700
+   }
+  ]
+ },
+ "punch": [
+  4,
+  26,
+  42,
+  75,
+  102,
+  153
+ ],
+ "lines": [
+  {
+   "from": 0,
+   "split": 2,
+   "key": [
+    4
+   ]
+  },
+  {
+   "from": 7,
+   "split": 10,
+   "to": 17
+  },
+  {
+   "from": 18,
+   "split": 18
+  },
+  {
+   "from": 22,
+   "split": 26,
+   "key": [
+    27
+   ]
+  },
+  {
+   "from": 28,
+   "split": 31,
+   "to": 35
+  },
+  {
+   "from": 36,
+   "split": 36
+  },
+  {
+   "from": 41,
+   "split": 41
+  },
+  {
+   "from": 43,
+   "split": 43
+  },
+  {
+   "from": 46,
+   "split": 46
+  },
+  {
+   "from": 52,
+   "split": 52
+  },
+  {
+   "from": 56,
+   "split": 56
+  },
+  {
+   "from": 63,
+   "split": 66,
+   "to": 73
+  },
+  {
+   "from": 74,
+   "split": 78,
+   "key": [
+    82
+   ]
+  },
+  {
+   "from": 86,
+   "split": 86
+  },
+  {
+   "from": 96,
+   "split": 96
+  },
+  {
+   "from": 102,
+   "split": 102,
+   "key": [
+    102
+   ]
+  },
+  {
+   "from": 105,
+   "split": 105
+  },
+  {
+   "from": 109,
+   "split": 109
+  },
+  {
+   "from": 115,
+   "split": 119
+  },
+  {
+   "from": 123,
+   "split": 123
+  },
+  {
+   "from": 128,
+   "split": 128
+  },
+  {
+   "from": 135,
+   "split": 135
+  },
+  {
+   "from": 142,
+   "split": 142
+  },
+  {
+   "from": 149,
+   "split": 149,
+   "key": [
+    153,
+    154
+   ]
+  },
+  {
+   "from": 155,
+   "split": 155
+  },
+  {
+   "from": 160,
+   "split": 160
+  },
+  {
+   "from": 164,
+   "split": 164,
+   "key": [
+    165
+   ]
+  },
+  {
+   "from": 167,
+   "split": 167
+  },
+  {
+   "from": 170,
+   "split": 170
+  },
+  {
+   "from": 174,
+   "split": 174
+  },
+  {
+   "from": 179,
+   "split": 179
+  },
+  {
+   "from": 187,
+   "split": 187
+  },
+  {
+   "from": 191,
+   "split": 191
+  }
+ ],
+ "panels": [
+  {
+   "at": 7,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "ui",
+     "ui": "chat",
+     "app": "Claude Duet",
+     "items": [
+      {
+       "at": 11,
+       "text": "Tiap Jumat jam 3 sore, daftar komitmen saya minggu ini",
+       "side": "out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 22,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "DUET BERTANYA DULU?",
+     "title": "Sebelum bertindak",
+     "value": "Selalu",
+     "swap": {
+      "at": 26,
+      "value": "Tidak selalu",
+      "tone": "warn"
+     },
+     "w": 560
+    }
+   ]
+  },
+  {
+   "at": 28,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "assets/img/bukti-changelog.png",
+     "source": "claude.com · changelog Claude Duet, 10 Des 2026",
+     "w": 760,
+     "mark": {
+      "at": 37,
+      "rects": [
+       {
+        "x": 61.08,
+        "y": 70.47,
+        "w": 29.78,
+        "h": 6.4
+       },
+       {
+        "x": 8.05,
+        "y": 78.62,
+        "w": 16.5,
+        "h": 6.4
+       }
+      ]
+     },
+     "note": {
+      "at": 40,
+      "text": "tugas terjadwal",
+      "x": 6,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 41,
+   "char": "left",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "chip",
+     "text": "begini mekanismenya",
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "at": 46,
+   "char": "none",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "flow",
+     "items": [
+      {
+       "at": 46,
+       "emoji": "☁️",
+       "label": "komputer cloud Duet",
+       "tone": "sky"
+      },
+      {
+       "at": 68,
+       "emoji": "✉️",
+       "label": "email",
+       "tone": "accent"
+      },
+      {
+       "at": 70,
+       "emoji": "📅",
+       "label": "kalender",
+       "tone": "warn"
+      }
+     ],
+     "op": "→"
+    }
+   ]
+  },
+  {
+   "at": 74,
+   "char": "none",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "row",
+     "gap": 30,
+     "items": [
+      {
+       "kind": "card",
+       "at": 74,
+       "tag": "DULU",
+       "title": "Izin tiap tindakan",
+       "tone": "warn",
+       "w": 460
+      },
+      {
+       "kind": "card",
+       "at": 81,
+       "tag": "SEKARANG (SEBAGIAN)",
+       "title": "Aturan yang Anda tulis",
+       "tone": "good",
+       "w": 460
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 86,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Boleh jalan tanpa bertanya (kata Anthropic)",
+     "items": [
+      {
+       "at": 89,
+       "text": "Simpan draf email",
+       "doneAt": 91
+      },
+      {
+       "at": 92,
+       "text": "Tambah acara tanpa tamu",
+       "doneAt": 95
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 102,
+   "char": "none",
+   "pose": "stop",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "assets/img/bukti-help.png",
+     "source": "support.claude.com · Get started with Claude Duet",
+     "w": 760,
+     "mark": {
+      "at": 103,
+      "rects": [
+       {
+        "x": 47.29,
+        "y": 81.6,
+        "w": 44.35,
+        "h": 5.26
+       },
+       {
+        "x": 3.64,
+        "y": 88.04,
+        "w": 11.67,
+        "h": 5.26
+       }
+      ]
+     },
+     "note": {
+      "at": 107,
+      "text": "pembayaran: tetap ditanya",
+      "x": 6,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 115,
+   "char": "right",
+   "pose": "menunjuk",
+   "topic": "contoh aturan di Settings",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Settings > Rules (contoh)",
+     "items": [
+      {
+       "at": 123,
+       "text": "Boleh jalan sendiri: simpan draf",
+       "doneAt": 127,
+       "tone": "good"
+      },
+      {
+       "at": 129,
+       "text": "Tunggu persetujuan: kirim email, bayar",
+       "doneAt": 134,
+       "tone": "warn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 135,
+   "char": "left",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Paket yang dibutuhkan",
+     "items": [
+      {
+       "at": 137,
+       "text": "Pro",
+       "doneAt": 137
+      },
+      {
+       "at": 138,
+       "text": "Max",
+       "doneAt": 138
+      },
+      {
+       "at": 139,
+       "text": "Ultra",
+       "doneAt": 140
+      },
+      {
+       "at": 141,
+       "text": "Team",
+       "doneAt": 141
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 142,
+   "char": "right",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "OWNER PAKET TEAM",
+     "title": "Duet menyala otomatis",
+     "value": "17 Desember",
+     "tone": "accent",
+     "stamp": {
+      "at": 158,
+      "text": "Keep disabled",
+      "tone": "warn"
+     },
+     "w": 560
+    }
+   ]
+  },
+  {
+   "at": 160,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "warning",
+      "color": "warn"
+     },
+     "tag": "BATAS",
+     "title": "Bisa salah menilai mana yang mendesak",
+     "text": "cek draf sebelum dikirim",
+     "tone": "warn",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 170,
+   "char": "right",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "EPISODE 1 DARI 4",
+     "title": "Claude Duet",
+     "text": "berikutnya: jatah pemakaian paket",
+     "tone": "accent",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 179,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "ui",
+     "ui": "comments",
+     "meta": "Komentar",
+     "button": "Saya serahkan... / saya tahan...",
+     "buttonAt": 187
+    }
+   ]
+  }
+ ]
+}

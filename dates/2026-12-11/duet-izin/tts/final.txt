@@ -1,0 +1,19 @@
+Jumat jam tiga, Claude Duet bekerja sendiri. Contoh resmi Anthropic: Anda minta daftar komitmen minggu ini tiap Jumat, lalu ia jalan sendiri. Apakah ia bertanya dulu? Tidak selalu.
+
+Anthropic menulis, ia dirancang bertanya sebelum tindakan penting, dengan pengecualian seperti tugas terjadwal.
+
+Bukan sulap... Begini cara kerjanya.
+
+Claude Duet, asisten baru dari Anthropic, punya komputer cloud sendiri, jadi tetap bekerja walau aplikasinya Anda tutup. Tiap beberapa jam, ia memeriksa email dan kalender yang Anda sambungkan. Artinya, sebagian izin pindah: dari tiap tindakan, ke aturan yang Anda tulis.
+
+Hal kecil seperti menyimpan draf atau menambah acara tanpa tamu, kata Anthropic, bisa jalan tanpa bertanya. Pembayaran tetap ditanyakan, bahkan di tugas terjadwal, begitu juga tindakan berisiko tinggi lain.
+
+Kalau Anda mau memakainya, tulis aturan di Settings: apa yang boleh jalan sendiri, dan apa yang harus menunggu persetujuan Anda. Butuh paket Pro, Max, Ultra, atau Team.
+
+Owner paket Team di negara yang didukung: Claude Duet menyala otomatis 17 Desember, kecuali Anda memilih Keep disabled.
+
+Ia bisa salah menilai mana yang mendesak, jadi cek drafnya.
+
+Episode 1 dari 4. Berikutnya: jatah pemakaian paket Anda.
+
+Pekerjaan apa yang rela Anda serahkan tanpa ditanya, dan apa yang tidak? Tulis di komentar.
