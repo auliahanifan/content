@@ -14,13 +14,13 @@ Pemakaian: `/auto-post [TH-xxx] [--bank] [--min-skor 45] [--label-ai ya|tidak] [
 - `--label-ai`: default `tidak`, sesuai aturan proyek di `CLAUDE.md`. Lihat bagian "Label AI".
 - `--dry`: jalankan sampai `video.mp4` final dan caption, berhenti sebelum unggah ke Buffer.
 
-Satu proses = satu video. Lama total ±1 jam lebih (ide-konten, challenge, suara OmniVoice ±15x durasi audio di CPU, render). "Saat itu juga" berarti langsung setelah render lolos cek, bukan dalam hitungan detik.
+Satu proses = satu video. Lama total ±1 jam (ide-konten, challenge, suara ElevenLabs hitungan detik, render). "Saat itu juga" berarti langsung setelah render lolos cek, bukan dalam hitungan detik.
 
 ## 0. Cek prasyarat (hentikan bila ada yang kurang)
 Laporkan semua yang kurang sekaligus, jangan lanjut setengah jalan.
 - Buffer: muat dengan ToolSearch "buffer". `get_account` lalu `list_channels`: harus ada **satu** kanal Instagram dan **satu** kanal TikTok yang terhubung. Lebih dari satu per layanan atau tidak ada: berhenti dan minta ID.
 - Shell bisa membaca berkas video dan menjangkau internet (unggah ke Buffer lewat PUT, batas 100 MB).
-- Suara: `.venv-voice/` ada, `.claude/skills/video-faceless/scripts/tts-omni.sh` bisa dijalankan, `model/ggml-large-v3-turbo.bin` dan `whisper-cli` ada (di sesi cloud biasanya tidak ada; jalankan di Mac Aul).
+- Suara: ElevenLabs lewat `.claude/skills/video-faceless/scripts/tts.sh` (bukan OmniVoice, jadi tidak perlu Whisper atau model lokal; bisa jalan di sesi cloud). `ELEVENLABS_API_KEY` harus ada. Klon suara Aulia sudah tidak aktif; suara default **Reza** (`2KPPJrKH5OCdxifqqdZe`, pria Indonesia, lafal istilah teknologi baik), ganti lewat env `ELEVENLABS_VOICE_ID`. Tes 1 kalimat pendek dulu; bila HTTP bukan 200, berhenti dan lapor.
 - `ffmpeg`, `ffprobe`, `node`, `pnpm`, dan dependensi `remotion/`. Ruang disk cukup (cache render ±3,7 GB).
 - Konektor Google Sheets (ToolSearch "google sheets") dan skill `google-workspace` untuk aturan tulis.
 
@@ -49,7 +49,7 @@ Jalankan `naskah` mode naskah penuh untuk ID itu: lembar fakta, asah hook, tulis
 ## 3. Video
 Ikuti `video-karakter` gaya `kanvas`, dalam mode otomatis. Isi dan klaim naskah tidak boleh berubah. Yang diganti dari alur interaktifnya:
 - Wawancara dan semua checkpoint persetujuan dilewati. Seri dari kolom Seri baris; logo seri di `assets/<seri>.svg` harus ada, bila tidak berhenti dan lapor.
-- Tes suara (checkpoint 1) diganti pemeriksaan otomatis: `tts/final.mp3` ada, durasi 45 sampai 120 detik, jumlah kata di `tts/words.json` sama dengan naskah.
+- Suara (langkah TTS) dibuat dengan `scripts/tts.sh tts/final.txt tts/final` lalu `python3 scripts/words.py tts/final.align.json tts/words.json` (lihat `video-faceless/references/suara.md`, bagian ElevenLabs), bukan `tts-omni.sh`. Tes suara (checkpoint 1) diganti pemeriksaan otomatis: `tts/final.mp3` ada, durasi 45 sampai 120 detik, jumlah kata di `tts/words.json` sama dengan naskah.
 - Draf (checkpoint 2) dilewati; langsung render final. Tetap wajib: `pnpm density` exit 0, dan lihat stills (langkah 10 di skill itu) sebelum render.
 - Bukti layar (langkah 7) tetap dipakai untuk klaim faktual bila sumbernya bisa dibuka.
 
@@ -67,7 +67,7 @@ Ambil dari tab Naskah (kolom Caption dan Hook cadangan), bukan menulis ulang.
 
 ## 5. Label AI
 `--label-ai` default `tidak` (aturan `CLAUDE.md`: jangan pasang label AI di posting Instagram lewat Buffer). Skill tidak mengubah aturan itu sendiri.
-Selalu tulis di laporan akhir: label yang dipakai, dan catatan bahwa kebijakan Meta 2 Des 2026 mewajibkan label untuk "realistic-sounding audio" buatan AI, sehingga suara klon Aulia bisa membuat post tidak direkomendasikan ke audiens baru. TikTok punya pengaturan AI-generated sendiri; nilainya mengikuti `--label-ai`. Keputusan tetap di Aul.
+Selalu tulis di laporan akhir: label yang dipakai, dan catatan bahwa kebijakan Meta 2 Des 2026 mewajibkan label untuk "realistic-sounding audio" buatan AI, sehingga suara ElevenLabs bisa membuat post tidak direkomendasikan ke audiens baru. TikTok punya pengaturan AI-generated sendiri; nilainya mengikuti `--label-ai`. Keputusan tetap di Aul.
 
 ## 6. Posting (satu kali, tanpa ulang buta)
 1. Cek dobel: `list_posts` di dua kanal itu untuk 24 jam terakhir. Bila ada post dengan caption yang sama atau video yang sama berstatus `sending`, `sent`, atau `scheduled`, jangan posting; lapor.

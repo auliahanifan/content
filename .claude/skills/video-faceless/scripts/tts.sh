@@ -7,10 +7,12 @@
 set -e; txt=${1:?naskah}; pre=${2:?prefix}
 here=$(cd "$(dirname "$0")" && pwd)
 R=$(git -C "$here" rev-parse --show-toplevel 2>/dev/null || (cd "$here/../../../.." && pwd))
-if [[ -z $ELEVENLABS_API_KEY || -z $ELEVENLABS_AULIA_RAHMAN_VOICEID ]] && [[ -f $R/.env ]]; then
+if [[ -z $ELEVENLABS_API_KEY ]] && [[ -f $R/.env ]]; then
   set -a; . "$R/.env"; set +a; fi
 : "${ELEVENLABS_API_KEY:?ELEVENLABS_API_KEY belum diset (env/secret atau $R/.env)}"
-: "${ELEVENLABS_AULIA_RAHMAN_VOICEID:?ELEVENLABS_AULIA_RAHMAN_VOICEID belum diset}"
+# Klon suara Aulia sudah tidak aktif (langganan berhenti). Default: suara bawaan Reza (Indonesia, tech explainer).
+# Ganti lewat ELEVENLABS_VOICE_ID.
+VOICE=${ELEVENLABS_VOICE_ID:-2KPPJrKH5OCdxifqqdZe}
 python3 - "$txt" > "$pre.req.json" <<'PY'
 import json,sys,os
 e=os.environ
@@ -20,7 +22,7 @@ print(json.dumps({"text":open(sys.argv[1]).read().strip(),"model_id":e.get("MODE
   "style":float(e.get("STYLE","0.2")),"use_speaker_boost":True}}))
 PY
 code=$(curl -s -o "$pre.resp.json" -w "%{http_code}" -X POST \
- "https://api.elevenlabs.io/v1/text-to-speech/$ELEVENLABS_AULIA_RAHMAN_VOICEID/with-timestamps?output_format=mp3_44100_128" \
+ "https://api.elevenlabs.io/v1/text-to-speech/$VOICE/with-timestamps?output_format=mp3_44100_128" \
  -H "xi-api-key: $ELEVENLABS_API_KEY" -H "Content-Type: application/json" -d @"$pre.req.json")
 echo "HTTP $code"
 TEMPO=${TEMPO:-1.1}

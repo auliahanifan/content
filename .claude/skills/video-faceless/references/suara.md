@@ -22,8 +22,12 @@ Hanya bila pengguna memintanya. Keluarannya sama dengan `tts-omni.sh` (`final.mp
 - **Tempo:** Gemini lebih lambat (±2,4 kata/dtk dengan instruksi gaya santai) dan berubah-ubah antar panggilan. Cek kata/dtk di keluaran; bila di bawah 2,6, percepat `final.mp3` dengan `atempo` dan bagi timestamp `words.json` dengan faktor yang sama (TH-181: 1,08).
 - **Gaya:** env `STYLE` (default: engineer Jogja menjelaskan ke teman, santai, hangat, tidak seperti penyiar). Cache per paragraf di `tts/.gemini-cache/` (di-gitignore).
 
-## Cadangan: ElevenLabs (`scripts/tts.sh`)
+## ElevenLabs suara bawaan (`scripts/tts.sh`), dipakai `/auto-post` sejak 11 Des 2026
 
-Hanya bila pengguna memintanya. Kunci `ELEVENLABS_API_KEY`, `ELEVENLABS_AULIA_RAHMAN_VOICEID` dari environment atau `.env` (Mac); jangan dicetak/dikomit.
+Langganan ElevenLabs Aulia berhenti, jadi klon suara Aulia tidak bisa dipakai. `tts.sh` memakai suara bawaan: default **Reza - Chill, Clear & Confident** (`2KPPJrKH5OCdxifqqdZe`, pria Indonesia, lafal Claude/AI/Excel baik). Ganti dengan env `ELEVENLABS_VOICE_ID`; kandidat lain: Jeffry `enL2MRep2LslKeCh9PrW`, Dimson `Wl48miSliEp5Wo5dQJ29`, Arya `FL4swkpmqEDckTPKFxHV`. Kemiripan dengan suara Aulia belum diuji. Tes 11 Des: API key lama masih bisa memanggil suara bawaan (HTTP 200 plus alignment).
+
+## Cadangan lama: ElevenLabs klon (`scripts/tts.sh`)
+
+Hanya bila pengguna memintanya dan langganan aktif lagi. Kunci `ELEVENLABS_API_KEY`, `ELEVENLABS_AULIA_RAHMAN_VOICEID` dari environment atau `.env` (Mac); jangan dicetak/dikomit.
 - `scripts/tts.sh tts/final.txt tts/final` lalu `python3 scripts/words.py tts/final.align.json tts/words.json` (timestamp dari alignment ElevenLabs).
 - Standar lama (5 Nov 2026): model eleven_v4, stability 0,5 · similarity 1,0 · style 0,2 · tag `[confident]` per paragraf · tempo 1,1x (`TEMPO`). `[energetic]` terdengar kurang mirip (nada +37%): jangan dipakai. `[curious]` di pertanyaan, `[chuckles]` bila lucu.
