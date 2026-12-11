@@ -51,6 +51,8 @@ Jalankan `challenge` tahap **fakta** untuk seluruh batch. Hasilnya lembar fakta 
 - Susun 3-4 **skenario pilih** ("Kalau Anda mau X, pakai Y, karena Z") dari matriks; struktur naskah = Perbandingan per kasus (tabel durasi).
 
 ### 2. Asah hook
+
+**Panggil skill `hook` untuk tahap ini.** Skill itu memegang pola, gerbang, dan uji buta yang dikalibrasi dengan data hook @hisvill (hadiah, permintaan dikabulkan, lanjutan seri menang; pertanyaan umum, pengumuman fitur, dan adegan tanpa taruhan kalah). Bila isi di bawah bertentangan dengan `hook`, `hook` yang menang. Ide tanpa barang bawa pulang ditambah asetnya dulu, atau dilaporkan lemah.
 Bila tab `Pelajaran` ada, baca dulu baris berstatus `indikasi`/`terbukti` yang Dipakai oleh-nya menyebut `naskah` (hasil `/belajar`: pola hook, struktur, dan panjang yang terbukti atau gagal di akun sendiri). Jadikan kecenderungan, bukan larangan, dan sebut aturan yang dipakai di laporan. Hook yang sengaja menyimpang jadi bahan uji A/B (tulis di Hook cadangan).
 
 

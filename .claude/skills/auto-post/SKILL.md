@@ -41,7 +41,7 @@ Laporkan semua yang kurang sekaligus, jangan lanjut setengah jalan.
 Simpan juga 2 kandidat berikutnya sebagai cadangan untuk gerbang 2.
 
 ## 2. Naskah (gerbang fakta)
-Jalankan `naskah` mode naskah penuh untuk ID itu: lembar fakta, asah hook, tulis, challenge teknis, review brand, uji penonton awam, cek klaim. Tanpa jalan pintas.
+Jalankan `naskah` mode naskah penuh untuk ID itu: lembar fakta, asah hook (lewat skill `hook`, wajib; uji buta harus dinyatakan sah lewat set kalibrasi, bila tidak sah laporkan di hasil akhir), tulis, challenge teknis, review brand, uji penonton awam, cek klaim. Tanpa jalan pintas.
 - **Lolos** bila verdict challenge lolos dan Status sheet menjadi `lolos-challenge`.
 - **Gagal** (verdict tidak lolos, padahal ternyata keliru, atau ada "Perlu konfirmasi Aul" yang menyangkut klaim inti): satu putaran perbaikan. Masih gagal: tulis alasannya di Catatan review, kembalikan Status ke `usulan`, pindah ke kandidat cadangan berikutnya. Maksimal 3 kandidat; habis berarti berhenti dan lapor.
 - Butir "Perlu konfirmasi Aul" yang hanya soal gaya atau pilihan kata boleh diselesaikan dengan default; yang soal fakta tidak.

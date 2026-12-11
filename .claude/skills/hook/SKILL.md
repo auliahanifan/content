@@ -1,0 +1,80 @@
+---
+name: hook
+description: Tulis dan uji hook (3 detik pertama) Reels/TikTok Aulia Rahman dari topik, baris Talking Head, atau naskah. Belajar dari data hook @hisvill (hadiah, permintaan dikabulkan, lanjutan seri, hambatan dihapus menang; pertanyaan umum dan pengumuman fitur kalah). Hasilnya 1 hook utama + 2 cadangan beserta sketsa visual detik 0-3, diuji buta dengan set kalibrasi supaya tidak lolos sia-sia. Gunakan ketika pengguna meminta /hook, bikin hook, hook jelek, perbaiki hook, atau saat /naskah dan /auto-post masuk tahap asah hook.
+---
+
+# Hook
+
+Hook menentukan apakah orang berhenti scroll. Skill ini menggantikan tahap "asah hook" yang dulu tersebar di `naskah`. `naskah` dan `auto-post` memanggil skill ini; jalankan juga sendiri bila hook terasa lemah.
+
+Baca dulu [data-hisvill.md](references/data-hisvill.md): hook yang menang, yang sepi, dan set kalibrasi. Bila tab `Pelajaran` dan `Performa` di sheet (link di `CLAUDE.md`) ada, baca barisnya yang menyebut hook; angka akun Aulia sendiri mengalahkan data akun pembanding.
+
+Input: topik, ID `TH-xxx`, atau naskah. Perlu juga lembar fakta (tab `Fakta`) bila hook memuat klaim. Tanpa lembar fakta, hook tidak boleh memuat angka, tanggal, atau klaim fitur.
+
+## 1. Tiga pertanyaan sebelum menulis
+
+Jawab tertulis (tidak disimpan):
+1. **Apa yang dibawa pulang penonton?** Satu benda konkret: prompt, aturan siap pakai, template, langkah bernomor, cara membedakan, tanggal yang harus dicatat. Bila tidak ada, ide ini harus diberi aset dulu (tulis prompt/aturan jadi di caption) atau dilaporkan lemah. Berita tanpa aset adalah penyebab utama hook sepi.
+2. **Siapa yang ngerasa "ini saya"?** Sebut segmennya dengan kata mereka (owner paket Team, orang yang baru pakai ChatGPT, admin toko). "Semua orang" berarti tidak ada.
+3. **Sambung ke apa?** Episode sebelumnya, komentar nyata (nama peminta), atau kebiasaan penonton. Hook yang berdiri sendiri harus lebih kuat di hadiahnya.
+
+## 2. Pola hook (urut dari yang terbukti di data)
+
+1. **Hadiah + jangkar harga.** "Masih beli kelas prompt jutaan? Sini, saya kasih gratis." Harga pasar harus nyata dan bersumber; barang gratisnya harus benar ada di video.
+2. **Permintaan dikabulkan.** "Banyak yang minta cara X. Oke, hari ini saya kasih." Hanya bila ada komentar nyata; sebut peminta bila boleh.
+3. **Lanjutan seri.** "Anda sudah tahu A. Sekarang yang berikutnya: B." Hanya bila A memang sudah tayang.
+4. **Hasil + hambatan dihapus.** "Bikin X sendiri, tanpa harus bisa coding."
+5. **Bukti dulu.** "Ini hasilnya. Begini caranya, gratis." Perlu hasil yang terlihat di layar detik 0-3.
+6. **Kebiasaan penonton + akibat yang sudah dirasakan.** "Prompt Anda cuma satu kalimat? Pantas hasilnya setengah matang."
+7. **Anggapan milik penonton dibalik.** "Kalau Anda pikir ChatGPT itu AI-nya, Anda baru melihat bungkusnya."
+8. **Tenggat + tindakan.** "Sebelum 17 Desember, cek satu pengaturan ini di akun Team Anda." Untuk berita yang menyangkut tanggal nyata. Pola rugi hanya boleh bersumber (aturan 5 di `aulia-brand`: tidak memakai rasa takut sebagai pengganti alasan).
+9. **Perintah fisik atau kontras pendek**, bila punya gambar kuat: "Matikan wifi. Notulen AI ini tetap jalan."
+
+Hook yang **dilarang** karena terbukti sepi: pertanyaan umum tanpa hadiah ("Berapa jam kamu habis...?", "Pernah bingung...?"), pengumuman fitur ("X sekarang bisa Y"), adegan atau suasana tanpa taruhan ("Jumat jam tiga, ...bekerja sendiri"), nama produk asing sebagai kata pertama tanpa penjelasan, kalimat kabur ("Jutaan program gratis ada di satu tempat").
+
+## 3. Tulis 12 kandidat
+
+Dari minimal 5 pola, maksimal 3 per pola. Minimal 5 kandidat dari pola 1-5 atau 8. Sertakan hook dari sheet bila ada, supaya ikut diuji. Gaya: kalimat pendek, "Anda", kata sehari-hari, tanpa em dash, tanpa pembuka klise. Tulis tiap kandidat dalam dua bagian:
+- **Ucap**: kalimat pertama + kalimat kedua (kalimat kedua membayar atau mempertajam janji).
+- **Layar**: apa yang terlihat di detik 0-3, satu kalimat. Harus bisa dirender `/video-karakter` mode kanvas: kartu harga dicoret jadi Rp0, hasil jadi di layar, dua kartu A lawan B, benda milik penonton, layar HP asli, tanggal besar.
+
+## 4. Gerbang (satu gagal, kandidat gugur)
+
+1. **Hadiah atau tindakan di 12 kata pertama.** Penonton tahu apa yang dibawa pulang atau apa yang harus dilakukan. "Menarik" saja tidak cukup.
+2. **Kalimat pertama maksimal 9 kata**, terucap dalam 3 detik. Angka, benda, atau hadiah muncul di 4 kata pertama.
+3. **Milik penonton.** Ada "Anda", benda, atau kebiasaan penonton. Nama produk baru (mis. Claude Duet) boleh, tapi hanya bila disambung ke apa yang dilakukannya untuk penonton di kalimat yang sama.
+4. **Tidak ada pemanasan**: "Coba tebak", "Pernah nggak", "Jadi gini", "Halo", "Di video ini", "Tahukah Anda".
+5. **Tidak tergolong yang dilarang** di tahap 2.
+6. **Benar.** Setiap klaim ada di lembar fakta; "bisa" untuk kemungkinan. Hook tidak boleh menjanjikan lebih dari isi (aset yang dijanjikan harus tertulis lengkap di caption atau naskah). Janji "gratis" harus berlaku tanpa tanda bintang.
+7. **Dibayar cepat.** Janji hook terbayar dalam sekitar 40 kata pertama.
+8. **Bisa digambar** di detik 0-3 (sketsa tahap 3).
+9. **Uji salah paham.** Tulis satu kalimat tebakan isi video dari hook saja. Bila beda dari isi naskah, gugur.
+10. **Kalimat 2 tidak boleh mengulang kalimat 1**, dan tidak boleh berupa pemanasan.
+
+## 5. Uji buta yang dikalibrasi
+
+Persona simulasi pernah meloloskan hook yang ternyata sepi. Karena itu uji ini hanya penyaring, bukan bukti, dan wajib dikalibrasi.
+
+Kirim ke subagent baru (`model: sonnet`), tanpa naskah dan tanpa penilaian Anda, **gabungan** hook yang lolos gerbang + 4 hook menang + 4 hook kalah dari set kalibrasi di `data-hisvill.md`, diacak, tanpa label. Dua persona, dinilai terpisah:
+- **Pemula AI**: usia 20-35, baru memakai ChatGPT/Gemini untuk kerja, scroll cepat, berhenti hanya bila ada sesuatu yang bisa langsung dipakai, atau "ini soal saya".
+- **Owner**: pemilik usaha kecil, scroll sambil menunggu pesanan, peduli uang, pelanggan, waktu.
+
+Minta untuk tiap hook: BERHENTI atau SCROLL, tebakan isi video, alasan satu kalimat; lalu peringkat 1-5 hook teratas.
+
+**Aturan sah:** hook menang kalibrasi harus mendapat BERHENTI dari persona yang relevan lebih sering daripada hook kalah. Bila penguji tidak bisa memisahkan menang dari kalah, uji dinyatakan tidak sah: ulangi dengan subagent baru dan instruksi yang lebih ketat, maksimal dua kali. Bila tetap tidak sah, laporkan "uji buta tidak sahih" dan pilih hook lewat gerbang saja; jangan menulis "lolos uji".
+
+Hook yang dipilih harus masuk 3 teratas di persona sasarannya, dan tebakan isinya cocok dengan naskah.
+
+## 6. Keluaran
+
+Laporkan ringkas:
+- **Utama**, **Cadangan A**, **Cadangan B** dari pola berbeda. Tiap hook: Ucap (2 kalimat), Layar (detik 0-3), pola, barang bawa pulang.
+- Hasil gerbang dan uji (sah atau tidak sah). Jangan menulis "pasti viral"; yang membuktikan hanya retensi 3 detik setelah posting.
+- Hook lama yang diganti dan alasannya dalam satu kalimat.
+- Bila ide tidak punya barang bawa pulang: sebut itu, dan usulkan aset yang harus ditambahkan ke naskah/caption.
+
+Bila dipanggil dari `naskah`/`auto-post`, kembalikan hook ke tahap pemanggil dan tulis ke kolom Hook utama, Hook cadangan, dan Hasil uji (aturan tulis sheet di `naskah/references/tab-talking-head.md`).
+
+## 7. Setelah tayang
+
+Catat pola hook dan play 48 jam di tab `Performa`; `/belajar` menghubungkannya ke pola di tahap 2 dan menambah hook menang dan kalah akun Aulia ke set kalibrasi. Dua hook cadangan dipakai untuk uji A/B di video berikutnya dari seri yang sama.
