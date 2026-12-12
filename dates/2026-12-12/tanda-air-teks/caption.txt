@@ -1,0 +1,12 @@
+Naskah dari vendor atau tim Anda ditulis AI? Jangan cuma menebak. Tanyakan dua hal ini:
+
+1. Naskah ini dibantu AI atau tidak?
+2. Siapa yang memeriksa isinya, dan apakah isinya benar?
+
+Tanda air teks model Claude yang didukung ada di dalam teksnya (bukan di berkas), ikut tersalin saat ditempel, dan tidak menambah karakter tersembunyi. Tapi tidak dijamin bertahan (ditulis ulang total atau diparafrasa berat bisa hilang), alat pemeriksanya masih uji coba tertutup (private preview) untuk lembaga yang memenuhi syarat, dan hasilnya sinyal, belum bukti pasti. Tanda yang tidak ditemukan juga tidak berarti tulisannya buatan manusia. Tanda air tidak menilai benar atau salahnya isi.
+
+Naskah di tim Anda: yang diperiksa asalnya saja atau isinya juga? Tulis di komentar.
+
+Sumber: Claude Help Center "How Claude marks AI-generated content" dan Claude Platform Docs "Text watermark" (dibuka 12 Des 2026).
+
+#RumitJadiJelas #BukanSulap

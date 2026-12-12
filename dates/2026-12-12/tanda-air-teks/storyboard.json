@@ -1,0 +1,567 @@
+{
+ "style": "kanvas",
+ "series": "bukan-sulap",
+ "topic": "Bukan Sulap · tanda air teks",
+ "tail": 1.5,
+ "keywords": [
+  5
+ ],
+ "seriesLine": {
+  "from": 51,
+  "to": 52
+ },
+ "loop": {
+  "text": "2 pertanyaan",
+  "from": 12,
+  "until": 145
+ },
+ "hook": {
+  "until": 12,
+  "items": [
+   {
+    "kind": "card",
+    "icon": {
+     "name": "file",
+     "color": "accent"
+    },
+    "tag": "NASKAH VENDOR",
+    "title": "Ditulis AI?",
+    "text": "dua pertanyaan, bukan tebakan",
+    "w": 700
+   }
+  ]
+ },
+ "punch": [
+  31,
+  56,
+  100,
+  126,
+  141,
+  171
+ ],
+ "lines": [
+  {
+   "from": 0,
+   "split": 2,
+   "key": [
+    5,
+    7
+   ]
+  },
+  {
+   "from": 8,
+   "split": 8,
+   "key": [
+    9
+   ]
+  },
+  {
+   "from": 12,
+   "split": 12,
+   "key": [
+    12
+   ]
+  },
+  {
+   "from": 15,
+   "split": 18,
+   "key": [
+    24
+   ]
+  },
+  {
+   "from": 25,
+   "split": 27,
+   "key": [
+    30
+   ]
+  },
+  {
+   "from": 31,
+   "split": 37,
+   "key": [
+    41,
+    42
+   ]
+  },
+  {
+   "from": 43,
+   "split": 43,
+   "key": [
+    47
+   ]
+  },
+  {
+   "from": 48,
+   "split": 49
+  },
+  {
+   "from": 51,
+   "split": 51,
+   "key": [
+    52
+   ]
+  },
+  {
+   "from": 53,
+   "split": 53
+  },
+  {
+   "from": 56,
+   "split": 59,
+   "key": [
+    61
+   ]
+  },
+  {
+   "from": 62,
+   "split": 65
+  },
+  {
+   "from": 69,
+   "split": 70,
+   "key": [
+    72
+   ]
+  },
+  {
+   "from": 73,
+   "split": 73,
+   "key": [
+    75
+   ]
+  },
+  {
+   "from": 76,
+   "split": 78,
+   "key": [
+    81
+   ]
+  },
+  {
+   "from": 82,
+   "split": 83,
+   "key": [
+    87
+   ]
+  },
+  {
+   "from": 88,
+   "split": 89,
+   "key": [
+    91
+   ]
+  },
+  {
+   "from": 92,
+   "split": 93,
+   "key": [
+    99
+   ]
+  },
+  {
+   "from": 100,
+   "split": 101,
+   "key": [
+    104
+   ]
+  },
+  {
+   "from": 105,
+   "split": 105,
+   "key": [
+    107
+   ]
+  },
+  {
+   "from": 109,
+   "split": 111,
+   "key": [
+    113
+   ]
+  },
+  {
+   "from": 114,
+   "split": 116,
+   "key": [
+    120
+   ]
+  },
+  {
+   "from": 121,
+   "split": 122
+  },
+  {
+   "from": 126,
+   "split": 127,
+   "key": [
+    130
+   ]
+  },
+  {
+   "from": 131,
+   "split": 131,
+   "key": [
+    133
+   ]
+  },
+  {
+   "from": 134,
+   "split": 135,
+   "key": [
+    140
+   ]
+  },
+  {
+   "from": 141,
+   "split": 142,
+   "key": [
+    144
+   ]
+  },
+  {
+   "from": 145,
+   "split": 146,
+   "key": [
+    149
+   ]
+  },
+  {
+   "from": 152,
+   "split": 153,
+   "key": [
+    155
+   ]
+  },
+  {
+   "from": 158,
+   "split": 159,
+   "key": [
+    160
+   ]
+  },
+  {
+   "from": 161,
+   "split": 163,
+   "key": [
+    166
+   ]
+  },
+  {
+   "from": 167,
+   "split": 168,
+   "key": [
+    170
+   ]
+  },
+  {
+   "from": 171,
+   "split": 172,
+   "key": [
+    173
+   ]
+  },
+  {
+   "from": 174,
+   "split": 175,
+   "key": [
+    177
+   ]
+  },
+  {
+   "from": 178,
+   "split": 181,
+   "key": [
+    183
+   ]
+  },
+  {
+   "from": 184,
+   "split": 187,
+   "key": [
+    188
+   ]
+  },
+  {
+   "from": 189,
+   "split": 190,
+   "key": [
+    191
+   ]
+  }
+ ],
+ "panels": [
+  {
+   "at": 13,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "file",
+      "color": "bad"
+     },
+     "tag": "ANGGAPAN",
+     "title": "Stempel di berkas",
+     "text": "hilang kalau teksnya disalin",
+     "tone": "bad",
+     "strikeAt": 27,
+     "w": 700
+    }
+   ]
+  },
+  {
+   "at": 31,
+   "char": "none",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "assets/img/bukti-tanda.png",
+     "source": "support.claude.com · How Claude marks AI-generated content",
+     "w": 760,
+     "mark": {
+      "at": 38,
+      "rects": [
+       {
+        "x": 74.44,
+        "y": 59.72,
+        "w": 19.44,
+        "h": 5.62
+       },
+       {
+        "x": 3.64,
+        "y": 66.59,
+        "w": 12.7,
+        "h": 5.62
+       }
+      ]
+     },
+     "note": {
+      "at": 43,
+      "text": "ikut tersalin",
+      "x": 60,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 53,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "sparkle",
+      "color": "accent"
+     },
+     "tag": "BUKAN SULAP",
+     "title": "Begini cara kerjanya",
+     "w": 600
+    }
+   ]
+  },
+  {
+   "at": 56,
+   "char": "none",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "flow",
+     "size": 105,
+     "items": [
+      {
+       "at": 69,
+       "label": "besar",
+       "emoji": "🐘"
+      },
+      {
+       "at": 72,
+       "label": "raksasa",
+       "emoji": "🦖"
+      },
+      {
+       "at": 75,
+       "emoji": "🎲",
+       "label": "diundi"
+      },
+      {
+       "at": 80,
+       "emoji": "🔑",
+       "label": "kunci rahasia"
+      },
+      {
+       "at": 86,
+       "emoji": "📈",
+       "label": "pola statistik"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 88,
+   "char": "left",
+   "pose": "stop",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "cross",
+      "color": "good"
+     },
+     "tag": "TERSEMBUNYI",
+     "title": "Tidak ada",
+     "value": "0",
+     "tone": "good",
+     "w": 560
+    }
+   ]
+  },
+  {
+   "at": 100,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Tanda bisa hilang",
+     "items": [
+      {
+       "at": 105,
+       "text": "Ditulis ulang total",
+       "tone": "warn"
+      },
+      {
+       "at": 109,
+       "text": "Diparafrasa berat",
+       "tone": "warn"
+      },
+      {
+       "at": 114,
+       "text": "Alat cek: uji coba tertutup",
+       "tone": "warn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 126,
+   "char": "none",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "row",
+     "gap": 30,
+     "items": [
+      {
+       "kind": "card",
+       "at": 127,
+       "icon": {
+        "name": "zap",
+        "color": "warn"
+       },
+       "tag": "ADA TANDA",
+       "title": "Sinyal",
+       "text": "belum bukti pasti",
+       "tone": "warn",
+       "w": 460
+      },
+      {
+       "kind": "card",
+       "at": 134,
+       "icon": {
+        "name": "user",
+        "color": "accent"
+       },
+       "tag": "TIDAK ADA",
+       "title": "Belum tentu manusia",
+       "tone": "accent",
+       "w": 460
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 141,
+   "char": "right",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "stepper",
+     "w": 600,
+     "items": [
+      {
+       "at": 145,
+       "text": "Naskah ini dibantu AI atau tidak?"
+      },
+      {
+       "at": 152,
+       "text": "Siapa yang memeriksa isinya, dan apakah benar?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 161,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "warning",
+      "color": "warn"
+     },
+     "tag": "TANDA AIR",
+     "title": "Hanya jawab no. 1",
+     "text": "itu pun bisa hilang",
+     "tone": "warn",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 171,
+   "char": "right",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "check",
+      "color": "good"
+     },
+     "tag": "BAWA PULANG",
+     "title": "Asal-usul bukan kebenaran",
+     "text": "periksa isinya",
+     "tone": "good",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 178,
+   "char": "left",
+   "pose": "menyapa",
+   "items": [
+    {
+     "kind": "ui",
+     "ui": "comments",
+     "items": [
+      {
+       "at": 184,
+       "text": "Asalnya saja, atau isinya juga?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
