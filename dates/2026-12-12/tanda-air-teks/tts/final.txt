@@ -1,0 +1,17 @@
+Naskah vendor Anda ditulis AI? Dua pertanyaan ini lebih penting daripada menebak.
+
+Banyak yang mengira tanda air teks AI itu seperti stempel di berkas, jadi hilang kalau teksnya disalin. Padahal untuk Claude, tandanya ada di dalam teksnya sendiri. Ikut tersalin saat Anda tempel di tempat lain.
+
+Bukan sulap. Begini cara kerjanya.
+
+Saat menulis, Claude memilih kata satu per satu. Kalau ada beberapa kata yang sama bagusnya, biasanya pilihannya diundi. Di sini, undian itu diganti kunci rahasia, jadi pilihan katanya membentuk pola. Tidak ada karakter tersembunyi, tidak ada token tambahan. Jadi tidak ada yang bisa Anda hapus.
+
+Tapi jangan bilang tandanya pasti bertahan. Ditulis ulang total, tandanya hilang. Teks yang pendek juga sulit diperiksa. Dan alat pemeriksanya belum untuk umum: masih private preview, untuk lembaga yang memenuhi syarat.
+
+Kalau tanda terdeteksi, itu sinyal, bukan bukti. Kalau tidak ada, bukan berarti buatan manusia.
+
+Jadi, dua pertanyaannya. Satu, adakah penanda asalnya? Dua, apakah isinya benar? Tanda air hanya menyentuh yang pertama, itu pun terbatas.
+
+Asal-usul bukan kebenaran. Periksa isinya.
+
+Naskah dari tim atau vendor Anda, yang Anda periksa asalnya saja, atau isinya juga?
