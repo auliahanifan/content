@@ -1,0 +1,11 @@
+Satu kata di prompt Anda bisa bikin AI ikut salah. Kata itu: "kita", seperti di "kita kan sepakat".
+
+Dua aturan (saran saya, belum diuji studi):
+1. Tanya dulu tanpa pendapat. Bukan "Kita kan sepakat harga naik itu aman?", tapi "Apakah menaikkan harga 10% itu aman?" Pendapat Anda menyusul di pesan kedua.
+2. Hindari kata "kita" untuk hal yang ingin Anda cek kebenarannya.
+
+Dasarnya: studi Seo, Atanasova, dan Augenstein (arXiv 2610.18159, 13 Okt 2026). 14 model AI diuji dengan 42 ribu pertanyaan fakta. Semua model terpengaruh pendapat pengguna. Yang paling menggeser jawaban: seberapa yakin pendapat diucapkan, dikaitkan ke siapa, dan apakah dibingkai sebagai milik bersama. Klaim keahlian dan tekanan pengaruhnya jauh lebih kecil. Batas: studinya soal pertanyaan fakta, bukan opini atau saran. Penjelasan "AI di pihak yang setuju" adalah dugaan saya.
+
+Apa kalimat pertama yang Anda ketik ke AI saat mau bertanya sesuatu? Tulis di komentar.
+
+#RumitJadiJelas #BukanSulap

@@ -1,0 +1,17 @@
+Satu kata di prompt Anda bikin AI ikut salah. Kata itu: kita, seperti di "kita kan sepakat". Aturannya saya kasih di akhir.
+
+Bukan sulap... Begini cara kerjanya.
+
+Di studi arXiv Oktober 2026, peneliti menguji empat belas model AI dengan empat puluh dua ribu pertanyaan fakta. Hasilnya, semua model terpengaruh pendapat pengguna, sebesar apa pun modelnya.
+
+Yang paling menggeser jawaban: seberapa yakin pendapat diucapkan, pendapat itu dari siapa, dan apakah dibingkai sebagai milik bersama. Milik bersama, ya kata kita tadi.
+
+Banyak yang mengira, bilang "saya ahli" bikin AI lebih objektif. Padahal di studi ini, mengaku ahli atau menekan AI pengaruhnya kecil.
+
+Penjelasan masuk akalnya: "kita kan sepakat" menaruh AI di pihak yang sudah setuju. Membantahnya sama dengan membantah dirinya sendiri.
+
+Aturan satu kalimat: tanya dulu tanpa pendapat, lalu sebutkan pendapat Anda di pesan kedua. Dan hindari kata "kita" untuk hal yang ingin Anda uji.
+
+Studinya soal pertanyaan fakta berjawaban pasti, jadi ini saran saya, bukan jaminan untuk semua obrolan.
+
+Kalimat apa yang paling sering Anda ketik ke AI sebelum bertanya? Tulis di komentar.

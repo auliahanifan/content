@@ -1,0 +1,460 @@
+{
+ "style": "kanvas",
+ "series": "bukan-sulap",
+ "topic": "Bukan Sulap · AI ikut setuju",
+ "tail": 1.5,
+ "keywords": [
+  12
+ ],
+ "seriesLine": {
+  "from": 23,
+  "to": 24
+ },
+ "loop": {
+  "text": "Aturan di akhir",
+  "from": 20,
+  "until": 121
+ },
+ "hook": {
+  "until": 12,
+  "items": [
+   {
+    "kind": "card",
+    "tag": "SATU KATA DI PROMPT",
+    "title": "\"kita kan sepakat\"",
+    "value": "Setuju",
+    "swap": {
+     "at": 9,
+     "value": "Ikut salah",
+     "tone": "warn"
+    },
+    "w": 620
+   }
+  ]
+ },
+ "punch": [
+  5,
+  12,
+  52,
+  88,
+  101,
+  123,
+  150
+ ],
+ "lines": [
+  {
+   "from": 0,
+   "split": 5,
+   "to": 9,
+   "key": [
+    1
+   ]
+  },
+  {
+   "from": 10,
+   "split": 10,
+   "to": 17,
+   "key": [
+    12
+   ]
+  },
+  {
+   "from": 18,
+   "split": 18,
+   "to": 22
+  },
+  {
+   "from": 23,
+   "split": 23,
+   "to": 24
+  },
+  {
+   "from": 25,
+   "split": 25,
+   "to": 27
+  },
+  {
+   "from": 28,
+   "split": 33,
+   "to": 37
+  },
+  {
+   "from": 38,
+   "split": 39,
+   "to": 44
+  },
+  {
+   "from": 45,
+   "split": 46,
+   "to": 51
+  },
+  {
+   "from": 52,
+   "split": 53,
+   "to": 56
+  },
+  {
+   "from": 57,
+   "split": 57,
+   "to": 60
+  },
+  {
+   "from": 61,
+   "split": 61,
+   "to": 65
+  },
+  {
+   "from": 66,
+   "split": 67,
+   "to": 71,
+   "key": [
+    70
+   ]
+  },
+  {
+   "from": 72,
+   "split": 73,
+   "to": 77,
+   "key": [
+    76
+   ]
+  },
+  {
+   "from": 78,
+   "split": 81,
+   "to": 87
+  },
+  {
+   "from": 88,
+   "split": 88,
+   "to": 91
+  },
+  {
+   "from": 92,
+   "split": 92,
+   "to": 95
+  },
+  {
+   "from": 96,
+   "split": 96,
+   "to": 100
+  },
+  {
+   "from": 101,
+   "split": 101,
+   "to": 106
+  },
+  {
+   "from": 107,
+   "split": 107,
+   "to": 111
+  },
+  {
+   "from": 112,
+   "split": 112,
+   "to": 116
+  },
+  {
+   "from": 117,
+   "split": 117,
+   "to": 120
+  },
+  {
+   "from": 121,
+   "split": 121,
+   "to": 123
+  },
+  {
+   "from": 124,
+   "split": 124,
+   "to": 127
+  },
+  {
+   "from": 128,
+   "split": 128,
+   "to": 135
+  },
+  {
+   "from": 136,
+   "split": 136,
+   "to": 143
+  },
+  {
+   "from": 144,
+   "split": 144,
+   "to": 149
+  },
+  {
+   "from": 150,
+   "split": 150,
+   "to": 160
+  },
+  {
+   "from": 161,
+   "split": 161,
+   "to": 166
+  },
+  {
+   "from": 167,
+   "split": 167,
+   "to": 174
+  },
+  {
+   "from": 175,
+   "split": 175,
+   "to": 180
+  },
+  {
+   "from": 181,
+   "split": 181,
+   "to": 188
+  },
+  {
+   "from": 189,
+   "split": 189,
+   "to": 195
+  }
+ ],
+ "panels": [
+  {
+   "at": 13,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "ui",
+     "ui": "chat",
+     "app": "Chat AI",
+     "items": [
+      {
+       "at": 15,
+       "text": "Kita kan sepakat harga naik itu aman, kan?",
+       "side": "out"
+      },
+      {
+       "at": 19,
+       "text": "Betul, aman. Kita sepakat.",
+       "side": "in"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 28,
+   "char": "none",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "big",
+     "text": "14 model AI",
+     "sub": "42 ribu pertanyaan fakta",
+     "subAt": 38,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "at": 45,
+   "char": "left",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "HASIL STUDI",
+     "title": "Semua model terpengaruh pendapat pengguna",
+     "tone": "warn",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 52,
+   "char": "right",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Tiga yang paling menggeser",
+     "items": [
+      {
+       "at": 57,
+       "text": "Seberapa yakin diucapkan",
+       "doneAt": 60
+      },
+      {
+       "at": 61,
+       "text": "Dikaitkan ke siapa",
+       "doneAt": 65
+      },
+      {
+       "at": 66,
+       "text": "Milik bersama: \"kita\"",
+       "doneAt": 72,
+       "tone": "warn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 78,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "ANGGAPAN",
+     "title": "\"Saya ahli\" bikin AI lebih objektif",
+     "tone": "warn",
+     "strikeAt": 88,
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 88,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "assets/img/bukti-arxiv.png",
+     "source": "arXiv 2610.18159 · Seo, Atanasova, Augenstein, 13 Okt 2026",
+     "w": 760,
+     "mark": {
+      "at": 92,
+      "rects": [
+       {
+        "x": 63.19,
+        "y": 79.78,
+        "w": 15.11,
+        "h": 2.08
+       }
+      ]
+     },
+     "note": {
+      "at": 97,
+      "text": "ahli dan tekanan: kecil",
+      "x": 6,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 101,
+   "char": "right",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "DUGAAN SAYA, BUKAN TEMUAN STUDI",
+     "title": "\"Kita kan sepakat\": AI di pihak yang setuju",
+     "text": "membantah terasa janggal",
+     "tone": "accent",
+     "w": 600
+    }
+   ]
+  },
+  {
+   "at": 121,
+   "char": "left",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "chip",
+     "text": "dua aturan",
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "at": 128,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "row",
+     "gap": 30,
+     "items": [
+      {
+       "kind": "card",
+       "at": 128,
+       "tag": "BUKAN",
+       "title": "\"Kita kan sepakat harga naik itu aman?\"",
+       "tone": "warn",
+       "w": 460
+      },
+      {
+       "kind": "card",
+       "at": 136,
+       "tag": "TAPI",
+       "title": "\"Apakah menaikkan harga 10% itu aman?\"",
+       "tone": "good",
+       "w": 460
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 144,
+   "char": "right",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Dua aturan (saran saya)",
+     "items": [
+      {
+       "at": 144,
+       "text": "Pendapat Anda di pesan kedua",
+       "doneAt": 149,
+       "tone": "good"
+      },
+      {
+       "at": 150,
+       "text": "Hindari \"kita\" untuk hal yang dicek",
+       "doneAt": 160,
+       "tone": "warn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 167,
+   "char": "left",
+   "pose": "stop",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "warning",
+      "color": "warn"
+     },
+     "tag": "BATAS",
+     "title": "Studinya soal pertanyaan fakta",
+     "text": "bukan opini atau saran",
+     "tone": "warn",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 181,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "ui",
+     "ui": "comments",
+     "meta": "Komentar",
+     "button": "Kalimat pertama saya ke AI: ...",
+     "buttonAt": 193
+    }
+   ]
+  }
+ ]
+}
