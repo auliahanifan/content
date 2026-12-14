@@ -34,6 +34,8 @@ Median akun 9.726. Empat pola pertama jauh di atasnya; semuanya **menyambung ke 
 
 Hook yang **dilarang** karena terbukti di bawah median akun: pertanyaan tentang kebingungan atau kebiasaan tanpa hadiah ("Berapa jam kamu habis...?", "Sering lihat 7B dan bingung artinya?"), pengumuman fitur ("X sekarang bisa Y", median 9,7 rb), peringatan risiko tanpa tindakan ("Kamu kasih AI akses... lalu dia ambil kode OTP"), skenario simulasi di luar niche, adegan atau suasana tanpa taruhan ("Jumat jam tiga, ...bekerja sendiri"), nama produk asing sebagai kata pertama tanpa penjelasan, kalimat kabur ("Jutaan program gratis ada di satu tempat"), dan hook berita bertanggal tanpa hadiah ("Sejak 7 Oktober, paket X menyertakan Y", 200-900 views di akun Aulia).
 
+**Pembanding Indonesia (14 Des 2026, `dates/2026-12-14/riset-10k.md`).** Video AI berbahasa Indonesia di akun 1-12 ribu follower yang tembus 70 ribu sampai 1,5 juta hampir semuanya dibuka dengan nama tool yang dikenal + angka atau hasil yang terlihat: "Ngapain bayar ChatGPT 300 ribuan sebulan kalau..." (1,52 jt), "Video animasi 16 jt views ini ternyata dibikin pakai AI..." (1,32 jt), "Google sendiri bilang: jangan masukin rahasia ke Gemini... 5 data" (769 rb), "10 kode ini di Gemini" (171 rb). Ini menguatkan pola 4 dan 5 dan bentuk "kata pembuatnya sendiri". Untuk `/auto-post`, hook juga harus cocok dengan cetakan di `.claude/skills/auto-post/references/cetakan-10k.md`.
+
 ## 3. Tulis 12 kandidat
 
 Dari minimal 5 pola, maksimal 3 per pola. Minimal 5 kandidat dari pola 1-6. Sertakan hook dari sheet bila ada, supaya ikut diuji. Gaya: kalimat pendek, "Anda", kata sehari-hari, tanpa em dash, tanpa pembuka klise. Tulis tiap kandidat dalam dua bagian:
