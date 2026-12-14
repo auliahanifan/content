@@ -1,0 +1,546 @@
+{
+ "style": "kanvas",
+ "series": "katanya-nyatanya",
+ "topic": "Katanya Nyatanya · label AI",
+ "tail": 1.5,
+ "keywords": [
+  7
+ ],
+ "hook": {
+  "until": 10,
+  "items": [
+   {
+    "kind": "card",
+    "tag": "FOTO PRODUK AI MIRIP ASLI",
+    "title": "Perlu label?",
+    "value": "Wajib",
+    "tone": "warn",
+    "stamp": {
+     "at": 8,
+     "text": "Kartun: tidak",
+     "tone": "good"
+    },
+    "w": 620
+   }
+  ]
+ },
+ "punch": [
+  7,
+  33,
+  51,
+  61,
+  96,
+  144,
+  175
+ ],
+ "loop": {
+  "from": 10,
+  "until": 157,
+  "text": "Tesnya di akhir",
+  "done": "Ini tesnya 👇"
+ },
+ "lines": [
+  {
+   "from": 0,
+   "split": 6,
+   "to": 9,
+   "key": [
+    7
+   ]
+  },
+  {
+   "from": 10,
+   "split": 14,
+   "key": [
+    14
+   ]
+  },
+  {
+   "from": 18,
+   "split": 22,
+   "key": [
+    22,
+    23
+   ]
+  },
+  {
+   "from": 28,
+   "key": [
+    33
+   ]
+  },
+  {
+   "from": 39,
+   "key": [
+    45,
+    46
+   ]
+  },
+  {
+   "from": 46,
+   "key": [
+    51
+   ]
+  },
+  {
+   "from": 49,
+   "key": [
+    50
+   ]
+  },
+  {
+   "from": 53,
+   "key": [
+    57,
+    58
+   ]
+  },
+  {
+   "from": 57,
+   "key": [
+    58
+   ]
+  },
+  {
+   "from": 61,
+   "key": [
+    61,
+    62
+   ]
+  },
+  {
+   "from": 69,
+   "key": [
+    72,
+    74,
+    76
+   ]
+  },
+  {
+   "from": 73,
+   "key": [
+    74
+   ]
+  },
+  {
+   "from": 78,
+   "key": [
+    79
+   ]
+  },
+  {
+   "from": 83,
+   "key": [
+    86
+   ]
+  },
+  {
+   "from": 89,
+   "key": [
+    95
+   ]
+  },
+  {
+   "from": 92,
+   "key": [
+    93
+   ]
+  },
+  {
+   "from": 96,
+   "key": [
+    97
+   ]
+  },
+  {
+   "from": 101,
+   "key": [
+    103
+   ]
+  },
+  {
+   "from": 106,
+   "key": [
+    107,
+    108
+   ]
+  },
+  {
+   "from": 110,
+   "key": [
+    112
+   ]
+  },
+  {
+   "from": 114,
+   "key": [
+    116
+   ]
+  },
+  {
+   "from": 117,
+   "key": [
+    118
+   ]
+  },
+  {
+   "from": 122,
+   "key": [
+    123,
+    124
+   ]
+  },
+  {
+   "from": 125,
+   "key": [
+    126
+   ]
+  },
+  {
+   "from": 131,
+   "key": [
+    132
+   ]
+  },
+  {
+   "from": 137,
+   "key": [
+    138
+   ]
+  },
+  {
+   "from": 144,
+   "key": [
+    144
+   ]
+  },
+  {
+   "from": 148,
+   "key": [
+    150
+   ]
+  },
+  {
+   "from": 157,
+   "key": [
+    158
+   ]
+  },
+  {
+   "from": 159,
+   "key": [
+    160
+   ]
+  },
+  {
+   "from": 162,
+   "key": [
+    165
+   ]
+  },
+  {
+   "from": 167,
+   "key": [
+    168
+   ]
+  },
+  {
+   "from": 171,
+   "key": [
+    172
+   ]
+  },
+  {
+   "from": 174,
+   "key": [
+    175
+   ]
+  },
+  {
+   "from": 178,
+   "key": [
+    179
+   ]
+  },
+  {
+   "from": 182,
+   "key": [
+    185
+   ]
+  },
+  {
+   "from": 188,
+   "key": [
+    189
+   ]
+  },
+  {
+   "from": 194,
+   "key": [
+    196
+   ]
+  }
+ ],
+ "panels": [
+  {
+   "at": 10,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "big",
+     "text": "1 pertanyaan",
+     "sub": "tesnya di akhir",
+     "subAt": 14,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "at": 18,
+   "char": "right",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "KATANYA",
+     "title": "Pasang label AI",
+     "value": "Jangkauan turun",
+     "strikeAt": 28,
+     "tone": "warn",
+     "stamp": {
+      "at": 33,
+      "text": "Label netral",
+      "tone": "good"
+     },
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 39,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "assets/img/bukti-meta.png",
+     "source": "transparency.meta.com · Transparency for AI-Generated Media, 2 Des 2026",
+     "w": 760,
+     "mark": {
+      "at": 46,
+      "rects": [
+       {
+        "x": 22.35,
+        "y": 60.19,
+        "w": 53.41,
+        "h": 5.34
+       }
+      ]
+     },
+     "note": {
+      "at": 51,
+      "text": "tidak direkomendasikan",
+      "x": 6,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 53,
+   "char": "none",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "illus",
+     "name": "label-gate",
+     "steps": [
+      53,
+      61,
+      78
+     ],
+     "labels": [
+      "Rekomendasi",
+      "orang baru",
+      "pengikut lama",
+      "foto AI"
+     ],
+     "w": 600
+    }
+   ]
+  },
+  {
+   "at": 83,
+   "char": "right",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "warning",
+      "color": "warn"
+     },
+     "tag": "AKUN YANG TERUS MENGULANG",
+     "title": "Seluruh konten akun",
+     "text": "bisa ikut tidak direkomendasikan",
+     "tone": "warn",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 96,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "flow",
+     "items": [
+      {
+       "at": 101,
+       "emoji": "📄",
+       "label": "tanda di file",
+       "tone": "accent"
+      },
+      {
+       "at": 106,
+       "emoji": "🏷️",
+       "label": "cap standar industri",
+       "tone": "accent"
+      },
+      {
+       "at": 110,
+       "emoji": "🗣️",
+       "label": "pengakuan Anda",
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 114,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "BATAS DETEKSI",
+     "title": "Tidak semua ketahuan",
+     "text": "kewajiban label tetap jalan",
+     "tone": "accent",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 122,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Perlu label",
+     "items": [
+      {
+       "at": 125,
+       "text": "Foto produk AI yang tampak asli",
+       "doneAt": 130
+      },
+      {
+       "at": 131,
+       "text": "Video orang buatan AI yang bicara",
+       "doneAt": 136
+      },
+      {
+       "at": 137,
+       "text": "Audio AI seperti telepon sungguhan",
+       "doneAt": 143
+      }
+     ],
+     "w": 600
+    }
+   ]
+  },
+  {
+   "at": 144,
+   "char": "right",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Tidak wajib",
+     "items": [
+      {
+       "at": 144,
+       "text": "Kartun dan animasi",
+       "doneAt": 146
+      },
+      {
+       "at": 148,
+       "text": "Edit kecil: blur latar",
+       "doneAt": 152
+      },
+      {
+       "at": 153,
+       "text": "Koreksi warna",
+       "doneAt": 155
+      }
+     ],
+     "w": 600
+    }
+   ]
+  },
+  {
+   "at": 157,
+   "char": "none",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "illus",
+     "name": "label-gate",
+     "steps": [
+      157,
+      163,
+      176,
+      177
+     ],
+     "labels": [
+      "Rekomendasi",
+      "orang baru",
+      "pengikut lama",
+      "konten AI"
+     ],
+     "w": 600
+    }
+   ]
+  },
+  {
+   "at": 178,
+   "char": "right",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "chip",
+     "text": "Jelas kartun: tidak perlu",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "at": 182,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "ui",
+     "ui": "comments",
+     "meta": "Komentar",
+     "button": "Konten AI saya yang mirip asli: ...",
+     "buttonAt": 194
+    }
+   ]
+  }
+ ]
+}

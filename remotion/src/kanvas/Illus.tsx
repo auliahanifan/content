@@ -9,7 +9,7 @@ import {A, bigCard, cardSkin, FONT_HEAD, K, SHADOW} from './theme';
  * Ilustrasi vektor beranimasi untuk panggung kanvas. Tiap ilustrasi digerakkan oleh `steps` (indeks kata):
  * tahap ke-n mulai saat kata steps[n] diucapkan. Semua digambar dengan kode (SVG/CSS), tanpa aset.
  */
-export type IllusName = 'flipbook' | 'recipe-code' | 'render' | 'skill-folder' | 'tiers' | 'screenrec' | 'doors' | 'recipe-kitchen' | 'mold' | 'snap' | 'effort-dial' | 'toc';
+export type IllusName = 'flipbook' | 'recipe-code' | 'render' | 'skill-folder' | 'tiers' | 'screenrec' | 'doors' | 'recipe-kitchen' | 'mold' | 'snap' | 'effort-dial' | 'toc' | 'label-gate';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
@@ -611,9 +611,67 @@ const Toc: React.FC<{steps?: number[]; start: number; labels?: string[]}> = ({st
     </div>
   );
 };
+
+/* ---------- label-gate: kartu foto AI menuju gerbang rekomendasi. 0: kartu masuk · 1: ditolak (gembok) · 2: salinan ke pengikut lama · 3: cap LABEL, gerbang terbuka, kartu lewat ---------- */
+const LabelGate: React.FC<{steps?: number[]; start: number; labels?: string[]}> = ({steps, start, labels}) => {
+  const frame = useCurrentFrame();
+  const atRaw = useSteps(steps, start);
+  const at = (n: number) => Math.min(atRaw(n), 1e9);
+  const L = labels ?? [];
+  const enter = useSpringAt(at(0), {damping: 13, stiffness: 150, mass: 0.7});
+  const toGate = interpolate(frame, [at(1), at(1) + 14], [0, 1], clamp);
+  const bt = frame - at(1);
+  const shake = bt >= 14 && bt < 40 ? Math.sin((bt - 14) * 1.7) * 9 * (1 - (bt - 14) / 26) : 0;
+  const follow = interpolate(frame, [at(2), at(2) + 22], [0, 1], clamp);
+  const stamp = useSpringAt(at(3), {damping: 9, stiffness: 220, mass: 0.6});
+  const passP = interpolate(frame, [at(3) + 14, at(3) + 38], [0, 1], clamp);
+  const open = interpolate(frame, [at(3) + 8, at(3) + 20], [0, 1], clamp);
+  const cardX = 10 + toGate * 150 + passP * 340;
+  const cardY = 120 - passP * 70;
+  const blocked = toGate >= 1 && passP === 0;
+  return (
+    <div style={{position: 'relative', width: 600, height: 520, fontFamily: FONT_HEAD}}>
+      {/* gerbang */}
+      <div style={{position: 'absolute', left: 296, top: 30, width: 30, height: 290, borderRadius: 14, background: K.ink, opacity: 0.92 - open * 0.7, transform: `scaleY(${1 - open * 0.78})`, transformOrigin: 'top'}} />
+      <div style={{position: 'absolute', left: 236, top: -14, width: 150, textAlign: 'center', fontSize: 25, fontWeight: 800, color: K.ink, lineHeight: 1.1}}>{L[0] ?? 'Rekomendasi'}</div>
+      <div style={{position: 'absolute', left: 276, top: 150, opacity: 1 - open, transform: `rotate(${shake}deg)`, transformOrigin: '50% 0'}}>
+        <VIcon name="lock" size={70} color={K.sun} />
+      </div>
+      {/* orang baru */}
+      <div style={{position: 'absolute', left: 430, top: 40, width: 150, textAlign: 'center', opacity: 0.35 + open * 0.65}}>
+        <VIcon name="team" size={96} color={K.ink} />
+        <div style={{fontSize: 27, fontWeight: 800, color: K.ink, marginTop: 4}}>{L[1] ?? 'orang baru'}</div>
+        <div style={{marginTop: 4}}><VIcon name={open > 0.5 ? 'check' : 'cross'} size={44} color={open > 0.5 ? K.good : K.bad} /></div>
+      </div>
+      {/* pengikut lama */}
+      <div style={{position: 'absolute', left: 430, top: 340, width: 150, textAlign: 'center', opacity: follow > 0 ? 1 : 0.35}}>
+        <VIcon name="user" size={84} color={K.ink} />
+        <div style={{fontSize: 27, fontWeight: 800, color: K.ink, marginTop: 4}}>{L[2] ?? 'pengikut lama'}</div>
+        {follow > 0.9 && <div style={{marginTop: 4}}><VIcon name="check" size={44} color={K.good} /></div>}
+      </div>
+      {/* jalur bawah: salinan ke pengikut lama */}
+      <div style={{position: 'absolute', left: 20 + follow * 360, top: 400, width: 70, height: 88, borderRadius: 12, background: K.card, boxShadow: SHADOW, opacity: follow > 0 && follow < 0.98 ? 1 : 0}} />
+      {/* kartu foto AI */}
+      <div style={{position: 'absolute', left: cardX, top: cardY + (1 - enter) * 60, width: 130, height: 168, opacity: Math.min(1, enter * 1.6), transform: `rotate(${(1 - enter) * -6}deg)`}}>
+        <div style={{position: 'absolute', inset: 0, borderRadius: 16, background: K.card, boxShadow: SHADOW, overflow: 'hidden'}}>
+          <div style={{position: 'absolute', left: 12, top: 12, right: 12, height: 100, borderRadius: 10, background: `linear-gradient(180deg, ${K.sunSoft}, #F1D9A8)`}}>
+            <div style={{position: 'absolute', left: 14, bottom: 0, width: 0, height: 0, borderLeft: '34px solid transparent', borderRight: '34px solid transparent', borderBottom: `46px solid ${K.teal}`}} />
+            <div style={{position: 'absolute', right: 16, top: 12, width: 24, height: 24, borderRadius: 12, background: K.sun}} />
+          </div>
+          <div style={{position: 'absolute', left: 14, top: 132, fontSize: 20, fontWeight: 800, color: K.soft, whiteSpace: 'nowrap'}}>{L[3] ?? 'foto AI'}</div>
+        </div>
+        {stamp > 0.02 && (
+          <div style={{position: 'absolute', left: -14, top: 78, padding: '4px 14px', border: `5px solid ${K.good}`, borderRadius: 10, color: K.good, background: 'rgba(251,246,234,0.92)', fontWeight: 900, fontSize: 30, transform: `rotate(-12deg) scale(${0.6 + stamp * 0.4})`, opacity: Math.min(1, stamp * 1.5)}}>LABEL AI</div>
+        )}
+      </div>
+      {blocked && <div style={{position: 'absolute', left: 150, top: 300, width: 150, textAlign: 'center', fontSize: 26, fontWeight: 800, color: K.bad, opacity: interpolate(frame, [at(1) + 14, at(1) + 24], [0, 1], clamp)}}>tanpa label</div>}
+    </div>
+  );
+};
+
 const useSpringAtToc = (start: number) => useSpringAt(start);
 
-export const ILLUS_W: Record<IllusName, number> = {flipbook: 600, 'recipe-code': 620, render: 640, 'skill-folder': 600, tiers: 940, screenrec: 340, doors: 940, 'recipe-kitchen': 600, mold: 600, snap: 600, 'effort-dial': 600, toc: 600};
+export const ILLUS_W: Record<IllusName, number> = {flipbook: 600, 'recipe-code': 620, render: 640, 'skill-folder': 600, tiers: 940, screenrec: 340, doors: 940, 'recipe-kitchen': 600, mold: 600, snap: 600, 'effort-dial': 600, toc: 600, 'label-gate': 600};
 
 export const Illus: React.FC<{name: IllusName; steps?: number[]; start: number; labels?: string[]}> = ({name, steps, start, labels}) => {
   switch (name) {
@@ -641,6 +699,8 @@ export const Illus: React.FC<{name: IllusName; steps?: number[]; start: number; 
       return <Toc steps={steps} start={start} labels={labels} />;
     case 'snap':
       return <Snap steps={steps} start={start} labels={labels} />;
+    case 'label-gate':
+      return <LabelGate steps={steps} start={start} labels={labels} />;
   }
 };
 
