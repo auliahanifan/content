@@ -309,7 +309,7 @@ const HookLayer: React.FC = () => {
       </div>
       <div style={{position: 'absolute', left: 60, right: 60, top: 1010, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26}}>
         {(sb.hook.items ?? []).map((el: KEl, i: number) => (
-          <Element key={i} el={el} panelStart={0} stageW={960} />
+          <Element key={i} el={el} panelStart={-16} stageW={960} /* bukti sudah utuh di frame 0 */ />
         ))}
       </div>
     </AbsoluteFill>
@@ -447,6 +447,10 @@ const kanvasSfx = (sb: Storyboard, starts: number[], T: (i: number) => number, e
         if (e.kind === 'illus' && e.name === 'doors' && e.steps) {
           if (e.steps[0] !== undefined) add(T(e.steps[0]) + 4, 'pop', 0.26);
           if (e.steps[1] !== undefined) add(T(e.steps[1]), 'tick', 0.32);
+        }
+        if (e.kind === 'illus' && e.name === 'free-doors' && e.steps) {
+          [0, 1, 2].forEach((n) => e.steps?.[n] !== undefined && add(T(e.steps[n]) + 4, 'pop', 0.24));
+          if (e.steps[3] !== undefined) add(T(e.steps[3]), 'tick', 0.32);
         }
         if (e.kind === 'illus' && e.name === 'recipe-kitchen' && e.steps) {
           if (e.steps[1] !== undefined) add(T(e.steps[1]), 'tick', 0.3);

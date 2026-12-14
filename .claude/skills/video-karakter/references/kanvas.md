@@ -79,6 +79,7 @@ Semua punya `at` (muncul; default awal panel), `out` (memudar), `dimAt` (redup 3
 |---|---|---|---|
 | `doors` | 0: pintu yang dapat fitur terbuka bercahaya · 1: gembok bergetar | 0: kalimat bawah | siapa yang dapat fitur (paket), versi adegan |
 | `recipe-kitchen` | 0: resep ditulis baris demi baris · 1: resep masuk laptop, laptop "memasak" · 2: `video.mp4` keluar | tiga baris resep | AI menulis kode/instruksi, mesin Anda yang mengerjakan |
+| `free-doors` | 0-2: tiga pintu gratis terbuka satu per satu dengan label Rp0 · 3: gembok pintu berbayar bergetar | 0-2: nama pintu gratis, 3: nama pintu berbayar, 4: harga di bawahnya, 5: kalimat bawah | versi gratis dulu sebelum bayar (cetakan A, seri Sing Murah Wae) |
 | `tiers` | 0: Team/Enterprise dicentang · 1: Free/Pro/Max dicoret | 0: kalimat bawah | siapa yang dapat fitur (paket), versi kartu |
 | `flipbook` | 0: halaman mulai membalik · 1: penghitung sampai 1.800 | - | video = gambar per frame |
 | `recipe-code` | 0: kartu resep berubah jadi kode yang diketik | - | AI menulis instruksi/kode |

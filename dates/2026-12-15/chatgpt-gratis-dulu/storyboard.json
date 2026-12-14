@@ -1,0 +1,434 @@
+{
+ "style": "kanvas",
+ "series": "sing-murah-wae",
+ "topic": "Sing Murah Wae · ChatGPT",
+ "tail": 1.2,
+ "keywords": [
+  "gratis",
+  "gratisnya."
+ ],
+ "captionMerge": [
+  {
+   "from": 0,
+   "to": 5,
+   "text": "Rp349 ribu"
+  },
+  {
+   "from": 114,
+   "to": 117,
+   "text": "Rp75 ribu."
+  }
+ ],
+ "seriesLine": {
+  "from": 126,
+  "to": 128
+ },
+ "hook": {
+  "until": 15,
+  "items": [
+   {
+    "kind": "card",
+    "tag": "LANGGANAN PER BULAN",
+    "title": "ChatGPT Plus",
+    "value": "Rp349.000",
+    "swap": {
+     "at": 12,
+     "value": "ada versi gratis",
+     "tone": "good"
+    },
+    "w": 660
+   }
+  ]
+ },
+ "punch": [
+  9,
+  48,
+  64,
+  82,
+  111,
+  126
+ ],
+ "lines": [
+  {
+   "from": 0,
+   "split": 0,
+   "to": 8,
+   "key": [
+    0
+   ]
+  },
+  {
+   "from": 9,
+   "split": 12,
+   "to": 14,
+   "key": [
+    14
+   ]
+  },
+  {
+   "from": 15,
+   "split": 17,
+   "to": 24,
+   "key": [
+    18
+   ]
+  },
+  {
+   "from": 25,
+   "split": 26,
+   "to": 28
+  },
+  {
+   "from": 29,
+   "split": 32,
+   "to": 36,
+   "key": [
+    35
+   ]
+  },
+  {
+   "from": 37,
+   "split": 37,
+   "to": 39
+  },
+  {
+   "from": 40,
+   "split": 43,
+   "to": 47,
+   "key": [
+    43
+   ]
+  },
+  {
+   "from": 48,
+   "split": 49,
+   "to": 50
+  },
+  {
+   "from": 51,
+   "split": 54,
+   "to": 58,
+   "key": [
+    54
+   ]
+  },
+  {
+   "from": 59,
+   "split": 62,
+   "to": 63
+  },
+  {
+   "from": 64,
+   "split": 65,
+   "to": 69
+  },
+  {
+   "from": 70,
+   "split": 70,
+   "to": 76,
+   "key": [
+    70
+   ]
+  },
+  {
+   "from": 77,
+   "split": 78,
+   "to": 81
+  },
+  {
+   "from": 82,
+   "split": 83,
+   "to": 85,
+   "key": [
+    84
+   ]
+  },
+  {
+   "from": 86,
+   "split": 88,
+   "to": 93
+  },
+  {
+   "from": 94,
+   "split": 95,
+   "to": 100
+  },
+  {
+   "from": 101,
+   "split": 103,
+   "to": 107
+  },
+  {
+   "from": 108,
+   "split": 111,
+   "to": 117,
+   "key": [
+    111
+   ]
+  },
+  {
+   "from": 118,
+   "split": 119,
+   "to": 122
+  },
+  {
+   "from": 123,
+   "split": 123,
+   "to": 125
+  },
+  {
+   "from": 126,
+   "split": 126,
+   "to": 128
+  },
+  {
+   "from": 129,
+   "split": 130,
+   "to": 135
+  },
+  {
+   "from": 136,
+   "split": 136,
+   "to": 138
+  },
+  {
+   "from": 139,
+   "split": 139,
+   "to": 142
+  }
+ ],
+ "panels": [
+  {
+   "at": 15,
+   "char": "right",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "money",
+      "color": "accent"
+     },
+     "tag": "TAPI",
+     "title": "Ada 1 kondisi",
+     "text": "yang bikin bayar masuk akal",
+     "tone": "warn",
+     "w": 600
+    }
+   ]
+  },
+  {
+   "at": 25,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "1 · Ngobrol dan nulis",
+     "items": [
+      {
+       "at": 30,
+       "text": "ChatGPT gratis",
+       "doneAt": 31
+      },
+      {
+       "at": 32,
+       "text": "Chat teks biasa tanpa batas",
+       "doneAt": 36
+      },
+      {
+       "at": 37,
+       "text": "Selama tidak disalahgunakan",
+       "doneAt": 39
+      },
+      {
+       "at": 41,
+       "text": "Dibatasi: upload, gambar, suara, riset",
+       "tone": "warn"
+      }
+     ],
+     "w": 600
+    }
+   ]
+  },
+  {
+   "at": 48,
+   "char": "right",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "2 · Riset panjang",
+     "items": [
+      {
+       "at": 51,
+       "text": "Gemini gratis: Deep Research",
+       "doneAt": 55
+      },
+      {
+       "at": 56,
+       "text": "Fitur riset otomatis",
+       "doneAt": 58
+      },
+      {
+       "at": 59,
+       "text": "Jatah harian terbatas",
+       "tone": "warn"
+      }
+     ],
+     "w": 600
+    }
+   ]
+  },
+  {
+   "at": 64,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "code",
+      "color": "accent"
+     },
+     "tag": "KEBUTUHAN 3",
+     "title": "Bikin file dan jalankan kode",
+     "tone": "accent",
+     "w": 600
+    }
+   ]
+  },
+  {
+   "at": 70,
+   "char": "none",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "assets/img/bukti-claude-free.png",
+     "source": "claude.com/pricing · paket Free",
+     "mark": {
+      "at": 72,
+      "rects": [
+       {
+        "x": 43.25,
+        "y": 93.15,
+        "w": 40.34,
+        "h": 2.96
+       }
+      ]
+     },
+     "note": {
+      "at": 78,
+      "text": "jatah per 5 jam",
+      "x": 8,
+      "y": 30
+     },
+     "w": 720
+    }
+   ]
+  },
+  {
+   "at": 82,
+   "char": "right",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Plus layak kalau...",
+     "items": [
+      {
+       "at": 88,
+       "text": "Butuh model yang mikir lebih dalam",
+       "doneAt": 93
+      },
+      {
+       "at": 95,
+       "text": "AI mengerjakan tugas lintas aplikasi",
+       "doneAt": 100
+      }
+     ],
+     "w": 600
+    }
+   ]
+  },
+  {
+   "at": 101,
+   "char": "none",
+   "items": [
+    {
+     "kind": "row",
+     "items": [
+      {
+       "kind": "card",
+       "at": 103,
+       "tag": "MENTOK DI",
+       "title": "Upload dan gambar",
+       "tone": "warn",
+       "w": 430
+      },
+      {
+       "kind": "card",
+       "at": 111,
+       "tag": "PAKET MURAH",
+       "title": "ChatGPT Go",
+       "text": "±Rp75.000/bulan",
+       "tone": "good",
+       "w": 430
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 118,
+   "char": "none",
+   "items": [
+    {
+     "kind": "illus",
+     "name": "free-doors",
+     "steps": [
+      119,
+      120,
+      121,
+      124
+     ],
+     "labels": [
+      "Chat",
+      "Riset",
+      "File",
+      "Plus",
+      "Rp349rb",
+      "Cek versi gratis dulu"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 129,
+   "char": "none",
+   "items": [
+    {
+     "kind": "row",
+     "items": [
+      {
+       "kind": "card",
+       "at": 130,
+       "tag": "PILIH A",
+       "title": "Deep Research gratis vs berbayar",
+       "tone": "accent",
+       "w": 430
+      },
+      {
+       "kind": "card",
+       "at": 136,
+       "tag": "PILIH B",
+       "title": "ChatGPT Go cukup untuk apa?",
+       "tone": "sky",
+       "w": 430
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

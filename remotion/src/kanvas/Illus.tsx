@@ -9,7 +9,7 @@ import {A, bigCard, cardSkin, FONT_HEAD, K, SHADOW} from './theme';
  * Ilustrasi vektor beranimasi untuk panggung kanvas. Tiap ilustrasi digerakkan oleh `steps` (indeks kata):
  * tahap ke-n mulai saat kata steps[n] diucapkan. Semua digambar dengan kode (SVG/CSS), tanpa aset.
  */
-export type IllusName = 'flipbook' | 'recipe-code' | 'render' | 'skill-folder' | 'tiers' | 'screenrec' | 'doors' | 'recipe-kitchen' | 'mold' | 'snap' | 'effort-dial' | 'toc';
+export type IllusName = 'flipbook' | 'recipe-code' | 'render' | 'skill-folder' | 'tiers' | 'screenrec' | 'doors' | 'recipe-kitchen' | 'mold' | 'snap' | 'effort-dial' | 'toc' | 'free-doors';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
@@ -338,6 +338,62 @@ const Doors: React.FC<{steps?: number[]; start: number; labels?: string[]}> = ({
   );
 };
 
+/* ---------- free-doors: tiga pintu gratis terbuka satu per satu (0-2), pintu berbayar tetap terkunci dan gemboknya bergetar (3). labels: 0-2 nama pintu gratis, 3 nama pintu berbayar, 4 harga pintu berbayar, 5 kalimat bawah ---------- */
+const FreeDoors: React.FC<{steps?: number[]; start: number; labels?: string[]}> = ({steps, start, labels}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const at = useSteps(steps, start);
+  const opens = [useSpringAt(at(0), {damping: 11, stiffness: 120, mass: 0.8}), useSpringAt(at(1), {damping: 11, stiffness: 120, mass: 0.8}), useSpringAt(at(2), {damping: 11, stiffness: 120, mass: 0.8})];
+  const shakeT = frame - at(3);
+  const shake = shakeT >= 0 && shakeT < 26 ? Math.sin(shakeT * 1.6) * 16 * (1 - shakeT / 26) : 0;
+  const names = [labels?.[0] ?? 'Chat', labels?.[1] ?? 'Riset', labels?.[2] ?? 'File', labels?.[3] ?? 'Plus'];
+  return (
+    <div style={{position: 'relative', width: 940, height: 700}}>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 300, borderRadius: '32px 32px 0 0', background: `linear-gradient(180deg, ${K.teal}, #7FB7AE)`, overflow: 'hidden'}}>
+        {[[90, 60, 160], [560, 110, 120], [740, 40, 90]].map(([x, y, w], i) => (
+          <div key={i} style={{position: 'absolute', left: x + Math.sin((frame + i * 40) / 60) * 8, top: y, width: w, height: 36, borderRadius: 20, background: K.card, boxShadow: SHADOW}} />
+        ))}
+      </div>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 290, bottom: 0, borderRadius: '0 0 32px 32px', background: K.paper2, boxShadow: '0 -8px 16px -10px rgba(60,35,10,.4)'}} />
+      {names.map((name, i) => {
+        const ap = spring({frame: frame - start - i * 4, fps, config: {damping: 12, stiffness: 170, mass: 0.6}});
+        const paid = i === 3;
+        const o = paid ? 0 : opens[i];
+        const x = 40 + i * 220;
+        return (
+          <div key={i} style={{position: 'absolute', left: x, top: 180, width: 160, opacity: Math.min(1, ap * 2), transform: `translateY(${(1 - ap) * 80}px)`}}>
+            <div style={{textAlign: 'center', fontFamily: FONT_HEAD, fontWeight: 800, fontSize: 38, color: paid || o > 0.3 ? K.ink : K.soft, marginBottom: 14, whiteSpace: 'nowrap'}}>{name}</div>
+            <div style={{position: 'relative', height: 340, perspective: 600}}>
+              <div style={{position: 'absolute', inset: 0, borderRadius: '80px 80px 0 0', background: '#1E2C46', overflow: 'hidden'}}>
+                <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(70% 60% at 50% 70%, #FFE6A6, #F2C14E 50%, #E9A93B)', opacity: o}} />
+                {!paid && (
+                  <div style={{position: 'absolute', left: 0, right: 0, top: 150, textAlign: 'center', fontFamily: FONT_HEAD, fontWeight: 900, fontSize: 46, color: K.ink, opacity: o, transform: `scale(${0.6 + 0.4 * o})`}}>Rp0</div>
+                )}
+              </div>
+              <div style={{position: 'absolute', inset: 0, borderRadius: '80px 80px 0 0', background: paid ? K.ink : A(), transformOrigin: 'left center', transform: `rotateY(${-74 * o}deg)`, boxShadow: 'inset -10px 0 0 rgba(0,0,0,.18)'}}>
+                {paid && (
+                  <div style={{position: 'absolute', left: 55, top: 170, width: 50, height: 44, transform: `rotate(${shake}deg)`, transformOrigin: '50% 0'}}>
+                    <div style={{position: 'absolute', left: 9, top: -24, width: 32, height: 34, border: `8px solid ${K.sun}`, borderBottom: 'none', borderRadius: '18px 18px 0 0'}} />
+                    <div style={{position: 'absolute', inset: 0, borderRadius: 9, background: K.sun, boxShadow: SHADOW}} />
+                  </div>
+                )}
+              </div>
+            </div>
+            {paid && labels?.[4] && (
+              <div style={{marginTop: 14, textAlign: 'center', fontFamily: FONT_HEAD, fontWeight: 800, fontSize: 30, color: K.bad, whiteSpace: 'nowrap'}}>{labels[4]}</div>
+            )}
+          </div>
+        );
+      })}
+      {labels?.[5] && (
+        <div style={{position: 'absolute', left: 0, right: 0, bottom: 22, display: 'flex', justifyContent: 'center'}}>
+          <div style={{fontFamily: FONT_HEAD, fontWeight: 800, fontSize: 36, color: K.ink, background: K.card, padding: '10px 26px', borderRadius: 14, boxShadow: SHADOW, opacity: opens[2]}}>{labels[5]}</div>
+        </div>
+      )}
+    </div>
+  );
+};
+
 /* ---------- recipe-kitchen: resep ditulis (0), masuk laptop (1), video keluar (2) ---------- */
 const RecipeKitchen: React.FC<{steps?: number[]; start: number; labels?: string[]}> = ({steps, start, labels}) => {
   const frame = useCurrentFrame();
@@ -613,7 +669,7 @@ const Toc: React.FC<{steps?: number[]; start: number; labels?: string[]}> = ({st
 };
 const useSpringAtToc = (start: number) => useSpringAt(start);
 
-export const ILLUS_W: Record<IllusName, number> = {flipbook: 600, 'recipe-code': 620, render: 640, 'skill-folder': 600, tiers: 940, screenrec: 340, doors: 940, 'recipe-kitchen': 600, mold: 600, snap: 600, 'effort-dial': 600, toc: 600};
+export const ILLUS_W: Record<IllusName, number> = {flipbook: 600, 'recipe-code': 620, render: 640, 'skill-folder': 600, tiers: 940, screenrec: 340, doors: 940, 'free-doors': 940, 'recipe-kitchen': 600, mold: 600, snap: 600, 'effort-dial': 600, toc: 600};
 
 export const Illus: React.FC<{name: IllusName; steps?: number[]; start: number; labels?: string[]}> = ({name, steps, start, labels}) => {
   switch (name) {
@@ -631,6 +687,8 @@ export const Illus: React.FC<{name: IllusName; steps?: number[]; start: number; 
       return <ScreenRec steps={steps} start={start} />;
     case 'doors':
       return <Doors steps={steps} start={start} labels={labels} />;
+    case 'free-doors':
+      return <FreeDoors steps={steps} start={start} labels={labels} />;
     case 'recipe-kitchen':
       return <RecipeKitchen steps={steps} start={start} labels={labels} />;
     case 'mold':
