@@ -5,7 +5,7 @@ description: Belajar dari konten Aulia Rahman yang sudah diposting. Tarik angka 
 
 # Belajar dari konten yang sudah tayang
 
-Tujuan: mengubah angka post menjadi aturan yang memperbaiki naskah berikutnya. Bukan laporan analitik. Setiap temuan harus berakhir sebagai satu dari tiga hal: aturan baru, aturan yang diubah, atau "belum cukup data".
+Tujuan: memperbaiki skill di repo ini (`naskah`, `ide-konten`, `hook`, `video-karakter`, dan seterusnya) supaya konten berikutnya mendapat views lebih baik. Angka post hanya bahan; hasil akhirnya adalah skill yang berubah. Bukan laporan analitik. Setiap temuan harus berakhir sebagai satu dari tiga hal: aturan baru, aturan yang diubah, atau "belum cukup data".
 
 Baca dulu [tab-performa-pelajaran.md](references/tab-performa-pelajaran.md) (kolom, tingkat bukti, aturan tulis). Sheet: content bank di `CLAUDE.md`. Tab arsip jangan dibaca penuh; pakai `.claude/skills/arsip/references/baca-arsip-hemat.md`.
 
@@ -92,13 +92,20 @@ Dalam satu panggilan per tab (pola tulis di referensi):
 - **Pelajaran**: satu baris per aturan. Aturan yang sudah ada diperbarui (tambah bukti, ubah tingkat, atau tandai `gugur`), jangan membuat baris kembar. Aturan baru dari `dugaan` tidak masuk ke yang dibaca skill lain sampai naik ke `indikasi`.
 - Jangan mengubah tab lain. Status baris Talking Head menjadi `posting` hanya bila pengguna menyatakan sudah tayang dan baris itu belum berstatus tersebut.
 
-## 7. Laporan di chat
+## 7. Terapkan ke skill
+Ini langkah yang membuat `/belajar` berguna. Setelah Performa dan Pelajaran ditulis:
+1. Untuk tiap pelajaran `indikasi` atau `terbukti` yang baru atau berubah, cari skill yang memuat aturan terkait (`naskah`, `ide-konten`, `hook`, `video-karakter`, `video-faceless`, `aulia-brand`) dan edit teksnya langsung: tambah, ubah, atau hapus aturan yang bertentangan. Tulis sebagai kecenderungan dengan label tanggal dan tingkat bukti ("per <tanggal>, indikasi"), bukan larangan.
+2. Pelajaran `dugaan` tidak mengubah skill. Perubahan pada bobot `skor-ide.md` tetap butuh persetujuan Aul sampai n ≥ 20.
+3. Aturan yang `gugur` dihapus atau dikoreksi di skill tempat ia tertulis.
+4. Commit dan push perubahan skill (satu commit, pesan menyebut pelajaran PL-xxx yang mendasari), tanpa membuat pull request kecuali diminta.
+
+## 8. Laporan di chat
 Jangan mengulang seluruh tabel. Urutan:
 1. **Satu paragraf inti**: apa yang paling jelas berhasil dan paling jelas tidak, dalam bahasa biasa.
 2. **Yang berhasil / yang tidak**: masing-masing maksimal 3-5 poin, tiap poin berisi pola, bukti (n dan selisih), tingkat bukti, dan satu kalimat mekanisme. Poin `dugaan` dipisah di bawah "Masih dugaan".
 3. **Post tembus dan post terendah**: ID, hook yang tayang, rasio, titik patah corong.
 4. **Kalibrasi uji buta**: cocok atau meleset, dengan angkanya.
-5. **Perubahan yang diusulkan** untuk `/naskah` dan `/ide-konten`, dan yang perlu diputuskan pengguna (mengubah aturan yang tertulis di skill lain butuh persetujuan pengguna; skill ini hanya mengusulkan).
+5. **Perubahan pada skill**: yang sudah diterapkan (file dan baris) dan yang perlu diputuskan pengguna.
 6. **Tes berikutnya**: maksimal tiga, masing-masing satu variabel.
 7. Data yang kurang (metrik yang tidak tersedia, post tanpa naskah, sampel kecil) dan tautan sheet.
 
