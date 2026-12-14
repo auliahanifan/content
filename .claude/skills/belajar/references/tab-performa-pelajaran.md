@@ -37,6 +37,12 @@ Spreadsheet yang sama dengan content bank (link di `CLAUDE.md`). Jika tab belum 
 
 Angka yang tidak tersedia dikosongkan, bukan 0.
 
+Aturan baris tambahan:
+- Hook tayang TikTok diambil dari judul video; Instagram dari kalimat pertama caption, dengan dasar kesimpulannya di Catatan.
+- Metrik basi (Buffer `metricsUpdatedAt` lebih dari 2 hari lalu): isi Views, kosongkan Rasio, Tingkat, rata-rata tonton, dan per-1k.
+- Post umur di bawah 45 hari diperbarui tiap `/belajar`: ganti angka, hitung ulang Median acuan, Rasio, Tingkat, lalu ubah Diukur. Simpan TikTok tidak disediakan Buffer, biarkan nilai lama atau kosong dan tulis di Catatan.
+- Pasangan A/B tidak sengaja: tulis "versi 1" atau "versi 2", selisih jam unggah, dan hook tiap versi di Catatan.
+
 ## Pelajaran (satu baris per aturan)
 | Kolom | Isi |
 |---|---|

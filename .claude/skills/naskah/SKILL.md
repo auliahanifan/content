@@ -98,7 +98,7 @@ Hook menentukan penonton berhenti scroll atau tidak. Ini tahap terpenting; janga
 
 Untuk tiap hook dan tiap persona: BERHENTI atau SCROLL, tebakan isi video, dan alasan; lalu 3 hook terkuat per persona, dan masalah utama hook yang di-scroll kedua persona. Jika tebakan soal isi video meleset dari naskah, hook itu gugur. Jika pilihannya berbeda dari pilihan Anda, ikuti pilihannya. Hook yang di-scroll kedua persona ditulis ulang dan diuji lagi dengan subagent **baru** (jangan memakai ulang subagent yang sudah melihat versi lama). Maksimal dua putaran; jika masih kalah di kedua persona, laporkan ide itu berpotensi rendah, jangan dipaksa.
 
-**e. Pilih** 1 hook utama + 2 cadangan dari **pola yang berbeda**, supaya cadangan bisa dipakai untuk uji A/B saat posting. Ringkasan uji buta disimpan di kolom **Hasil uji**, dan potensinya di kolom **Potensi** (aturan di tahap 6).
+**e. Pilih** 1 hook utama + 2 cadangan dari **pola yang berbeda**, supaya cadangan bisa dipakai untuk uji A/B saat posting. Uji A/B saat posting harus disengaja: isi sama, jeda unggah minimal 3 jam, dan **hook baru diunggah lebih dulu** supaya efek hook tidak tercampur dengan efek urutan (pada pasangan tidak sengaja di akun ini, versi kedua selalu lebih ditonton di Instagram). Catat jam dan hook tiap versi di kolom Catatan review. Ringkasan uji buta disimpan di kolom **Hasil uji**, dan potensinya di kolom **Potensi** (aturan di tahap 6).
 
 Gerbang ini menaikkan peluang, bukan menjamin viral. Jangan menyebut hook "pasti viral" di laporan; yang membuktikan adalah data retensi 3 detik setelah posting.
 
@@ -256,7 +256,7 @@ Tulis satu baris per ide ke tab **Naskah** (kolom dan aturan di [tab-talking-hea
 - Sumber: sumber dari lembar fakta, `<judul> (<tanggal>) <url>`.
 - Challenge teknis: dari langkah 4a.
 - Catatan review: verdict dan temuan reviewer brand, ringkas.
-- Potensi: dari uji buta hook utama. `Tertinggi` = kedua persona berhenti di semua putaran; `Tinggi` = kedua persona berhenti, atau persona Pemula AI berhenti dengan alasan "ini soal gue" atau "bisa langsung saya pakai" (`Tinggi (pemula)`); `Sedang (owner)` = hanya persona Owner yang berhenti; `Rendah` = kedua persona scroll setelah dua putaran. Ini perkiraan, bukan jaminan views.
+- Potensi: dari uji buta hook utama. `Tertinggi` = kedua persona berhenti di semua putaran; `Tinggi` = kedua persona berhenti, atau persona Pemula AI berhenti dengan alasan "ini soal gue" atau "bisa langsung saya pakai" (`Tinggi (pemula)`); `Sedang (owner)` = hanya persona Owner yang berhenti; `Rendah` = kedua persona scroll setelah dua putaran. Bila uji buta **tidak sah** (kalibrasi persona gagal) atau tidak dijalankan, atau hook diganti setelah uji, tulis Potensi `proksi: belum diuji` dan jangan memberi `Tinggi`. Di akun ini `Tinggi (pemula)` tembus 3 dari 4 di Instagram, sedangkan `Tinggi` tanpa kualifikasi 0 dari 4 dan dua naskah tanpa uji sah (TH-193, TH-210) hasilnya rendah. Ini perkiraan, bukan jaminan views.
 - Hasil uji: `Uji buta <YYYY-MM-DD>.` lalu per persona BERHENTI/SCROLL + alasan singkat, dan hook lama yang gugur beserta masalahnya.
 
 Di chat, urutkan saran posting dari Potensi tertinggi.

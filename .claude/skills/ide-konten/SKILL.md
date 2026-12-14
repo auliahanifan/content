@@ -14,6 +14,11 @@ Baca tab CORE dan Talking Head. Untuk ArchiveTH jangan dibaca penuh: ambil ID te
 
 Bila tab `Pelajaran` ada, baca baris berstatus `indikasi`/`terbukti` yang Dipakai oleh-nya menyebut `ide-konten` (hasil `/belajar`). Pakai sebagai kecenderungan saat menyaring: utamakan jenis ide dan sudut yang terbukti ditonton, hindari yang berulang gagal. Ide yang sengaja menyimpang dari aturan boleh tetap ditulis, tandai di Kenapa bisa viral sebagai uji.
 
+Pola yang sudah terlihat di akun ini (per 14 Des 2026, indikasi; cek `Pelajaran` untuk versi terbaru):
+- Topik cara hemat atau bikin sendiri yang bisa langsung dicoba menghasilkan simpan 12 sampai 47 per 1.000 views di Instagram dan jadi post TikTok terbaik. Berita AI murni (fitur baru, ketentuan platform, insiden) hanya di sekitar median atau di bawahnya.
+- Karena itu, ide berita tetap boleh, tetapi tulis di Sudut Aul **satu langkah praktik yang bisa disimpan** (aturan, prompt, atau pengaturan), bukan hanya penjelasan apa yang berubah.
+- Instagram dan TikTok bisa menilai topik yang sama berlawanan. Catat platform tujuan di Kenapa bisa viral bila ide dibuat untuk salah satunya.
+
 ## 2. Kumpulkan bahan
 Audiens: owner dan tim kecil yang operasionalnya menyita waktu, **serta orang Indonesia yang baru belajar memakai AI untuk kerja** (karyawan, freelancer, mahasiswa). Hari ini dihitung dari tanggal sistem.
 
