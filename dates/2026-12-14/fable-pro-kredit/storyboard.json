@@ -1,0 +1,554 @@
+{
+ "style": "kanvas",
+ "series": "sing-murah-wae",
+ "topic": "Sing Murah Wae · Fable di Pro",
+ "tail": 1.5,
+ "keywords": [
+  5
+ ],
+ "captionMerge": [
+  {
+   "from": 16,
+   "to": 19,
+   "text": "Fable 5.2"
+  },
+  {
+   "from": 84,
+   "to": 86,
+   "text": "5.5."
+  },
+  {
+   "from": 143,
+   "to": 145,
+   "text": "80 dolar"
+  },
+  {
+   "from": 148,
+   "to": 149,
+   "text": "2 juta"
+  }
+ ],
+ "seriesLine": {
+  "from": 201,
+  "to": 203
+ },
+ "loop": {
+  "text": "Hitungan Max di akhir",
+  "from": 63,
+  "until": 137
+ },
+ "punch": [
+  5,
+  20,
+  40,
+  78,
+  111,
+  175
+ ],
+ "hook": {
+  "until": 15,
+  "items": [
+   {
+    "kind": "card",
+    "tag": "FABLE DI CLAUDE PRO",
+    "title": "Ada di menu",
+    "value": "Termasuk?",
+    "swap": {
+     "at": 12,
+     "value": "Ditagih terpisah",
+     "tone": "warn"
+    },
+    "w": 620
+   }
+  ]
+ },
+ "lines": [
+  {
+   "from": 0,
+   "split": 3,
+   "to": 6,
+   "key": [
+    5
+   ]
+  },
+  {
+   "from": 7,
+   "split": 11,
+   "to": 15,
+   "key": [
+    13
+   ]
+  },
+  {
+   "from": 16,
+   "split": 20,
+   "to": 24
+  },
+  {
+   "from": 25,
+   "split": 27,
+   "to": 30
+  },
+  {
+   "from": 31,
+   "split": 31,
+   "to": 36
+  },
+  {
+   "from": 37,
+   "split": 40,
+   "to": 44,
+   "key": [
+    41
+   ]
+  },
+  {
+   "from": 45,
+   "split": 47,
+   "to": 50
+  },
+  {
+   "from": 51,
+   "split": 53,
+   "to": 59
+  },
+  {
+   "from": 60,
+   "split": 60,
+   "to": 62
+  },
+  {
+   "from": 63,
+   "split": 65,
+   "to": 67
+  },
+  {
+   "from": 68,
+   "split": 68,
+   "to": 71
+  },
+  {
+   "from": 72,
+   "split": 74,
+   "to": 75
+  },
+  {
+   "from": 76,
+   "split": 78,
+   "to": 86
+  },
+  {
+   "from": 87,
+   "split": 87,
+   "to": 87
+  },
+  {
+   "from": 88,
+   "split": 89,
+   "to": 92
+  },
+  {
+   "from": 93,
+   "split": 94,
+   "to": 97
+  },
+  {
+   "from": 98,
+   "split": 99,
+   "to": 102
+  },
+  {
+   "from": 103,
+   "split": 103,
+   "to": 107
+  },
+  {
+   "from": 108,
+   "split": 112,
+   "to": 114
+  },
+  {
+   "from": 115,
+   "split": 116,
+   "to": 119
+  },
+  {
+   "from": 120,
+   "split": 120,
+   "to": 124
+  },
+  {
+   "from": 125,
+   "split": 127,
+   "to": 133
+  },
+  {
+   "from": 134,
+   "split": 134,
+   "to": 136
+  },
+  {
+   "from": 137,
+   "split": 137,
+   "to": 138
+  },
+  {
+   "from": 139,
+   "split": 143,
+   "to": 146
+  },
+  {
+   "from": 147,
+   "split": 147,
+   "to": 155
+  },
+  {
+   "from": 156,
+   "split": 157,
+   "to": 166
+  },
+  {
+   "from": 167,
+   "split": 171,
+   "to": 177
+  },
+  {
+   "from": 178,
+   "split": 178,
+   "to": 181
+  },
+  {
+   "from": 182,
+   "split": 184,
+   "to": 187
+  },
+  {
+   "from": 188,
+   "split": 189,
+   "to": 197
+  },
+  {
+   "from": 198,
+   "split": 199,
+   "to": 200
+  },
+  {
+   "from": 201,
+   "split": 201,
+   "to": 203
+  },
+  {
+   "from": 204,
+   "split": 205,
+   "to": 209
+  },
+  {
+   "from": 210,
+   "split": 213,
+   "to": 219
+  },
+  {
+   "from": 220,
+   "split": 220,
+   "to": 222
+  }
+ ],
+ "panels": [
+  {
+   "at": 16,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "assets/img/bukti-fable.png",
+     "source": "support.claude.com · Claude Fable models on your plan, 9 Nov 2026",
+     "w": 600,
+     "mark": {
+      "at": 20,
+      "rects": [
+       {
+        "x": 14.52,
+        "y": 84.29,
+        "w": 45.14,
+        "h": 3.33
+       }
+      ]
+     },
+     "note": {
+      "at": 22,
+      "text": "Pro: di luar paket",
+      "x": 8,
+      "y": 103
+     }
+    }
+   ]
+  },
+  {
+   "at": 25,
+   "char": "right",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "flow",
+     "items": [
+      {
+       "at": 27,
+       "emoji": "🍚",
+       "label": "lauk standar: termasuk paket",
+       "tone": "good"
+      },
+      {
+       "at": 31,
+       "emoji": "🍗",
+       "label": "ayam bakar spesial: per porsi",
+       "tone": "warn"
+      }
+     ],
+     "op": "+"
+    }
+   ]
+  },
+  {
+   "at": 37,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "USAGE CREDITS",
+     "title": "Dibayar sesuai pakai",
+     "text": "di luar langganan Pro",
+     "tone": "warn",
+     "icon": {
+      "name": "money",
+      "color": "warn"
+     },
+     "w": 560
+    }
+   ]
+  },
+  {
+   "at": 45,
+   "char": "right",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "row",
+     "items": [
+      {
+       "kind": "card",
+       "at": 51,
+       "tag": "INPUT · per juta token",
+       "title": "Yang Anda ketik",
+       "value": "$8",
+       "tone": "accent",
+       "w": 330
+      },
+      {
+       "kind": "card",
+       "at": 58,
+       "tag": "OUTPUT · per juta token",
+       "title": "Jawaban model",
+       "value": "$40",
+       "tone": "warn",
+       "w": 330
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 63,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "chip",
+     "text": "Hitungan Max · sebentar lagi",
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "at": 72,
+   "char": "left",
+   "pose": "stop",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "ALASAN RESMI",
+     "title": "Tidak ditulis",
+     "tone": "warn",
+     "icon": {
+      "name": "warning",
+      "color": "warn"
+     },
+     "w": 520
+    }
+   ]
+  },
+  {
+   "at": 76,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "row",
+     "items": [
+      {
+       "kind": "card",
+       "at": 80,
+       "tag": "FABLE 5.2 · output",
+       "title": "per juta token",
+       "value": "$40",
+       "tone": "warn",
+       "w": 380
+      },
+      {
+       "kind": "card",
+       "at": 83,
+       "tag": "OPUS 5.5 · output",
+       "title": "per juta token",
+       "value": "$20",
+       "tone": "good",
+       "w": 380
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 87,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "stepper",
+     "items": [
+      {
+       "at": 88,
+       "text": "Settings, lalu Usage"
+      },
+      {
+       "at": 93,
+       "text": "Batas belanja bulanan"
+      },
+      {
+       "at": 98,
+       "text": "Opsional: matikan usage credits"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 108,
+   "char": "right",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "DI PAKET MAX",
+     "title": "Fable termasuk, sampai",
+     "value": "50%",
+     "text": "limit mingguan",
+     "tone": "accent",
+     "stamp": {
+      "at": 125,
+      "text": "Lewat itu: credits / ganti model",
+      "tone": "warn"
+     },
+     "w": 560
+    }
+   ]
+  },
+  {
+   "at": 137,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Hitungan titik impas",
+     "items": [
+      {
+       "at": 139,
+       "text": "Max $100 − Pro $20 = $80",
+       "doneAt": 146
+      },
+      {
+       "at": 147,
+       "text": "$80 ÷ $40 = 2 juta token output",
+       "doneAt": 155
+      },
+      {
+       "at": 156,
+       "text": "Jatah Max: limit, bukan token",
+       "doneAt": 166,
+       "tone": "warn"
+      },
+      {
+       "at": 167,
+       "text": "Tagihan Fable rutin di atas $80: Max layak dihitung",
+       "doneAt": 177
+      },
+      {
+       "at": 178,
+       "text": "Bukan otomatis lebih murah",
+       "doneAt": 181,
+       "tone": "warn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 182,
+   "char": "right",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "clock",
+      "color": "warn"
+     },
+     "tag": "CEK DULU",
+     "title": "Model murah sudah cukup?",
+     "text": "Fable cepat menghabiskan limit",
+     "tone": "warn",
+     "w": 560
+    }
+   ]
+  },
+  {
+   "at": 204,
+   "char": "left",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "ATURAN",
+     "title": "Pasang batas dulu, hitung belakangan",
+     "tone": "good",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 210,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "ui",
+     "ui": "comments",
+     "meta": "Komentar",
+     "button": "Tugas apa yang layak dibayar model termahal?",
+     "buttonAt": 220
+    }
+   ]
+  }
+ ]
+}

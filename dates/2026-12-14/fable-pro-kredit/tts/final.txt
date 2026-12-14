@@ -1,0 +1,15 @@
+Pakai Claude Pro? Pasang batas belanja dulu. Fable ada di menu, tapi ditagih terpisah dari langganan.
+
+Fable lima koma dua tidak masuk batas paket Pro. Kayak warung: lauk standar sudah termasuk, ayam bakar spesial dihitung per porsi. Porsinya dibayar lewat usage credits, dibayar sesuai pakai. Tarifnya per juta token, potongan kata, beda untuk input yang Anda ketik dan output jawabannya. Angkanya di layar. Hitungan kapan Max layak dilirik, saya kasih sebentar lagi.
+
+Alasan resminya nggak ditulis. Yang tertulis: tarif API Fable dua kali Opus lima koma lima.
+
+Langkahnya. Satu, buka Settings, lalu Usage. Dua, pasang batas belanja bulanan. Tiga, nggak mau bayar Fable? Matikan usage credits di situ.
+
+Sebelum hitung ke Max, ada satu syarat. Di Max, Fable termasuk paket cuma sampai separuh limit mingguan. Lewat itu, lanjut lewat usage credits kalau Anda aktifkan, atau ganti model.
+
+Sekarang hitungannya. Selisih Max dan Pro delapan puluh dolar sebulan, setara dua juta token output Fable di tarif API. Tapi jatah Fable di Max dihitung dari limit mingguan, bukan token. Kalau tagihan Fable Anda rutin di atas itu, Max layak dihitung, bukan otomatis lebih murah.
+
+Fable juga menghabiskan limit lebih cepat, jadi cek dulu apa model yang lebih murah sudah cukup. Kalau sama-sama beres... Sing Murah Wae.
+
+Aturannya: pasang batas dulu, hitung belakangan. Tugas apa yang menurut Anda layak dibayar pakai model termahal? Tulis di komentar.

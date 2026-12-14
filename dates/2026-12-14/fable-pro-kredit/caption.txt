@@ -1,0 +1,19 @@
+Fable di menu Claude Pro bukan berarti termasuk paket. Di Pro, Fable dibayar lewat usage credits dengan tarif API.
+
+Yang bisa langsung dilakukan:
+1. Buka Settings, lalu Usage.
+2. Pasang batas belanja bulanan untuk usage credits.
+3. Matikan usage credits bila Anda tidak ingin membayar Fable.
+
+Hitungan titik impas (dicek 14 Des 2026, dalam dolar):
+- Max 100 dolar dikurangi Pro 20 dolar = 80 dolar per bulan.
+- Fable 5.2: 8 dolar per juta token input, 40 dolar per juta token output. 80 dolar setara 2 juta token output (jika semuanya output), atau 10 juta token input tanpa cache.
+- Bila tagihan Fable Anda rutin di atas 80 dolar sebulan, Max layak dihitung. Di Max, Fable termasuk paket hanya sampai 50% limit mingguan, dan limit itu tidak dipublikasikan dalam token, jadi ini perbandingan uang, bukan kapasitas.
+- Promo Fable untuk Pro (9 sampai 16 November 2026) sudah selesai.
+
+Sumber: support.claude.com (Claude Fable models on your plan; Manage usage credits), claude.com/pricing, platform.claude.com/docs (pricing).
+Suara pada video ini dibuat dengan AI.
+
+Tugas apa yang menurut Anda layak dibayar pakai model termahal? Tulis di komentar.
+
+#RumitJadiJelas #SingMurahWae
