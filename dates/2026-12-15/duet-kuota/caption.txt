@@ -1,4 +1,4 @@
-Limit Claude habis padahal jarang chat? Cek Claude Duet.
+Limit Claude cepat habis padahal jarang chat? Bisa jadi karena Claude Duet.
 
 Claude Duet ada di paket Pro, Max, Ultra, dan Team tanpa biaya tambahan, tetapi memakai limit yang sama dengan paket Anda. Brief pagi dan check-in tidak masuk limit 5 jam, tetapi masuk limit mingguan, sehingga limit mingguan bisa habis lebih cepat daripada kalau Anda hanya chat.
 
@@ -9,10 +9,10 @@ Tiga cara hemat (dari halaman bantuan Anthropic):
 Ingin berhenti total sementara? Pilih "Pause all scheduled tasks" di pengaturan Claude Duet. Semuanya bisa dinyalakan lagi kapan saja.
 
 Yang perlu diketahui:
-- Saat limit habis, brief pagi dan check-in berhenti sampai limit reset. Rutinitas lain hanya lanjut bila usage credits (bayar per pemakaian) Anda nyalakan.
-- Pekerjaan besar seperti dek slide atau model keuangan, Claude Fable 5.2, dan effort tinggi memakai limit lebih banyak.
+- Saat limit habis, brief pagi dan check-in berhenti sampai limit reset. Rutinitas lain hanya lanjut bila usage credits (bayar per pemakaian) Anda nyalakan. Di paket Team, admin bisa mengizinkan brief pagi dan check-in memakai usage credits.
+- Pekerjaan besar seperti dek slide atau model keuangan, serta Claude Fable 5.2 dan effort tinggi (di paket yang menyediakannya), memakai limit lebih banyak.
 - Paket Team: Claude Duet menyala otomatis 17 Desember 2026 kecuali owner mematikannya.
-- Anthropic tidak memublikasikan angka pasti limit 5 jam maupun mingguan.
+- Halaman bantuan Anthropic tidak menyebut angka pasti limit 5 jam maupun mingguan.
 
 Sumber: support.claude.com (Get started with Claude Duet; Manage usage credits for paid Claude plans), dicek 15 Des 2026.
 Suara pada video ini dibuat dengan AI.

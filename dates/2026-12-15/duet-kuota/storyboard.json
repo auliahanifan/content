@@ -1,0 +1,493 @@
+{
+ "style": "kanvas",
+ "series": "sing-murah-wae",
+ "topic": "Sing Murah Wae · Claude Duet",
+ "tail": 1.5,
+ "keywords": [
+  3,
+  72,
+  135
+ ],
+ "captionMerge": [
+  {
+   "from": 183,
+   "to": 186,
+   "text": "Episode 2 dari 4."
+  },
+  {
+   "from": 67,
+   "to": 68,
+   "text": "5 jam."
+  }
+ ],
+ "seriesLine": {
+  "from": 180,
+  "to": 182
+ },
+ "loop": {
+  "text": "3 cara hemat di akhir",
+  "from": 28,
+  "until": 141
+ },
+ "hook": {
+  "until": 6,
+  "items": [
+   {
+    "kind": "card",
+    "tag": "LIMIT MINGGUAN CLAUDE",
+    "title": "Jarang chat",
+    "value": "Aman",
+    "swap": {
+     "at": 3,
+     "value": "Cepat habis?",
+     "tone": "warn"
+    },
+    "w": 620
+   }
+  ]
+ },
+ "punch": [
+  3,
+  45,
+  72,
+  107,
+  145
+ ],
+ "lines": [
+  {
+   "from": 0,
+   "split": 2,
+   "to": 6,
+   "key": [
+    3
+   ]
+  },
+  {
+   "from": 7,
+   "split": 10,
+   "to": 12
+  },
+  {
+   "from": 13,
+   "split": 14,
+   "to": 19,
+   "key": [
+    15
+   ]
+  },
+  {
+   "from": 20,
+   "split": 23,
+   "to": 27
+  },
+  {
+   "from": 28,
+   "split": 28,
+   "to": 34
+  },
+  {
+   "from": 35,
+   "split": 39,
+   "to": 44
+  },
+  {
+   "from": 45,
+   "split": 45,
+   "to": 49
+  },
+  {
+   "from": 50,
+   "split": 52,
+   "to": 58
+  },
+  {
+   "from": 59,
+   "split": 63,
+   "to": 68
+  },
+  {
+   "from": 69,
+   "split": 69,
+   "to": 72,
+   "key": [
+    72
+   ]
+  },
+  {
+   "from": 73,
+   "split": 75,
+   "to": 80
+  },
+  {
+   "from": 81,
+   "split": 83,
+   "to": 85
+  },
+  {
+   "from": 86,
+   "split": 91,
+   "to": 97
+  },
+  {
+   "from": 98,
+   "split": 101,
+   "to": 106
+  },
+  {
+   "from": 107,
+   "split": 108,
+   "to": 113,
+   "key": [
+    110
+   ]
+  },
+  {
+   "from": 114,
+   "split": 118,
+   "to": 125
+  },
+  {
+   "from": 126,
+   "split": 130,
+   "to": 136,
+   "key": [
+    135
+   ]
+  },
+  {
+   "from": 137,
+   "split": 137,
+   "to": 140
+  },
+  {
+   "from": 141,
+   "split": 141,
+   "to": 143
+  },
+  {
+   "from": 144,
+   "split": 145,
+   "to": 151
+  },
+  {
+   "from": 152,
+   "split": 153,
+   "to": 157
+  },
+  {
+   "from": 158,
+   "split": 159,
+   "to": 166
+  },
+  {
+   "from": 167,
+   "split": 167,
+   "to": 171
+  },
+  {
+   "from": 172,
+   "split": 172,
+   "to": 176
+  },
+  {
+   "from": 177,
+   "split": 180,
+   "to": 182
+  },
+  {
+   "from": 183,
+   "split": 183,
+   "to": 186
+  },
+  {
+   "from": 187,
+   "split": 187,
+   "to": 196
+  },
+  {
+   "from": 197,
+   "split": 197,
+   "to": 199
+  }
+ ],
+ "panels": [
+  {
+   "at": 7,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "FITUR CLAUDE",
+     "title": "Claude Duet",
+     "text": "asisten yang kerja sendiri",
+     "icon": {
+      "name": "sparkle",
+      "color": "accent"
+     },
+     "w": 560
+    }
+   ]
+  },
+  {
+   "at": 20,
+   "char": "left",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Ada di paket berbayar",
+     "items": [
+      {
+       "at": 23,
+       "text": "Pro",
+       "doneAt": 23
+      },
+      {
+       "at": 24,
+       "text": "Max",
+       "doneAt": 24
+      },
+      {
+       "at": 25,
+       "text": "Ultra",
+       "doneAt": 25
+      },
+      {
+       "at": 27,
+       "text": "Team",
+       "doneAt": 27
+      },
+      {
+       "at": 27,
+       "text": "Free: tidak ada",
+       "tone": "bad",
+       "strikeAt": 28
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 35,
+   "char": "right",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "ANGGAPAN",
+     "title": "Kerja latar belakang",
+     "value": "bonus, gratis limit",
+     "strikeAt": 45,
+     "tone": "warn",
+     "w": 560
+    }
+   ]
+  },
+  {
+   "at": 45,
+   "char": "none",
+   "pose": "stop",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "assets/img/bukti-kuota.png",
+     "source": "support.claude.com · Get started with Claude Duet",
+     "w": 760,
+     "mark": {
+      "at": 66,
+      "rects": [
+       {
+        "x": 26.09,
+        "y": 66.59,
+        "w": 64.03,
+        "h": 5.62
+       },
+       {
+        "x": 9.09,
+        "y": 73.47,
+        "w": 30.4,
+        "h": 5.62
+       }
+      ]
+     },
+     "note": {
+      "at": 71,
+      "text": "brief & check-in: limit mingguan",
+      "x": 6,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 81,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "SEBERAPA CEPAT?",
+     "title": "Angkanya tidak disebut",
+     "icon": {
+      "name": "warning",
+      "color": "warn"
+     },
+     "tone": "warn",
+     "w": 560
+    }
+   ]
+  },
+  {
+   "at": 86,
+   "char": "right",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "icon",
+     "icon": {
+      "name": "user",
+      "color": "accent"
+     },
+     "size": 300,
+     "label": "staf yang kerja sendiri",
+     "labelAt": 91,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "at": 98,
+   "char": "none",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "illus",
+     "name": "limit-meter",
+     "steps": [
+      98
+     ],
+     "labels": [
+      "Limit mingguan",
+      "Brief pagi",
+      "Check-in",
+      "Rutinitas"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 114,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Kalau limit habis",
+     "items": [
+      {
+       "at": 118,
+       "text": "Brief pagi & check-in: berhenti sampai reset",
+       "doneAt": 122,
+       "tone": "warn"
+      },
+      {
+       "at": 126,
+       "text": "Rutinitas & kerja lain: lanjut hanya kalau usage credits menyala",
+       "doneAt": 131,
+       "tone": "warn"
+      },
+      {
+       "at": 137,
+       "text": "Usage credits = bayar per pemakaian",
+       "doneAt": 138,
+       "tone": "bad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 141,
+   "char": "none",
+   "pose": "menunjuk",
+   "topic": "3 cara hemat",
+   "items": [
+    {
+     "kind": "illus",
+     "name": "limit-meter",
+     "steps": [
+      141,
+      145,
+      153,
+      159
+     ],
+     "labels": [
+      "Limit mingguan",
+      "Brief pagi",
+      "Check-in",
+      "Rutinitas"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 167,
+   "char": "none",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "row",
+     "gap": 30,
+     "items": [
+      {
+       "kind": "card",
+       "at": 167,
+       "tag": "YANG DIBACA",
+       "title": "Tetap datang",
+       "tone": "good",
+       "w": 460
+      },
+      {
+       "kind": "card",
+       "at": 172,
+       "tag": "LIMIT",
+       "title": "Terpakai lebih sedikit",
+       "tone": "accent",
+       "w": 460
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 183,
+   "char": "right",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "EPISODE 2 DARI 4",
+     "title": "Claude Duet",
+     "text": "episode 1: kapan Duet bertanya dulu",
+     "tone": "accent",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 187,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "ui",
+     "ui": "comments",
+     "meta": "Komentar",
+     "button": "Yang saya baca: ...",
+     "buttonAt": 197
+    }
+   ]
+  }
+ ]
+}
