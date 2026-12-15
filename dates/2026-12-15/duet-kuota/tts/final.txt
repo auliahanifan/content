@@ -1,0 +1,17 @@
+Limit Claude habis padahal jarang chat? Cek satu fitur ini. Namanya Claude Duet, asisten yang kerja sendiri di paket berbayar. Tiga cara hematnya saya kasih di akhir.
+
+Episode lalu soal izin Claude Duet. Sekarang soal limitnya.
+
+Banyak yang mikir, kerja di latar belakang itu bonus, nggak makan limit. Padahal, kata halaman bantuan Anthropic, Claude Duet memakai limit yang sama dengan paket Anda.
+
+Brief pagi dan check-in memang nggak masuk limit lima jam. Tapi masuk limit mingguan. Jadi bisa habis lebih cepat daripada kalau cuma chat.
+
+Kenapa? Anggap Claude Duet itu staf yang tetap kerja walau nggak disuruh. Tiap beberapa jam, ia membuka aplikasi yang Anda sambungkan. Gajinya? Dipotong dari limit mingguan Anda.
+
+Nah, kalau limitnya habis, brief pagi dan check-in berhenti sampai reset. Rutinitas lain cuma lanjut kalau usage credits menyala. Artinya, bayar per pemakaian.
+
+Tiga cara hematnya. Satu, matikan brief pagi kalau jarang Anda baca. Dua, matikan check-in yang nggak perlu. Tiga, minta Claude Duet menghentikan rutinitas yang sudah nggak dipakai.
+
+Yang Anda baca tetap jalan. Yang nggak dibaca, berhenti makan limit. Kalau sama-sama beres... Sing Murah Wae.
+
+Episode dua dari empat. Kerja Claude Duet mana yang benar-benar Anda baca tiap hari? Tulis di komentar.

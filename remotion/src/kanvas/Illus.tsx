@@ -9,7 +9,7 @@ import {A, bigCard, cardSkin, FONT_HEAD, K, SHADOW} from './theme';
  * Ilustrasi vektor beranimasi untuk panggung kanvas. Tiap ilustrasi digerakkan oleh `steps` (indeks kata):
  * tahap ke-n mulai saat kata steps[n] diucapkan. Semua digambar dengan kode (SVG/CSS), tanpa aset.
  */
-export type IllusName = 'flipbook' | 'recipe-code' | 'render' | 'skill-folder' | 'tiers' | 'screenrec' | 'doors' | 'recipe-kitchen' | 'mold' | 'snap' | 'effort-dial' | 'toc';
+export type IllusName = 'flipbook' | 'recipe-code' | 'render' | 'skill-folder' | 'tiers' | 'screenrec' | 'doors' | 'recipe-kitchen' | 'mold' | 'snap' | 'effort-dial' | 'toc' | 'limit-meter';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
@@ -613,7 +613,58 @@ const Toc: React.FC<{steps?: number[]; start: number; labels?: string[]}> = ({st
 };
 const useSpringAtToc = (start: number) => useSpringAt(start);
 
-export const ILLUS_W: Record<IllusName, number> = {flipbook: 600, 'recipe-code': 620, render: 640, 'skill-folder': 600, tiers: 940, screenrec: 340, doors: 940, 'recipe-kitchen': 600, mold: 600, snap: 600, 'effort-dial': 600, toc: 600};
+/* ---------- limit-meter: meteran limit terkuras selama tugas latar belakang menyala; dimatikan satu per satu, kurasnya berhenti ---------- */
+// labels: [judul meter, tugas1, tugas2, tugas3]; steps: 0 semua tugas menyala (meter mulai terkuras) · 1..3 tugas ke-n dimatikan
+const LimitMeter: React.FC<{steps?: number[]; start: number; labels?: string[]}> = ({steps, start, labels}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const at = useSteps(steps, start);
+  const drop = useSpringAt(start, {damping: 13, stiffness: 150, mass: 0.7});
+  const title = labels?.[0] ?? 'Limit mingguan';
+  const tasks = [labels?.[1] ?? 'Brief pagi', labels?.[2] ?? 'Check-in', labels?.[3] ?? 'Rutinitas'];
+  const icons = ['sparkle', 'clock', 'gear'] as const;
+  const onF = at(0);
+  const offF = [at(1), at(2), at(3)];
+  const rate = 1.8 / fps; // persen per frame per tugas (±1,8%/detik)
+  let used = 0;
+  for (let i = 0; i < 3; i++) {
+    const end = Math.min(frame, offF[i]);
+    if (end > onF) used += (end - onF) * rate;
+  }
+  const level = Math.max(8, 100 - used);
+  const anyOn = frame >= onF && offF.some((f) => frame < f);
+  const pulse = anyOn ? 0.5 + 0.5 * Math.sin(frame / 4) : 0;
+  return (
+    <div style={{position: 'relative', width: 600, height: 640, opacity: Math.min(1, drop * 2), transform: `translateY(${(1 - drop) * -100}px)`, fontFamily: FONT_BODY}}>
+      <div style={{position: 'absolute', left: 0, top: 20, width: 600, height: 610, ...bigCard()}} />
+      <div style={{position: 'absolute', left: 50, top: 60, width: 500}}>
+        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', color: K.ink}}>
+          <div style={{fontFamily: FONT_HEAD, fontWeight: 800, fontSize: 40}}>{title}</div>
+          <div style={{fontWeight: 900, fontSize: 40, color: level < 40 ? K.bad : K.ink}}>{Math.round(level)}%</div>
+        </div>
+        <div style={{position: 'relative', height: 70, marginTop: 18, borderRadius: 20, background: K.paper2, border: `4px solid ${K.ink}`, overflow: 'hidden'}}>
+          <div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: `${level}%`, background: level < 40 ? K.bad : A(), opacity: 0.85 + 0.15 * pulse}} />
+        </div>
+      </div>
+      {tasks.map((t, i) => {
+        const on = frame >= onF && frame < offF[i];
+        const sw = frame < onF ? 0 : frame < offF[i] ? Math.min(1, spring({frame: frame - onF - i * 4, fps, config: {damping: 14, stiffness: 180}})) : 1 - Math.min(1, spring({frame: frame - offF[i], fps, config: {damping: 14, stiffness: 180}}));
+        const y = 250 + i * 120;
+        return (
+          <div key={t} style={{position: 'absolute', left: 50, top: y, width: 500, height: 96, display: 'flex', alignItems: 'center', gap: 22, borderRadius: 20, background: on ? K.sunSoft : K.card, border: `3px solid ${K.line}`, padding: '0 22px', boxSizing: 'border-box'}}>
+            <VIcon name={icons[i]} color={K.ink} size={48} />
+            <div style={{flex: 1, fontWeight: 800, fontSize: 34, color: on ? K.ink : K.faint, textDecoration: frame >= offF[i] ? 'line-through' : 'none'}}>{t}</div>
+            <div style={{position: 'relative', width: 100, height: 54, borderRadius: 27, background: sw > 0.5 ? K.good : K.faint}}>
+              <div style={{position: 'absolute', top: 6, left: 6 + sw * 46, width: 42, height: 42, borderRadius: 21, background: K.card}} />
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
+export const ILLUS_W: Record<IllusName, number> = {flipbook: 600, 'recipe-code': 620, render: 640, 'skill-folder': 600, tiers: 940, screenrec: 340, doors: 940, 'recipe-kitchen': 600, mold: 600, snap: 600, 'effort-dial': 600, toc: 600, 'limit-meter': 600};
 
 export const Illus: React.FC<{name: IllusName; steps?: number[]; start: number; labels?: string[]}> = ({name, steps, start, labels}) => {
   switch (name) {
@@ -639,6 +690,8 @@ export const Illus: React.FC<{name: IllusName; steps?: number[]; start: number; 
       return <EffortDial steps={steps} start={start} labels={labels} />;
     case 'toc':
       return <Toc steps={steps} start={start} labels={labels} />;
+    case 'limit-meter':
+      return <LimitMeter steps={steps} start={start} labels={labels} />;
     case 'snap':
       return <Snap steps={steps} start={start} labels={labels} />;
   }
