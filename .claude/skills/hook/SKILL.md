@@ -1,6 +1,6 @@
 ---
 name: hook
-description: Tulis dan uji hook (3 detik pertama) Reels/TikTok Aulia Rahman dari topik, baris Talking Head, atau naskah. Belajar dari seluruh 65 reels @hisvill (permintaan dikabulkan, anggapan dibalik dengan celah rasa penasaran, lanjutan seri, hadiah menang; pertanyaan umum, pengumuman fitur, peringatan risiko, dan skenario simulasi kalah). Hasilnya 1 hook utama + 2 cadangan beserta sketsa visual detik 0-3, diuji buta dengan set kalibrasi supaya tidak lolos sia-sia. Gunakan ketika pengguna meminta /hook, bikin hook, hook jelek, perbaiki hook, atau saat /naskah dan /auto-post masuk tahap asah hook.
+description: Tulis dan uji hook (3 detik pertama) Reels/TikTok Aulia Rahman dari topik, baris Talking Head, atau naskah. Belajar dari seluruh 69 reels @hisvill (transkrip penuh) dan 26 reels Aulia (permintaan dikabulkan, anggapan dibalik dengan celah rasa penasaran, lanjutan seri, hadiah menang; pertanyaan umum, pengumuman fitur, peringatan risiko, dan skenario simulasi kalah). Hasilnya 1 hook utama + 2 cadangan beserta sketsa visual detik 0-3, diuji buta dengan set kalibrasi supaya tidak lolos sia-sia. Gunakan ketika pengguna meminta /hook, bikin hook, hook jelek, perbaiki hook, atau saat /naskah dan /auto-post masuk tahap asah hook.
 ---
 
 # Hook
@@ -11,6 +11,10 @@ Baca dulu [data-hisvill.md](references/data-hisvill.md): hook yang menang, yang 
 
 Input: topik, ID `TH-xxx`, atau naskah. Perlu juga lembar fakta (tab `Fakta`) bila hook memuat klaim. Tanpa lembar fakta, hook tidak boleh memuat angka, tanggal, atau klaim fitur.
 
+## 0. Cek jenis isi dulu
+
+Hook tidak menyelamatkan topik yang kalah (lihat tabel topik dua akun di data-hisvill). Bila isi video berupa berita, fitur baru, ketentuan, atau peringatan tanpa langkah yang bisa dipraktikkan, hentikan dan laporkan "topik lemah: ubah jadi tutorial dulu" dengan satu usulan sudut tutorialnya.
+
 ## 1. Tiga pertanyaan sebelum menulis
 
 Jawab tertulis (tidak disimpan):
@@ -18,7 +22,7 @@ Jawab tertulis (tidak disimpan):
 2. **Siapa yang ngerasa "ini saya"?** Sebut segmennya dengan kata mereka (owner paket Team, orang yang baru pakai ChatGPT, admin toko). "Semua orang" berarti tidak ada.
 3. **Sambung ke apa?** Episode sebelumnya, komentar nyata (nama peminta), atau kebiasaan penonton. Hook yang berdiri sendiri harus lebih kuat di hadiahnya.
 
-## 2. Pola hook (urut dari median play di data @hisvill, semua 65 reels)
+## 2. Pola hook (urut dari median play @hisvill, 65 reels sampai 11 Des; 4 reels baru tidak mengubah urutan)
 
 Median akun 9.726. Empat pola pertama jauh di atasnya; semuanya **menyambung ke sesuatu yang sudah ada di kepala penonton**.
 
@@ -50,7 +54,7 @@ Dari minimal 5 pola, maksimal 3 per pola. Minimal 5 kandidat dari pola 1-6. Sert
 6. **Tidak tergolong yang dilarang** di tahap 2.
 7. **Benar.** Setiap klaim ada di lembar fakta; "bisa" untuk kemungkinan. Hook tidak boleh menjanjikan lebih dari isi (aset yang dijanjikan harus tertulis lengkap di caption atau naskah). Janji "gratis" harus berlaku tanpa tanda bintang.
 8. **Dibayar cepat.** Janji hook terbayar dalam sekitar 40 kata pertama.
-9. **Bisa digambar** di detik 0-3 (sketsa tahap 3).
+9. **Bisa digambar** di detik 0-3 (sketsa tahap 3), dan **terbaca utuh di frame 0**: kalimat pertama tampil lengkap sebagai teks di layar sejak detik pertama (feed sering bisu), ditambah satu benda nyata (layar asli, kartu harga, postingan yang dikenal). Video 187 rb @hisvill dibuka dengan tangkapan layar postingan yang sudah dilihat penonton ("Pernah lihat ini?").
 10. **Uji salah paham.** Tulis satu kalimat tebakan isi video dari hook saja. Bila beda dari isi naskah, gugur.
 11. **Kalimat 2 tidak boleh mengulang kalimat 1**, dan tidak boleh berupa pemanasan.
 

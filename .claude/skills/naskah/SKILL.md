@@ -13,17 +13,17 @@ Input: Google Sheet content bank (link di `CLAUDE.md`; tidak perlu mencari di Dr
 - `/naskah` saja: mode naskah untuk semua baris Talking Head berstatus `dipilih`, maksimal 8. Jika lebih dari 8, ambil 8 teratas dan sebutkan sisanya.
 - `/naskah ulang <ID Naskah>`: daur ulang naskah yang sudah tembus (lihat bagian "Daur ulang pemenang").
 
-Audiens: owner dan tim kecil, **serta orang Indonesia yang baru belajar memakai AI untuk kerja** (karyawan, freelancer, mahasiswa). Tulis supaya pemula total paham tanpa merasa digurui; owner tetap mendapat keputusan konkret.
+Audiens Reels, urut dari yang terbukti ditonton (PL-002, PL-012, riset 15 Des 2026): **orang Indonesia yang baru belajar memakai AI** (karyawan, freelancer, mahasiswa), **pembuat konten**, lalu owner dan tim kecil. Tulis supaya pemula total paham tanpa merasa digurui; contoh usaha boleh, asal pemula tetap bisa mempraktikkannya.
 
-Format: Instagram Reels (talking head atau faceless `/video-karakter` mode kanvas). **Durasi mengikuti muatan**, bukan sebaliknya:
+Format: Instagram Reels (talking head atau faceless `/video-karakter` mode kanvas). **Durasi mengikuti muatan**, bukan sebaliknya. Revisi 15 Des 2026 (`dates/2026-12-15/riset-hisvill-semua-reels.md`): di IG Aulia, video 100-130 detik median 1.548 views (n=4), di bawah 100 detik ±220 (n=22); di @hisvill 130 detik ke atas median 14,5 rb vs ±7,5 rb. Standar padat 60-80 detik (5 Nov) dicabut: yang dipangkas adalah pengulangan dan kalimat pengaman, bukan langkah dan contoh.
 | Struktur | Durasi | Kata lisan |
 |---|---|---|
-| Behind the AI, Mode unlock | 45-75 dtk | 110-190 |
-| Penjelasan satu tugas | 60-80 dtk | 150-200 |
-| Tutorial langkah, Nitip | 60-120 dtk | 150-300 |
-| Tumpukan jebakan | 45-65 dtk | 120-170 |
-| Perbandingan per kasus | 75-100 dtk | 190-260 |
-Angka kata mengikuti suara standar (OmniVoice SPEED 1,0, ±2,6-2,8 kata/dtk). Standar 5 Nov 2026: **padat, tidak bertele-tele** (lihat "Padat dan tidak ambigu" di tahap menulis).
+| Tutorial langkah, Nitip | 90-150 dtk | 220-380 |
+| Penjelasan satu tugas | 80-130 dtk | 200-320 |
+| Perbandingan per kasus | 90-130 dtk | 220-320 |
+| Behind the AI, Mode unlock | 60-100 dtk | 150-250 |
+| Tumpukan jebakan | 45-75 dtk | 120-190 |
+Angka kata mengikuti suara standar (±2,4-2,6 kata/dtk; @hisvill 2,37, Aulia 2,48). Di bawah batas bawah boleh, asal semua langkah dan contoh sudah lengkap; jangan memanjangkan dengan pengulangan.
 Panjang hanya boleh bila tiap 10-15 detik ada langkah baru, contoh baru, atau perubahan peraga. Video panjang tanpa muatan kalah (riset `dates/2026-11-04/riset-hisvill.md`: 177 detik tanpa rekaman asli gagal, 85-166 detik dengan langkah nyata menang).
 
 ## Mode pecah (CORE → ide talking head)
@@ -114,9 +114,12 @@ Sebelum menulis, tetapkan dua hal (tidak disimpan): **elemen STEPPS utama** sela
 4. **Satu tugas konkret yang dialami semua orang** sebagai contoh (folder Download berantakan, balas chat pelanggan, bikin rencana promosi), dikerjakan dengan dua cara bila membandingkan.
 5. **Satu analogi universal** (mesin, mobil, supir; restoran vs masak sendiri; kunci rumah). Analogi regional (andong Malioboro) hanya sebagai bumbu, bukan analogi utama.
 6. **Episode.** Bila naskah bagian dari arc (kolom Arc di sheet), sebut episode sebelumnya dalam satu kalimat ("Kemarin kita bahas anatomi prompt.") dan tutup dengan episode berikutnya atau voting ("Mau Hermes atau OpenCode dulu? Tulis di komentar.").
-7. **Penutup = pertanyaan yang jawabannya jadi bahan episode berikutnya** (bukan pertanyaan retoris), lalu kalimat follow singkat.
+7. **Penutup = ajakan komentar yang bisa dijawab dalam 3 detik**, lalu ritual tetap (butir 9). Yang dijawab orang: permintaan konkret ("Mau tutorial alat apa berikutnya? Tulis namanya."), pilihan episode ("Besok skill atau suara narasi? Tulis satu kata."), atau minta bantuan ("Kalau gagal, tempel pesan error-nya di komentar."). Pertanyaan pengalaman atau opini ("Pekerjaan apa yang rela Anda serahkan...?", "Apa kalimat pertama yang Anda ketik...?") menghasilkan 0 komentar di 10 post Nov-Des; jangan dipakai sebagai penutup utama.
+8. **Pembuka persona (15 Des 2026).** Setelah hook dan kalimat kedua (detik ±4-7), satu kalimat pendek: "Saya Aulia." atau "Saya Aulia, kita lanjut dari kemarin." Bila ada peminta, sebut namanya di kalimat yang sama ("Terima kasih @nama yang minta."). Di @hisvill, transkrip dengan "Hai, saya Hisyam" median 10,3 rb (n=50) vs 7,5 rb tanpa (n=19); penonton tahu siapa yang bicara dan siapa yang di-follow. Jangan lebih dari satu kalimat.
+9. **Ritual penutup tetap**, kata per kata sama di setiap video supaya jadi ciri: aset ("Langkahnya ada di caption." / "Link-nya di bio." bila memang ada), lalu "Simpan dulu biar nggak lupa.", lalu alasan follow yang konkret: judul episode berikutnya bila ada ("Follow, besok kita bikin suara narasinya."), atau kalimat tetap brand. Transkrip @hisvill yang meminta simpan median 16 rb (n=23) vs 7,2 rb.
+10. **Rekaman layar asli untuk setiap langkah tutorial.** Tutorial tanpa rekaman (hanya kartu dan simulasi) tidak boleh diproduksi; tulis `[REKAM: ...]` dan minta Aul merekam, atau ubah jadi Penjelasan satu tugas. Semua tutorial pemenang @hisvill memperlihatkan layar asli aplikasi di bingkai HP dengan stepper bernomor.
 
-**Memilih struktur** dari kolom Format di sheet dan bahannya: `tutorial` → Tutorial langkah (atau Nitip bila ada Peminta); membedakan dua hal yang membingungkan → Penjelasan satu tugas; membandingkan dua alat atau pilihan yang sama-sama bisa → Perbandingan per kasus; peluncuran fitur → Mode unlock; membongkar anggapan → Behind the AI; 4-6 risiko bersumber → Tumpukan jebakan. Dalam satu batch, usahakan minimal sepertiga naskah berupa Tutorial langkah atau Penjelasan satu tugas.
+**Memilih struktur** dari kolom Format di sheet dan bahannya: `tutorial` → Tutorial langkah (atau Nitip bila ada Peminta); membedakan dua hal yang membingungkan → Penjelasan satu tugas; membandingkan dua alat atau pilihan yang sama-sama bisa → Perbandingan per kasus; peluncuran fitur → Mode unlock; membongkar anggapan → Behind the AI; 4-6 risiko bersumber → Tumpukan jebakan. Dalam satu batch, minimal 60% naskah berupa Tutorial langkah, Nitip, atau Penjelasan satu tugas (riset 15 Des 2026: cara bikin/pakai median 1.342 views di IG Aulia, berita 207).
 
 **Tutorial langkah** dipakai bila inti video adalah cara melakukan sesuatu di sebuah aplikasi (Format `tutorial` di sheet). Aulia merekam layarnya; naskah memandu rekaman.
 1. **Hook** pola 12, 13, atau 14 (hadiah, permintaan, janji hasil).
@@ -129,7 +132,7 @@ Sebelum menulis, tetapkan dua hal (tidak disimpan): **elemen STEPPS utama** sela
 Fakta langkah (nama menu, letak tombol, paket yang dibutuhkan) wajib dicek ke dokumentasi resmi lewat `challenge`, dan ditandai `Perlu konfirmasi Aul` bila hanya bisa dipastikan saat merekam.
 
 **Penjelasan satu tugas** dipakai untuk membedakan dua hal yang membingungkan (chatbot vs agent, model vs aplikasi, lokal vs online).
-1. **Hook** pola 15 atau 14. 2. **Janji** cara membedakan. 3. **Pasangan nyata** (siapa punya apa, dari lembar fakta). 4. **Satu tugas universal dikerjakan dua cara**, langkah demi langkah, sampai terasa bedanya. 5. **Tiga pembeda** dalam satu kalimat masing-masing. 6. **Analogi** yang merangkum. 7. **Aturan bawa pulang** satu kalimat. 8. **Penutup** pertanyaan pengalaman ("Anda lebih sering pakai yang mana?").
+1. **Hook** pola 15 atau 14. 2. **Janji** cara membedakan. 3. **Pasangan nyata** (siapa punya apa, dari lembar fakta). 4. **Satu tugas universal dikerjakan dua cara**, langkah demi langkah, sampai terasa bedanya. 5. **Tiga pembeda** dalam satu kalimat masing-masing. 6. **Analogi** yang merangkum. 7. **Aturan bawa pulang** satu kalimat. 8. **Penutup** ajakan komentar konkret ("Mau saya praktikkan yang mana besok? Tulis A atau B.") dan ritual penutup.
 
 **Perbandingan per kasus** dipakai untuk "A atau B?" ketika keduanya sama-sama bisa untuk kebanyakan orang (Remotion vs HyperFrames, ChatGPT vs Claude untuk tugas X).
 1. **Hook** pemenang uji buta, boleh dari pembeda paling tajam (mis. biaya) atau celah "untuk kasus umum sama aja, bedanya di N kasus"; dibayar dalam 1-2 kalimat, lalu jembatan "Tapi bedanya bukan cuma itu." 2. **Janji** aturan milih. 3. **Persamaan** dalam satu kalimat (supaya penonton tahu dasarnya sama). 4. **Mekanisme** yang menjelaskan perbedaan (adegan metafora). 5. **3-4 kasus**, tiap kasus satu-dua kalimat: situasi penonton + alat yang menang + kenapa, dengan bukti scrapbook bila ada. Kait ulang sebelum kasus ke-3. 6. **Biaya/lisensi** satu kalimat bila material. 7. **Aturan bawa pulang**: pilih dari kasusnya, plus jawaban untuk kasus umum ("pakai yang sudah terpasang"). 8. **Penutup** pertanyaan kasus penonton.
@@ -184,13 +187,14 @@ Aturan gaya:
 - **Janji di depan, dibayar di akhir (open loop).** Bila naskah punya payoff berupa aset (prompt, checklist, template, hitungan), umumkan di kalimat kedua atau ketiga bahwa aset itu ada di akhir, lalu bayar persis di akhir. Jangan menjanjikan aset yang tidak ditulis lengkap di caption. Tandai kata payoff-nya di blok hook (`Janji:`) agar `/video-karakter` bisa memasang progress bar hitung mundur.
 - **Satu alasan untuk simpan atau kirim.** Misalnya aturan satu kalimat yang bisa langsung dipakai, atau sebut siapa yang perlu dengar ("kirim ke admin Anda").
 - **Contoh ditutup dengan punchline analogi.** Setelah contoh nyata dari dunia owner, tutup dengan satu kalimat yang mengembalikan contoh ke analogi ("Ini pekerjaan admin, bukan direktur.").
-- **Callback di penutup.** Pertanyaan terakhir kembali ke gambaran di hook dan diarahkan ke bisnis penonton ("Jadi, di bisnis Anda... direktur sedang mengerjakan tugas siapa?").
+- **Callback di penutup.** Kalimat sebelum ajakan komentar kembali ke gambaran di hook ("Jadi, prompt satu kalimat tadi sekarang jadi enam bagian."). Ajakan komentarnya tetap konkret (kerangka wajib butir 7), bukan pertanyaan renungan.
 - **Langkah dalam satu kalimat mengalir.** Gabungkan dua atau tiga langkah menjadi satu kalimat ("Tentukan jawaban yang benar, lalu bandingkan hasil, biaya, dan waktunya."), bukan daftar perintah yang terdengar seperti membaca slide.
 - **Batas juga memakai analogi** bila bisa, supaya opsi mahal tetap punya tempat ("Untuk masalah rumit dan penuh nuansa, barulah panggil direktur: model terkuat.").
 - **Biaya total dalam satu frasa tajam** bila topiknya soal biaya ("hitung sampai pekerjaan selesai, bukan per jawaban").
 - **Tanda jeda.** Pakai "..." hanya di tempat yang memang akan diberi jeda saat diucapkan, biasanya sebelum punchline. Maksimal empat per naskah; jangan dipasang hanya karena aturan.
 - **CTA kata kunci (opsional, pengguna yang memutuskan).** Alternatif penutup pertanyaan: "Komentar *PROMPT*, saya kirim lengkapnya lewat DM." Di akun pembanding, CTA ini membuat hampir semua komentar berisi kata kunci (sampai 0,8% dari views). Syarat: otomasi DM (mis. ManyChat) sudah aktif dan asetnya ada. Karena menyimpang dari aturan penutup `aulia-brand`, tulis versi penutup pertanyaan sebagai default dan versi CTA kata kunci di kolom Hook cadangan dengan label `CTA alt:`, lalu sebut di "Perlu diisi".
-- **Padat dan tidak ambigu (standar 5 Nov 2026).** Draf pertama hampir selalu kelebihan sekitar 30%. Sebelum review:
+- **Anggaran kalimat pengaman (15 Des 2026).** Maksimal **satu** kalimat batas atau pengaman lisan per video, diucapkan sekali di tempat yang relevan ("Model gratis biasanya punya batas pemakaian."). Kalimat seperti "Ini dugaan saya, bukan temuan studi", "Keduanya saran saya, belum diuji", "Anggap ini kecenderungan, bukan jaminan" pindah ke caption. Sumber cukup disebut sekali dan pendek ("kata Anthropic"); tanggal, URL, dan nama halaman di caption dan di layar. Akurasi tetap dijaga lembar fakta dan kata "bisa"; yang dikurangi adalah waktu bicara untuk pengaman. Di video Desember, sampai tiga kalimat pengaman dalam 70 detik, dan tidak ada satu pun langkah di layar.
+- **Padat dan tidak ambigu (standar 5 Nov 2026, direvisi 15 Des).** Padat berarti tanpa pengulangan dan tanpa pengaman berlebih, bukan pendek. Langkah, contoh, dan kait ulang tidak dipangkas. Draf pertama hampir selalu kelebihan sekitar 30%. Sebelum review:
   - Buang kalimat yang mengulang poin sebelumnya, hedge ("mungkin", "kadang", "sebenarnya") yang tidak membawa makna, dan contoh kedua bila contoh pertama sudah cukup.
   - Sisipan definisi (", fitur yang membolehkan Claude menjalankan kode") pindah ke `Layar:` (label singkat saat kata itu diucapkan) dan caption, bukan diucapkan.
   - Detail sekunder (syarat instal, lisensi, kuota, versi) cukup satu kalimat lisan ("Syarat dan lisensinya ada di caption.") + checklist di layar + teks lengkap di caption.

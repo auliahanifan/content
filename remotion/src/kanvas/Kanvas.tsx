@@ -288,7 +288,9 @@ const HookLayer: React.FC = () => {
       <div style={{position: 'absolute', left: 40, right: 40, top: 250, height: 700, ...bigCard(), transform: `rotate(${-1.2 + Math.sin(burst / 40) * 0.3}deg)`}} />
       <div style={{position: 'absolute', left: 70, right: 70, top: 300, height: 600, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignContent: 'center', gap: '10px 26px', fontFamily: FONT_HEAD, fontWeight: 800, fontSize: size, lineHeight: 1.02, color: K.ink, letterSpacing: -2, textAlign: 'center'}}>
         {toks.map((t, i) => {
-          const st = T(t.first) - 2;
+          // reveal 'full' (default): seluruh kalimat hook muncul di 6 frame pertama, supaya frame 0-1 detik
+          // sudah terbaca utuh saat feed masih bisu (riset 15 Des 2026). 'words': jatuh per kata mengikuti suara.
+          const st = sb.hook!.reveal === 'words' ? T(t.first) - 2 : Math.min(i, 6) - 1;
           const vis = frame >= st;
           const p = spring({frame: frame - st, fps, config: {damping: 11, stiffness: 260, mass: 0.6}});
           const key = keyIdx.has(t.first);

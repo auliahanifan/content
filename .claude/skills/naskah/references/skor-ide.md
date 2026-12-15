@@ -33,6 +33,8 @@ Mengukur berapa banyak orang yang sudah peduli dengan topik ini sebelum Aul memb
 
 **Potongan jenuh (0 sampai -10).** Bila ada ≥5 video relevan berbahasa Indonesia dengan ≥20 rb views dalam 30 hari terakhir **dan** sudut ide tidak berbeda dari video-video itu: -10. Bila sudutnya jelas berbeda (sebutkan bedanya di Alasan): tanpa potongan. (Pelajaran TH-118: topik "limit Claude" punya video relevan 634 rb views, tapi versi Aul hanya 0,45x median.)
 
+**Potongan jenis isi (0 sampai -10).** Ditambahkan 15 Des 2026 atas permintaan Aul ("perbaiki semua skill"), dari riset `dates/2026-12-15/riset-hisvill-semua-reels.md`: berita, fitur baru, ketentuan, insiden, dan peringatan risiko median 207 views di IG Aulia (n=13) dan 6-8 rb di @hisvill, sedangkan cara bikin/pakai median 1.342 dan 40 rb. Ide yang isi utamanya menjelaskan apa yang berubah atau apa yang berisiko, tanpa langkah yang bisa dipraktikkan hari itu: -10. Berita yang ditulis sebagai tutorial (langkah memakai atau mematikan fiturnya): tanpa potongan. Alat niche atau repo GitHub yang belum dipakai penonton: -5.
+
 Minat minimal 0.
 
 ## Hook (0-30)
@@ -71,7 +73,7 @@ Dihitung ulang dari Tanggal pemicu terhadap hari penilaian: ≤3 hari = 10; ≤7
 S Skor Minat, T Skor Hook, U Skor Segmen, V Skor Kesegaran, W Skor Total, X Tahap Skor (`ide`, `naskah`, atau `retro`, ditambah `belum terkalibrasi` dan `proksi` bila berlaku), Y Skor Diperbarui (`YYYY-MM-DD`), Z Alasan Skor, AA Produksi (`cepat`/`sedang`/`berat`).
 
 Alasan Skor memakai format tetap supaya bisa dibaca `/belajar`:
-`Minat: serupa <views> (<kata kunci>, <link>), sosmed <angka>, tanya <n>, jenuh <0/-10>. Hook: pola <ID/link/->, benda <8/4/0>, celah <10/5/0>. Segmen: <pemula/campuran/owner>. Segar: <n> hari. STEPPS: <elemen kuat>.`
+`Minat: serupa <views> (<kata kunci>, <link>), sosmed <angka>, tanya <n>, jenuh <0/-10>, jenis <0/-5/-10>. Hook: pola <ID/link/->, benda <8/4/0>, celah <10/5/0>. Segmen: <pemula/campuran/owner>. Segar: <n> hari. STEPPS: <elemen kuat>.`
 
 STEPPS tetap dicatat untuk analisis share dan simpan di `/belajar`, tapi tidak lagi menambah skor.
 

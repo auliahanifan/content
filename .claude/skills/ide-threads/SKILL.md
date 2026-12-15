@@ -38,7 +38,8 @@ Kelompokkan post hot jadi **topik** (beberapa post soal hal yang sama = satu top
 
 ## 4. Dua jalur
 **Jalur cepat** (maks 3 per run): topik yang bergantung pada momen (rilis atau perubahan fitur, limit/harga berubah, insiden, modus baru) dan masih naik (post termuda dalam topik ≤48 jam). Syarat: fakta inti terverifikasi ke sumber primer (dokumentasi, catatan rilis, pengumuman resmi; thread bukan sumber fakta), sudut AI jujur, ada barang bawa pulang. Uji pengguna 1 dan 3 dari syarat kedalaman tidak wajib; anggapan + padahal tetap ditulis. Sumber di sheet `threads-cepat`.
-**Jalur normal**: saringan penuh seperti `/ide-konten` (syarat kedalaman tiga uji, syarat produksi). Sumber `threads`.
+Jalur cepat juga wajib berbentuk **cara pakai** (langkah yang bisa dicoba hari itu), bukan pengumuman apa yang berubah: berita dan ketentuan murni median 207 views di IG Aulia vs 1.342 untuk cara bikin/pakai (riset 15 Des 2026, kuota jenis isi di `ide-konten`). Topik yang tidak bisa diubah jadi langkah masuk jalur normal atau dibuang.
+**Jalur normal**: saringan penuh seperti `/ide-konten` (termasuk kuota jenis isi) (syarat kedalaman tiga uji, syarat produksi). Sumber `threads`.
 
 Untuk tiap ide: Format `tutorial` bila balasan penuh pertanyaan cara ("gimana caranya", "salahnya di mana") atau topiknya alat yang bisa didemokan; selain itu `ucap`. Kolom Anggapan memakai kalimat penonton dari post/balasan (diparafrasekan, tanpa nama orang biasa). Sudut Aul menyebut angka thread-nya ("±11 rb like dalam 11 jam, 571 balasan") dan pertanyaan yang paling sering di balasan.
 

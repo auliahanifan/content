@@ -1,4 +1,20 @@
-# Data hook @hisvill (Instagram Reels, SEMUA 65 reels, 12 Okt sampai 11 Des 2026)
+# Data hook @hisvill (Instagram Reels, SEMUA 69 reels, 12 Okt sampai 15 Des 2026)
+
+## Pembaruan 15 Des 2026 (69 reels, transkrip penuh)
+
+Riset lengkap: `dates/2026-12-15/riset-hisvill-semua-reels.md`. Empat reels baru (12-15 Des): "Satu skill sekarang bisa langsung jalan di Claude, ChatGPT, dan Gemini" 20.844 (aset milik sendiri + benda dikenal), "Masih ngetik ulang rekaman kuliah pakai pause-play?" 4.738 (berita fitur), "Selama ini kita yang nge-prompt AI. Sekarang Claude Duet yang nge-chat kamu duluan" 4.681 (berita), "Dua AI sekarang sama-sama punya komputer sendiri" 4.733 (berita). Median akun sekarang 9.508; median Desember 5.358.
+
+**Hook tidak bisa menyelamatkan topik yang kalah.** Topik yang sama di dua akun:
+
+| Topik | @hisvill (× median) | Aulia IG (× median 294) |
+|---|---|---|
+| Claude Duet | 0,5× (dua video) | 0,2× dan 0,5× (dua hook berbeda) |
+| Label konten AI Reels | 0,4× | 0,5× |
+| Bikin skill Claude sendiri | 2,1× | 4,9× |
+| Bikin video animasi dengan Claude | 4,3× | 7× dan 58× |
+
+Pasangan hook TH-193 ("Jumat jam tiga..." vs "Asisten Claude yang baru tidak selalu bertanya dulu...") sama-sama di bawah 0,5× median. Sebelum mengasah hook, cek dulu jenis isinya di `ide-konten` (kuota jenis isi). Hook untuk ide berita yang belum diubah jadi tutorial dilaporkan sebagai "topik lemah", bukan diasah terus.
+
 
 Sumber: ScrapeCreators, seluruh reels akun (5 halaman), caption dan transkrip kalimat pertama untuk video teratas. Views = play Instagram saja. Korelasi dari satu akun, bukan bukti sebab-akibat. Pengelompokan tipe hook di bawah adalah penilaian saya dari kalimat pertama, bukan label dari akunnya.
 

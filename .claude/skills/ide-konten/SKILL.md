@@ -19,13 +19,31 @@ Pola yang sudah terlihat di akun ini (per 14 Des 2026, indikasi; cek `Pelajaran`
 - Karena itu, ide berita tetap boleh, tetapi tulis di Sudut Aul **satu langkah praktik yang bisa disimpan** (aturan, prompt, atau pengaturan), bukan hanya penjelasan apa yang berubah.
 - Instagram dan TikTok bisa menilai topik yang sama berlawanan. Catat platform tujuan di Kenapa bisa viral bila ide dibuat untuk salah satunya.
 
+**Jenis isi menentukan views (riset 15 Des 2026, `dates/2026-12-15/riset-hisvill-semua-reels.md`, 69 reels @hisvill + 26 reels Aulia).** Arah yang sama di dua akun:
+
+| Jenis isi | Aulia IG (median) | @hisvill (median) |
+|---|---|---|
+| Cara bikin/pakai sesuatu di aplikasi yang sudah dipakai penonton (Claude, ChatGPT, Gemini, CapCut, IG) | 1.342 (n=6) | 40.667 (n=9) |
+| Penjelasan konsep pemula di dalam seri bersambung | belum ada | 62.645 (n=4) |
+| Tutorial pasang alat baru dari nol | belum ada | 24.781 (n=5) |
+| Tips prompt/hemat lepas | 353 (n=5) | |
+| Berita, fitur baru, ketentuan, insiden | 207 (n=13) | 8.250 (n=10) |
+| Peringatan risiko | | 6.264 (n=4) |
+| Kenalan alat niche atau repo GitHub | | 6.664 (n=5) |
+
+Topik yang kalah di kedua akun: Claude Duet, label konten AI Reels. Yang menang di kedua akun: bikin skill Claude sendiri, bikin video animasi dengan Claude. Karena itu:
+- **Kuota per batch:** minimal 60% ide berjenis "cara bikin/pakai X dengan AI yang sudah Anda pakai" (Format `tutorial`, atau `ucap` yang memandu langkah). Berita, fitur, dan ketentuan maksimal 1 dari 5 ide, dan **hanya bila bisa ditulis sebagai tutorial** ("Cara mematikan Duet sebelum 17 Desember, tiga langkah"), bukan penjelasan apa yang berubah.
+- **Alat yang sudah terpasang di HP penonton mengalahkan alat baru.** Utamakan Claude, ChatGPT, Gemini, CapCut, Canva, WhatsApp, Instagram. Repo GitHub dan alat niche hanya bila hasilnya bisa dipamerkan di detik pertama.
+- **Audiens Reels yang terbukti:** orang yang baru belajar AI dan pembuat konten (PL-002, PL-012). Ide khusus owner tetap boleh, tetapi tidak lebih dari 1 dari 5 di Instagram.
+- Topik yang sudah kalah di salah satu akun tidak dipakai lagi kecuali sudutnya berubah jadi tutorial.
+
 ## 2. Kumpulkan bahan
 Audiens: owner dan tim kecil yang operasionalnya menyita waktu, **serta orang Indonesia yang baru belajar memakai AI untuk kerja** (karyawan, freelancer, mahasiswa). Hari ini dihitung dari tanggal sistem.
 
 Yang dicari bukan berita, tapi **anggapan** yang bisa dibongkar. Untuk setiap bahan, tanyakan: anggapan apa yang dipegang owner soal ini, apa yang sebenarnya terjadi (dengan sumber primer atau hitungan), dan kenapa. Bahan tanpa padahal tidak dipakai, sefresh apa pun. Untuk peluncuran fitur, produk, atau tonggak, padahal boleh berupa **kemampuan baru yang terbukti** ("chat AI cuma teks" → "sekarang bisa jadi kalkulator, formulir, game"). Jangan jadikan celah atau ketiadaan klaim vendor sebagai inti ide kalau fiturnya sendiri menarik; peringatan cukup jadi satu kalimat batas. Di kolom Sudut Aul tulis kemungkinan konkret untuk owner, bukan cuma kewaspadaan.
 
 - **Sosmed:** WebSearch atau Nimble untuk diskusi yang sedang ramai di Reddit (mis. r/smallbusiness, r/Entrepreneur, r/ChatGPT, r/automation), X, dan Threads tentang AI untuk kerja, biaya tools, otomatisasi, dan keluhan operasional. Tanpa login, jadi hasilnya seadanya; jangan klaim sesuatu "viral" tanpa bukti keramaian (jumlah komentar, upvote, atau liputan).
-- **Berita AI ≤14 hari:** rilis model/tool, perubahan harga, tool yang ditutup, insiden keamanan. Cari salah paham yang muncul dari berita itu, atau detail di dokumen resmi yang tidak dimuat di judul berita.
+- **Berita AI ≤14 hari:** rilis model/tool, perubahan harga, tool yang ditutup, insiden keamanan. Cari salah paham yang muncul dari berita itu, atau detail di dokumen resmi yang tidak dimuat di judul berita. Berita dipakai sebagai **pemicu tutorial** ("fitur baru X: begini cara memakainya untuk Y, empat langkah"), bukan sebagai isi utama.
 - **Berita bisnis/UMKM Indonesia ≤14 hari:** hanya jika beritanya menyentuh cara owner memakai AI (fitur AI marketplace, chatbot, otomatisasi). Regulasi dan pajak murni tidak dipakai.
 - **Evergreen:** anggapan umum soal AI dan tool yang bisa dibongkar dengan cara kerjanya (dokumentasi resmi, paper, standar). Bukan saran umum seperti "hitung dulu sebelum…", dan bukan ide yang isinya hanya menjumlah tarif. Hitungan harga lawan manfaat (titik impas dengan waktu atau kualitas) boleh.
 - **Audiens / komentar:** hanya dari teks yang ditempel pengguna. Jangan mengarang pertanyaan audiens. Tiap permintaan konkret ("tutor Claude, Bang", "versi ChatGPT-nya gimana?") jadi kandidat Nitip, Mas dengan kolom Peminta terisi.
@@ -40,7 +58,8 @@ Buka sumber sebelum memakai faktanya. Catat URL dan tanggal terbit. Sumber >14 h
 
 ## 3. Saring jadi 20
 - Wajib lolos syarat kedalaman dan syarat produksi (termasuk barang bawa pulang). Kolom Anggapan, Padahal, dan Format wajib terisi.
-- **Komposisi:** minimal 6 ide Format `tutorial` (bila ada yang lolos), dan minimal satu arc baru 3-5 episode yang saling menyambung (isi kolom Arc dan Episode). Episode lanjutan dari arc yang sudah berjalan didahulukan.
+- **Komposisi:** ikuti kuota jenis isi di tahap 1 (minimal 60% cara bikin/pakai, berita maksimal 1 dari 5). Minimal 8 ide Format `tutorial` bila ada yang lolos.
+- **Arc kurikulum harian (wajib satu per batch).** Satu arc 7-10 episode untuk pemula yang bisa tayang berurutan setiap hari, dari yang paling mudah ke yang lebih dalam, dengan satu benang (contoh: bikin konten dengan Claude gratis: video animasi → skill → suara narasi → talking head → foto produk → caption). Tiap episode menyebut episode sebelumnya dan sesudahnya di kolom Arc/Episode. Puncak @hisvill (18-31 Okt, median 50 rb) adalah 15 video berurutan seperti ini; setelah ia beralih ke topik lepas, median turun ke 5-7 rb. Episode lanjutan dari arc yang sudah berjalan didahulukan.
 - Padahal harus sudah dibuka sumbernya di tahap ini; jika belum sempat, tandai `(belum diverifikasi)`. Ide yang padahal-nya ternyata keliru gugur di tahap fakta /naskah.
 - **Sumber padahal maksimal 6 bulan.** Padahal dari paper atau riset hanya boleh dari studi yang terbit dalam 6 bulan terakhir; revisi paper lama tidak dihitung baru. Paper lebih tua hanya pendukung. Jika tidak ada studi dalam 6 bulan, ide dibuang, bukan diisi paper lama. Jika studi baru bertentangan atau mempersempit temuan lama, ubah padahal-nya. Sebutkan bulan dan tahun terbit di kolom Padahal, serta batas model yang diuji.
 - Status fresh `Fresh` hanya jika padahal-nya juga dari bahan ≤14 hari, bukan cuma pemicunya. Pemicu baru dengan bukti lama ditulis `Evergreen`, pemicunya disebut di Sudut Aul.
