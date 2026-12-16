@@ -2,7 +2,7 @@
 // Gerbang "sepuluh detik pertama" untuk naskah dan video.
 //
 //   node remotion/scripts/cek-awal.mjs <folder-video> [--avg <detik>] [--payoff <indeks-kata>]
-//   node remotion/scripts/cek-awal.mjs --naskah <file.txt|-> [--otomatis --durasi 40-60]   (naskah teks, sebelum suara dibuat; --otomatis untuk /auto-post)
+//   node remotion/scripts/cek-awal.mjs --naskah <file.txt|-> [--otomatis --suara aulia|stok --durasi 40-60]   (naskah teks, sebelum suara dibuat; --otomatis untuk /auto-post)
 //
 // Dasar: dates/2026-12-15/riset-retensi-10-detik.md. Di akun Aulia, penonton TikTok rata-rata pergi di detik 7-17,
 // tepat saat kalimat 2-4 menarik kembali janji hook ("nggak kerasa bedanya", "paket individu nggak dapat",
@@ -34,9 +34,10 @@ const opt = (name) => {
 const naskahArg = opt('--naskah');
 const avg = opt('--avg') !== undefined ? Number(opt('--avg')) : null;
 const payoffArg = opt('--payoff') !== undefined ? Number(opt('--payoff')) : null;
-const otomatis = args.includes('--otomatis'); // mode /auto-post: tanpa persona lisan, tanpa [ISI]/[REKAM], durasi sesuai cetakan
+const otomatis = args.includes('--otomatis'); // mode /auto-post: persona sesuai suara, tanpa [ISI]/[REKAM], durasi sesuai cetakan
+const suara = opt('--suara') ?? 'stok'; // 'aulia' (klon suara Aulia: nama wajib diucapkan) atau 'stok' (nama dilarang diucapkan)
 const durasiArg = opt('--durasi'); // "40-60" (detik), dipakai bersama --otomatis
-const dir = args.find((a, i) => !a.startsWith('--') && !['--avg', '--payoff', '--naskah', '--durasi'].includes(args[i - 1]));
+const dir = args.find((a, i) => !a.startsWith('--') && !['--avg', '--payoff', '--naskah', '--durasi', '--suara'].includes(args[i - 1]));
 
 const norm = (w) => w.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g, '');
 const BULAN = new Set(['januari', 'februari', 'maret', 'april', 'mei', 'juni', 'juli', 'agustus', 'september', 'oktober', 'november', 'desember', 'kemarin', 'minggu', 'bulan', 'tahun']);
@@ -106,6 +107,10 @@ const firstSentenceEnd = (ws, maxEnd = 15) => {
   const e = ws.findIndex((w) => /[.?!]["'”)]*$/.test(w[0]));
   return e >= 0 && e < maxEnd ? e : Math.min(8, ws.length - 1);
 };
+// kata di dalam kutipan ("..." atau “...”) = kutipan komentar atau prompt yang dibacakan, bukan suara narator
+const diKutip = (ws) => { let q = false; return ws.map((w) => { const t = String(w[0] ?? w); const buka = /^["“'‘]/.test(t); const tutup = /["”'’][.,!?;:]*$/.test(t); const r = q || buka; if (buka && !(tutup && t.length > 1)) q = true; else if (q && tutup) q = false; return r; }); };
+const ORANG_PERTAMA = ['saya', 'aku', 'gue', 'gw'];
+const NAMA = ['aulia', 'rahman'];
 const isPersona = (txt) => /^saya aulia\b/.test(txt.split(/\s+/).map(norm).join(' '));
 let hookEnd = -1;
 let payoff = null; // indeks kata langkah/hasil pertama
@@ -124,11 +129,16 @@ if (naskahArg !== undefined) {
   if (otomatis) {
     const sisa = raw.match(/\[(ISI|REKAM)\s*:[^\]]*\]/gi);
     if (sisa) out('GAGAL', `mode otomatis: masih ada ${sisa.length} slot ${[...new Set(sisa.map((x) => x.slice(1, x.indexOf(':')).toUpperCase()))].join('/')} (butuh Aul)`);
+    // placeholder yang lupa diisi: tag yang DIAWALI [cek ...], [TODO], [verifikasi ...], [TBD], [??], [sumber?].
+    // Tag berlabel ([UI: ...], [HOOK ...], [REKAM: ...]) dan isian template prompt untuk penonton ([isi nama toko]) tidak dihitung.
+    const ph = raw.match(/\[\s*(cek\b|todo\b|verifikasi\b|tbd\b|\?\?|sumber\s*\?|perlu dicek\b)[^\]]*\]/gi);
+    if (ph?.length) out('GAGAL', `mode otomatis: masih ada placeholder ${ph.slice(0, 3).join(', ')}; isi dengan fakta yang sudah dicek atau buang kalimatnya`);
+    if (opt('--suara') === undefined) out('GAGAL', 'mode otomatis wajib --suara aulia|stok (jenis suara yang benar-benar dipakai)');
   }
   const langkah = field('Langkah pertama');
   // teks lisan: buang blok hook (baris berlabel), tag [..], dan baris kosong
   const spoken = lines
-    .filter((l) => !/^\s*\[[^\]]*\]\s*$/.test(l) && !/^\s*(Ucap|Layar|Visual|Janji|Syarat|Istilah|Episode|Meter|Langkah pertama)\s*:/i.test(l))
+    .filter((l) => !/^\s*\[[^\]]*\]\s*$/.test(l) && !/^\s*(Ucap|Layar|Visual|Janji|Syarat|Istilah|Episode|Meter|Langkah pertama|Inti)\s*:/i.test(l))
     .join(' ')
     .replace(/\[[^\]]*\]/g, ' ');
   let toks = spoken.split(/\s+/).filter(Boolean);
@@ -144,7 +154,20 @@ if (naskahArg !== undefined) {
   words = toks.map((w) => { const d = (/\d/.test(w) ? 2 : 1) / WPS; const r = [w, t, t + d]; t += d; return r; });
   if (otomatis) {
     const lisan = words.map((w) => norm(w[0])).join(' ');
-    if (/\bsaya aulia\b/.test(lisan)) out('GAGAL', 'mode otomatis: kalimat "Saya Aulia" diucapkan suara stok; tampilkan nama sebagai teks di layar');
+    if (!['aulia', 'stok'].includes(suara)) out('GAGAL', `--suara "${suara}" harus aulia atau stok`);
+    else if (suara === 'stok') {
+      // suara stok tidak boleh terdengar seperti Aulia: tidak menyebut namanya dan tidak memakai "saya" (orang pertama)
+      const kq = diKutip(words);
+      const bad = words.map((w, i) => [norm(w[0]), kq[i]]).filter(([w, q]) => NAMA.includes(w) || (!q && ORANG_PERTAMA.includes(w))).map(([w]) => w);
+      if (bad.length) out('GAGAL', `mode otomatis, suara stok: kata "${[...new Set(bad)].join('", "')}" diucapkan; suara stok bukan Aulia, jadi tanpa nama Aulia dan tanpa "saya/aku" di luar kutipan. Nama cukup di header, kartu profil, dan caption`);
+      else out('LOLOS', 'suara stok: tidak menyebut nama Aulia dan tidak berbicara sebagai orang pertama');
+    } else if (suara === 'aulia') {
+      const fse = firstSentenceEnd(words);
+      const k = words.findIndex((w, i) => i > fse && i + 2 < words.length && norm(w[0]) === 'saya' && norm(words[i + 1][0]) === 'aulia' && norm(words[i + 2][0]) === 'rahman');
+      if (k < 0) out('GAGAL', 'mode otomatis, suara Aulia: "Saya Aulia Rahman." (aset nama lisan) tidak ada setelah kalimat hook');
+      else if (words[k][1] < 2 || words[k][1] > 7) out('GAGAL', `mode otomatis, suara Aulia: "Saya Aulia Rahman." di detik ${words[k][1].toFixed(1)}; tempatkan setelah kalimat hook, di detik 2-7`);
+      else out('LOLOS', `nama diucapkan di detik ${words[k][1].toFixed(1)}`);
+    }
     if (durasiArg) {
       const [lo, hi] = durasiArg.split('-').map(Number);
       if (lo && hi) {
@@ -170,7 +193,7 @@ if (naskahArg !== undefined) {
   } else out('GAGAL', 'blok hook tidak punya baris "Langkah pertama:" (kalimat langkah/hasil pertama, kata per kata)');
 } else {
   if (!dir) {
-    console.error('Pakai: node remotion/scripts/cek-awal.mjs <folder-video> [--avg <detik>] [--payoff <indeks>]\n      node remotion/scripts/cek-awal.mjs --naskah <file.txt|-> [--otomatis --durasi <min-maks>]');
+    console.error('Pakai: node remotion/scripts/cek-awal.mjs <folder-video> [--avg <detik>] [--payoff <indeks>]\n      node remotion/scripts/cek-awal.mjs --naskah <file.txt|-> [--otomatis --suara aulia|stok --durasi <min-maks>]');
     process.exit(2);
   }
   label = dir;
@@ -267,6 +290,45 @@ if (isKanvas) {
     if (!early.length) out('GAGAL', 'hook tanpa benda kunci di frame 0 (hasil jadi, layar HP asli, harga dicoret, A vs B); separuh bawah layar kosong');
     else out('LOLOS', `benda kunci di frame 0: ${early.map((e) => e.kind + (e.title ? ` "${e.title}"` : e.text ? ` "${e.text}"` : '')).join(', ')}`);
   }
+}
+
+// 3b. video /auto-post (storyboard.otomatis): suara terkunci dan aset nama di penutup
+const mesin = process.env.MESIN === '1'; // diset /auto-post: video mesin wajib lewat cek suara dan aset nama
+// cek suara dan aset nama hanya untuk folder video; mode --naskah (teks) tidak punya storyboard
+const modeVideo = naskahArg === undefined;
+if (modeVideo && mesin && !sb) out('GAGAL', 'MESIN=1 tetapi folder video tanpa storyboard.json');
+if (modeVideo && mesin && sb && !sb.otomatis) out('GAGAL', 'MESIN=1 tetapi storyboard tanpa "otomatis": true; video /auto-post wajib menandainya');
+if (modeVideo && sb && (sb.otomatis || mesin)) {
+  const sv = sb.suara;
+  if (!['aulia', 'stok'].includes(sv)) out('GAGAL', 'storyboard.otomatis tanpa "suara": "aulia" atau "stok" (jenis suara yang dipakai TTS)');
+  else {
+    // tts.sh menulis id suara yang benar-benar dipakai ke <prefix>.voice
+    const vfp = path.join(dir, 'tts', 'final.voice'); // hanya suara final; .voice dari tes suara diabaikan
+    const ids = fs.existsSync(vfp) ? [fs.readFileSync(vfp, 'utf8').trim()].filter(Boolean) : [];
+    const klon = process.env.ELEVENLABS_AULIA_RAHMAN_VOICEID;
+    if (!ids.length) out('GAGAL', 'tidak ada tts/final.voice; buat suara final ulang dengan tts.sh terbaru supaya id suara tercatat');
+    else if (sv === 'aulia' && (!klon || ids[0] !== klon)) out('GAGAL', 'storyboard bilang suara Aulia, tetapi id suara di tts/final.voice bukan klon Aulia (ELEVENLABS_AULIA_RAHMAN_VOICEID)');
+    else if (sv === 'stok' && klon && ids[0] === klon) out('GAGAL', 'storyboard bilang suara stok, tetapi yang dipakai klon Aulia');
+    else out('LOLOS', `suara terkunci: ${sv}`);
+    const kata = words.map((w) => norm(w[0]));
+    if (sv === 'stok') {
+      const kq = diKutip(words);
+      const bad = kata.filter((w, i) => NAMA.includes(w) || (!kq[i] && ORANG_PERTAMA.includes(w)));
+      if (bad.length) out('GAGAL', `suara stok mengucapkan "${[...new Set(bad)].join('", "')}"; suara stok tidak boleh terdengar sebagai Aulia`);
+    } else if (!kata.some((w, i) => w === 'saya' && kata[i + 1] === 'aulia' && kata[i + 2] === 'rahman')) out('GAGAL', 'suara Aulia tetapi "Saya Aulia Rahman." tidak terucap di words.json');
+  }
+  const last = (sb.panels ?? []).at(-1);
+  const walk = (els) => (els ?? []).flatMap((e) => [e, ...walk(e.items?.filter?.((x) => x && typeof x === 'object' && x.kind))]);
+  const prof = last ? walk(last.items ?? last.els ?? []).find((e) => e.kind === 'ui' && e.ui === 'profile') : null;
+  if (!prof) out('GAGAL', 'panel terakhir tanpa kartu profil (ui profile); aset nama penutup wajib di video /auto-post');
+  else if (!/^@auliarahmanhf$/i.test(String(prof.meta ?? '').trim())) out('GAGAL', `kartu profil wajib meta "@auliarahmanhf" (sekarang: ${prof.meta === undefined ? 'kosong' : `"${prof.meta}"`})`);
+  else if ([prof.app, prof.button, prof.total, prof.note, ...(prof.items ?? []).flatMap((x) => [x.label, x.value, x.note, x.text])].some((x) => /\d/.test(String(x ?? '')))) out('GAGAL', 'kartu profil memuat angka (follower/like/views); jangan tampilkan angka karangan');
+  else out('LOLOS', 'kartu profil @auliarahmanhf di panel terakhir');
+  // privasi dan kejujuran: kolom komentar di video mesin tidak memuat nama/handle penonton
+  const semua = [sb.hook?.items ?? [], ...(sb.panels ?? []).map((p) => p.items ?? [])].flatMap((x) => walk(x));
+  const kom = semua.filter((e) => e.kind === 'ui' && e.ui === 'comments').flatMap((e) => e.items ?? []);
+  const nama = kom.map((x) => String(x.label ?? '').trim()).filter((l) => l && !/^(penonton|anda|kamu|komentar)$/i.test(l));
+  if (nama.length) out('GAGAL', `kolom komentar memuat nama/handle penonton (${nama.slice(0, 3).join(', ')}); di video mesin pakai label "Penonton" dan teks komentar persis dari Link sumber`);
 }
 
 // 4. titik rata-rata tonton

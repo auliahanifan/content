@@ -1,0 +1,1828 @@
+{
+"edges": [
+{
+"node": {
+"id": "6b222a28529859ad02df96b7",
+"status": "sent",
+"sentAt": "2026-12-16T06:05:23.000Z",
+"dueAt": "2026-12-16T06:05:23.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "warga, infokan dong tempat wfc yang enak daerah scbd (jogja) yang ada musolanya?",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 0
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b22050b2edb427fd00890b8",
+"status": "sent",
+"sentAt": "2026-12-16T03:27:02.000Z",
+"dueAt": "2026-12-16T03:27:02.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "hari ini banyak yg cuti karena berobat ke dokter ya 😂",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 0
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b2137f284cf4f3bc335c2e0",
+"status": "sent",
+"sentAt": "2026-12-15T12:51:56.000Z",
+"dueAt": "2026-12-15T12:51:56.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "nikmati masa senggangmu sblm masa hektikmu",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 1
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0.58
+},
+{
+"type": "views",
+"value": 171
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b212467c6ef639e50c85463",
+"status": "sent",
+"sentAt": "2026-12-15T11:28:32.000Z",
+"dueAt": "2026-12-15T11:28:32.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Warga jogja. Saya free sampai akhir bulan. \n\nSaya open consultation terkait AI gratis ya, bisa diundang ke tempat kopian atau kantor.\n\nBoleh konsultasi terkait ",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 9
+},
+{
+"type": "comments",
+"value": 20
+},
+{
+"type": "engagementRate",
+"value": 3.05
+},
+{
+"type": "views",
+"value": 950
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b1fbcc35918384883b02f78",
+"status": "sent",
+"sentAt": "2026-12-14T09:54:04.000Z",
+"dueAt": "2026-12-14T09:54:04.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Thanks kopdar ai community jogja",
+"assets": 1,
+"metrics": [
+{
+"type": "reactions",
+"value": 14
+},
+{
+"type": "comments",
+"value": 5
+},
+{
+"type": "engagementRate",
+"value": 1.74
+},
+{
+"type": "views",
+"value": 1209
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 2
+}
+]
+}
+},
+{
+"node": {
+"id": "6b1fa7953b5a97f8c70b9754",
+"status": "sent",
+"sentAt": "2026-12-14T08:23:42.000Z",
+"dueAt": "2026-12-14T08:23:42.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Thank you teman teman jogja yang sudah hadir di “ngopi dan ngulik AI” , diverse bgt ada yg jualan sapi, programmer, jualan jagung, selebgram thread, etc 🎉",
+"assets": 1,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 0
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b1f99a0fd3bc0c74b109bed",
+"status": "sent",
+"sentAt": "2026-12-14T07:24:09.000Z",
+"dueAt": "2026-12-14T07:24:09.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Jadi ya guys",
+"assets": 1,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 151
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b1d0aa9b938d7abd001f63e",
+"status": "sent",
+"sentAt": "2026-12-12T08:49:39.000Z",
+"dueAt": "2026-12-12T08:49:39.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "warga jogja, kuy ikutan \"Ngopi & Ngulik AI\"\n\nAgendanya santai aja. WFC, kenalan, sharing pengalaman pakai AI, atau ngulik sesuatu bareng.\n\nPunya project yang la",
+"assets": 1,
+"metrics": [
+{
+"type": "reactions",
+"value": 84
+},
+{
+"type": "comments",
+"value": 44
+},
+{
+"type": "engagementRate",
+"value": 1.55
+},
+{
+"type": "views",
+"value": 8685
+},
+{
+"type": "quotes",
+"value": 4
+},
+{
+"type": "reposts",
+"value": 3
+}
+]
+}
+},
+{
+"node": {
+"id": "6b191ddc96bbb5a087dfac82",
+"status": "sent",
+"sentAt": "2026-12-09T09:22:30.000Z",
+"dueAt": "2026-12-09T09:22:30.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "lagi kepikiran buka jasa tech advisor buat business owner yang lagi bingung soal tech di bisnisnya. misal, mending beli software atau bikin sendiri? kerjaan man",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 0
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b191dabccd81042b9e4e339",
+"status": "sent",
+"sentAt": "2026-12-09T09:21:41.000Z",
+"dueAt": "2026-12-09T09:21:41.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "lagi kepikiran buka jasa tech advisor buat business owner yang lagi bingung soal tech di bisnisnya. misal, mending beli software atau bikin sendiri? kerjaan man",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 0
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b17eb41348cd0552ec54e13",
+"status": "sent",
+"sentAt": "2026-12-08T11:34:18.000Z",
+"dueAt": "2026-12-08T11:34:18.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "halo warga, ada yang bisa saya bantu? 😎",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 0
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b17d2868acbf74d7840e084",
+"status": "sent",
+"sentAt": "2026-12-08T09:48:48.000Z",
+"dueAt": "2026-12-08T09:48:48.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Ada yang pengen buat ai division or ai product division di bisnisnya? Saya mau lead dong kalo ada kesempatan 😁",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 2
+},
+{
+"type": "comments",
+"value": 3
+},
+{
+"type": "engagementRate",
+"value": 0.53
+},
+{
+"type": "views",
+"value": 952
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b17709335a4e7c7538a706f",
+"status": "sent",
+"sentAt": "2026-12-08T02:50:52.000Z",
+"dueAt": "2026-12-08T02:50:52.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Maturnuwun poms coffeeshop 🙏 kapan lagi ya enaknya kopdar ai di jogja??? Tulis di balasan utas",
+"assets": 1,
+"metrics": [
+{
+"type": "reactions",
+"value": 1
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0.87
+},
+{
+"type": "views",
+"value": 229
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 1
+}
+]
+}
+},
+{
+"node": {
+"id": "6b1767f635a4e7c7538a666f",
+"status": "sent",
+"sentAt": "2026-12-08T02:14:09.000Z",
+"dueAt": "2026-12-08T02:14:09.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Kayanya role forward deployed engineer menarik ya",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 1
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0.27
+},
+{
+"type": "views",
+"value": 371
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b166d1657e6a3037ba8200a",
+"status": "sent",
+"sentAt": "2026-12-07T08:23:44.000Z",
+"dueAt": "2026-12-07T08:23:44.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "kopdar ai ringroad barat jogja",
+"assets": 1,
+"metrics": [
+{
+"type": "reactions",
+"value": 73
+},
+{
+"type": "comments",
+"value": 40
+},
+{
+"type": "engagementRate",
+"value": 1.7
+},
+{
+"type": "views",
+"value": 6694
+},
+{
+"type": "quotes",
+"value": 1
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b14c5d3b04c8e0f3eb79bbc",
+"status": "sent",
+"sentAt": "2026-12-06T02:17:50.000Z",
+"dueAt": "2026-12-06T02:17:50.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "warga jogja, besok senin ada yang mau ngopi sambil konsultasi ai atau ngulik ai? saya mau sekalian wfc besok soalnya. bebas ngobrol tentang apapun ya, soal clau",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 34
+},
+{
+"type": "comments",
+"value": 31
+},
+{
+"type": "engagementRate",
+"value": 0.51
+},
+{
+"type": "views",
+"value": 13129
+},
+{
+"type": "quotes",
+"value": 2
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b14c094c52d1da2e1c46f78",
+"status": "sent",
+"sentAt": "2026-12-06T01:55:26.000Z",
+"dueAt": "2026-12-06T01:55:26.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "besok hari senin saya mau work from cafe.\n\nada yang mau ngopi sambil konsultasi ai? gratis ya konsulnya, boleh nanya apapun: claude, gemini, agents, workflow, n",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 0
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b14a021b56504041c6fe78b",
+"status": "sent",
+"sentAt": "2026-12-05T23:36:59.000Z",
+"dueAt": "2026-12-05T23:36:59.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Emang hewan kepiting itu kepiting sama khabib nurgagomedov?",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 329
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b1259a3e0b07047b154b8ff",
+"status": "sent",
+"sentAt": "2026-12-04T06:11:42.000Z",
+"dueAt": "2026-12-04T06:11:42.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "warga jogja ada yang mau ngopi sambil konsultasi ai hari ini? gratis yaa, cukup bayar minum di kafenya aja, boleh nanya apapun: claude, agents, workflow, n8n, v",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 20
+},
+{
+"type": "comments",
+"value": 15
+},
+{
+"type": "engagementRate",
+"value": 1.62
+},
+{
+"type": "views",
+"value": 2278
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 2
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0e65c6700b0911c91c8268",
+"status": "sent",
+"sentAt": "2026-12-01T06:14:24.000Z",
+"dueAt": "2026-12-01T06:14:24.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Kafe di jogja yang isinya chindo ada ga si",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 5
+},
+{
+"type": "comments",
+"value": 1
+},
+{
+"type": "engagementRate",
+"value": 0.72
+},
+{
+"type": "views",
+"value": 836
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0e126c4ca6ace4977c8dfc",
+"status": "sent",
+"sentAt": "2026-12-01T00:18:46.000Z",
+"dueAt": "2026-12-01T00:18:46.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Ni threads napa banyak utas malaysianya ya di beranda gue wkwk",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 1
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0.31
+},
+{
+"type": "views",
+"value": 323
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0d6eff00e578be1f46d2d3",
+"status": "sent",
+"sentAt": "2026-11-30T12:41:29.000Z",
+"dueAt": "2026-11-30T12:41:29.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "rekomendasi makanan enak di kantin uny dong",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 1
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0.16
+},
+{
+"type": "views",
+"value": 608
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0ce17308f745d12cb44193",
+"status": "sent",
+"sentAt": "2026-11-30T02:37:32.000Z",
+"dueAt": "2026-11-30T02:37:32.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Yang free hari ini warga jogja\n\nKuy ngopi sambil boleh konsultasi produk digital, cara bikinnya dengan ai, cara riset, cara ngiklanin, dll silakan mampir ya, ki",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 324
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0c34a3a3c39e90ca37b18d",
+"status": "sent",
+"sentAt": "2026-11-29T14:20:12.000Z",
+"dueAt": "2026-11-29T14:20:12.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "warga ada yang mau tim nya ditraining claude (atau ai apapun bisa juga) kaya gini? \n\nthanks tim rd jogja yang sudah invite",
+"assets": 1,
+"metrics": [
+{
+"type": "reactions",
+"value": 3
+},
+{
+"type": "comments",
+"value": 2
+},
+{
+"type": "engagementRate",
+"value": 1.1
+},
+{
+"type": "views",
+"value": 456
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0c30ec5abee0231e063dd5",
+"status": "sent",
+"sentAt": "2026-11-29T14:04:13.000Z",
+"dueAt": "2026-11-29T14:04:13.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "training claude this week 🔥\n\npraktek pake skills orang❌\npraktek bikin skills sendiri ✅",
+"assets": 1,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 0
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0bd0c2527afbc69fb9a4e6",
+"status": "sent",
+"sentAt": "2026-11-29T07:14:04.000Z",
+"dueAt": "2026-11-29T07:14:04.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "halo business owners di Jogja, ada yang mau ngopi sambil dibantu analisa business processnya untuk improvement? baik yang bisa naikin revenue ataupun cost cutti",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 1
+},
+{
+"type": "comments",
+"value": 1
+},
+{
+"type": "engagementRate",
+"value": 0.57
+},
+{
+"type": "views",
+"value": 351
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0bce390e4974b0b81a066c",
+"status": "sent",
+"sentAt": "2026-11-29T07:03:16.000Z",
+"dueAt": "2026-11-29T07:03:16.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "pabriknya pabrik",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 212
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0bcd21caa321f0d37ab912",
+"status": "sent",
+"sentAt": "2026-11-29T06:58:36.000Z",
+"dueAt": "2026-11-29T06:58:36.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "halo business owners di Jogja, ada yang mau ngopi sambil dibantu analisa business processnya untuk improvement? baik yang bisa naikin revenue ataupun cost cutti",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 0
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0bcce1dafe2c8cc6b82275",
+"status": "sent",
+"sentAt": "2026-11-29T06:57:32.000Z",
+"dueAt": "2026-11-29T06:57:32.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "halo business owners di Jogja, ada yang mau ngopi sambil dibantu analisa business processnya untuk improvement? baik yang bisa naikin revenue ataupun cost cutti",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 0
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0b8c35acf356720e083ef4",
+"status": "sent",
+"sentAt": "2026-11-29T02:21:36.000Z",
+"dueAt": "2026-11-29T02:21:36.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "warga jogja, dicari orang2 yang mau bisa jago ai dari background ini:\n\n- finance,tax,akunting\n- hr\n- marketing / sales\n- management / direksi\n\naku mau buka ment",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 7
+},
+{
+"type": "comments",
+"value": 6
+},
+{
+"type": "engagementRate",
+"value": 2.26
+},
+{
+"type": "views",
+"value": 619
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 1
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0aa65d2eb719ec56fedb91",
+"status": "sent",
+"sentAt": "2026-11-28T10:03:33.245Z",
+"dueAt": "2026-11-28T10:02:39.128Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "3 game ini dibikin peserta selama sharing session ai community jogja. mulai dari planning, coding, sampai deploy, semuanya cukup lewat prompt ke ai. selesai ses",
+"assets": 4,
+"metrics": [
+{
+"type": "reactions",
+"value": 5
+},
+{
+"type": "comments",
+"value": 3
+},
+{
+"type": "engagementRate",
+"value": 1.83
+},
+{
+"type": "views",
+"value": 438
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b095796d4a1d0150aaea5e1",
+"status": "sent",
+"sentAt": "2026-11-27T10:12:33.000Z",
+"dueAt": "2026-11-27T10:12:33.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "warga jogja, dicari orang2 yang mau bisa jago ai dari background ini:\n- finance / tax /accounting\n- hr\n- marketing / content / sales\n- management / direksi\n\ni p",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 15
+},
+{
+"type": "comments",
+"value": 8
+},
+{
+"type": "engagementRate",
+"value": 1.51
+},
+{
+"type": "views",
+"value": 1522
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0956f745493bb84ca9d286",
+"status": "sent",
+"sentAt": "2026-11-27T10:09:53.000Z",
+"dueAt": "2026-11-27T10:09:53.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "warga jogja, dicari orang2 yang mau bisa jago ai dari background ini:\n- finance / tax /accounting\n- hr\n- marketing / content / sales\n- management / direksi\n\ni p",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 0
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b095383645f8022e2f6df3a",
+"status": "sent",
+"sentAt": "2026-11-27T09:55:09.000Z",
+"dueAt": "2026-11-27T09:55:09.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "happy weekend teman2 di jogja, ada kah disini yang mau mentorship ai yang offline?\n\ndi ajarin sampai bener2 maximal penggunaan ai nya. dari prompt yg efektif, h",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 0
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0908d26e98634905990897",
+"status": "sent",
+"sentAt": "2026-11-27T04:36:29.000Z",
+"dueAt": "2026-11-27T04:36:29.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "salah satu brand snack besar di indonesia baru bikin divisi ai sendiri. untuk explorasi bisnis di bidang ai dan otomasi internal mereka.\n\nsaya kepikiran, gimana",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 2
+},
+{
+"type": "comments",
+"value": 1
+},
+{
+"type": "engagementRate",
+"value": 0.57
+},
+{
+"type": "views",
+"value": 526
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b08f74ca72860dc32826b18",
+"status": "sent",
+"sentAt": "2026-11-27T03:21:43.000Z",
+"dueAt": "2026-11-27T03:21:43.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "salah satu brand snack besar di indonesia baru bikin divisi ai sendiri. kerjaannya otomasi operasional, plus bangun bisnis ai baru.\n\nsaya kepikiran, gimana kala",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 0
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b086b088a820aa352afe8c2",
+"status": "sent",
+"sentAt": "2026-11-26T17:23:15.000Z",
+"dueAt": "2026-11-26T17:23:15.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "hey founder, saha pengen bantu!\n\nkalau anda masih ngurus produk dan tim tech sendirian, atau idenya banyak tapi mentok di teknis, cerita aja ke saya. siapa tau ",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 0
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b0844e3a4c10c1191e05825",
+"status": "sent",
+"sentAt": "2026-11-26T14:40:27.000Z",
+"dueAt": "2026-11-26T14:40:27.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Thankss yang udah ngikutin sharing session ke 2 dari ai community jogja, alhamdulillah meskipun hujan tetap pada datang ✊\n#VibeCoding",
+"assets": 1,
+"metrics": [
+{
+"type": "reactions",
+"value": 10
+},
+{
+"type": "comments",
+"value": 4
+},
+{
+"type": "engagementRate",
+"value": 2.04
+},
+{
+"type": "views",
+"value": 685
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b065060ec51362d1d0cb6d6",
+"status": "sent",
+"sentAt": "2026-11-25T03:04:58.000Z",
+"dueAt": "2026-11-25T03:04:58.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Warga jogja ada yang mau ngopi sambil konsultasi ai hari ini? just bring your laptop aja, gratis yaa, cukup bayar minum di kafenya aja, boleh nanya apapun: setu",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 18
+},
+{
+"type": "comments",
+"value": 13
+},
+{
+"type": "engagementRate",
+"value": 1.36
+},
+{
+"type": "views",
+"value": 2424
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 2
+}
+]
+}
+},
+{
+"node": {
+"id": "6b059fed34fa333d14fbca7e",
+"status": "sent",
+"sentAt": "2026-11-12T13:03:32.000Z",
+"dueAt": "2026-11-12T13:03:32.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "halo teman2, ada yang mau timnya ditraining Claude scr gratis? maks 15 orang/sesi.\n\npaket training ini pernah kubawakan seharga Rp8 juta. skrg aku buka 3 slot g",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 41
+},
+{
+"type": "comments",
+"value": 30
+},
+{
+"type": "engagementRate",
+"value": 1.79
+},
+{
+"type": "views",
+"value": 4071
+},
+{
+"type": "quotes",
+"value": 1
+},
+{
+"type": "reposts",
+"value": 1
+}
+]
+}
+},
+{
+"node": {
+"id": "6b059fed34fa333d14fbca79",
+"status": "sent",
+"sentAt": "2026-11-17T09:14:12.000Z",
+"dueAt": "2026-11-17T09:14:12.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Halo business owners di Jogja\n\nsaya mau ngadain sharing sessions terkait Claude secara gratis\n\nSblmnya saya engineer di tech startup spt Traveloka, Noice, dll d",
+"assets": 1,
+"metrics": [
+{
+"type": "reactions",
+"value": 13
+},
+{
+"type": "comments",
+"value": 12
+},
+{
+"type": "engagementRate",
+"value": 1.62
+},
+{
+"type": "views",
+"value": 1668
+},
+{
+"type": "quotes",
+"value": 2
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b059fed34fa333d14fbca77",
+"status": "sent",
+"sentAt": "2026-11-15T10:49:15.000Z",
+"dueAt": "2026-11-15T10:49:15.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Halo business owners di jogja\n\nSaya mau sharing2 tentang Claude secara Gratis, tp formatnya nongkrong ☕️\n\nSblmnya saya engineer di tech startup spt Traveloka, N",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 124
+},
+{
+"type": "comments",
+"value": 85
+},
+{
+"type": "engagementRate",
+"value": 2.79
+},
+{
+"type": "views",
+"value": 7638
+},
+{
+"type": "quotes",
+"value": 2
+},
+{
+"type": "reposts",
+"value": 2
+}
+]
+}
+},
+{
+"node": {
+"id": "6b059fed34fa333d14fbca75",
+"status": "sent",
+"sentAt": "2026-11-23T04:26:28.000Z",
+"dueAt": "2026-11-23T04:26:28.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "Warga jogja ada yang mau ngopi sambil konsultasi ai hari ini? just bring your laptop aja, gratis yaa, cukup bayar minum di kafenya aja, boleh nanya apapun: setu",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 62
+},
+{
+"type": "comments",
+"value": 30
+},
+{
+"type": "engagementRate",
+"value": 1.6
+},
+{
+"type": "views",
+"value": 5876
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 2
+}
+]
+}
+},
+{
+"node": {
+"id": "6b059fed34fa333d14fbca73",
+"status": "sent",
+"sentAt": "2026-11-18T20:27:31.000Z",
+"dueAt": "2026-11-18T20:27:31.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "alhamdulillah kemaren acaranya jadi, trimakasih untuk semua yang sudah support 🙏",
+"assets": 5,
+"metrics": [
+{
+"type": "reactions",
+"value": 1
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0.22
+},
+{
+"type": "views",
+"value": 446
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b059fed34fa333d14fbca71",
+"status": "sent",
+"sentAt": "2026-11-17T08:27:26.000Z",
+"dueAt": "2026-11-17T08:27:26.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "alhamdulillah sudah dapet tempat untuk besok",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 0
+},
+{
+"type": "comments",
+"value": 0
+},
+{
+"type": "engagementRate",
+"value": 0
+},
+{
+"type": "views",
+"value": 254
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b059fed34fa333d14fbca6f",
+"status": "sent",
+"sentAt": "2026-11-24T11:13:08.000Z",
+"dueAt": "2026-11-24T11:13:08.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "warga jogja, kamis 26 november after office hour (jam 6 sore - selesai), saya mau adain sharing session tentang ai temanya vibe code for founders, akan diadakan",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 71
+},
+{
+"type": "comments",
+"value": 63
+},
+{
+"type": "engagementRate",
+"value": 2.79
+},
+{
+"type": "views",
+"value": 4881
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 2
+}
+]
+}
+},
+{
+"node": {
+"id": "6b059fed34fa333d14fbca6d",
+"status": "sent",
+"sentAt": "2026-11-20T06:08:13.000Z",
+"dueAt": "2026-11-20T06:08:13.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "jogja, hari senin 23 november ada yang mau sesi 1-on-1 offline gratis buat bahas AI, Claude, agents, dll buat bisnisnya?\n\nsesi ini cocok buat kamu yang:\n- penge",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 27
+},
+{
+"type": "comments",
+"value": 14
+},
+{
+"type": "engagementRate",
+"value": 1.47
+},
+{
+"type": "views",
+"value": 2796
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+},
+{
+"node": {
+"id": "6b059fed34fa333d14fbca6b",
+"status": "sent",
+"sentAt": "2026-11-19T05:20:10.000Z",
+"dueAt": "2026-11-19T05:20:10.000Z",
+"channelId": "6b059fe98541f09ecb8a89ea",
+"channelService": "threads",
+"text": "halo warga jogja \n\nada yang bisnisnya mau dibantu dengan ai tapi kebingungan?\n\natau pengen tools ai untuk bantu research baik competitor research, customer rese",
+"assets": 0,
+"metrics": [
+{
+"type": "reactions",
+"value": 1
+},
+{
+"type": "comments",
+"value": 1
+},
+{
+"type": "engagementRate",
+"value": 0.29
+},
+{
+"type": "views",
+"value": 694
+},
+{
+"type": "quotes",
+"value": 0
+},
+{
+"type": "reposts",
+"value": 0
+}
+]
+}
+}
+]
+}

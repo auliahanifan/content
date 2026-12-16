@@ -10,8 +10,9 @@ R=$(git -C "$here" rev-parse --show-toplevel 2>/dev/null || (cd "$here/../../../
 if [[ -z $ELEVENLABS_API_KEY ]] && [[ -f $R/.env ]]; then
   set -a; . "$R/.env"; set +a; fi
 : "${ELEVENLABS_API_KEY:?ELEVENLABS_API_KEY belum diset (env/secret atau $R/.env)}"
-# Klon suara Aulia sudah tidak aktif (langganan berhenti). Default: suara bawaan Reza (Indonesia, tech explainer).
-# Ganti lewat ELEVENLABS_VOICE_ID.
+# Default: suara bawaan Reza (Indonesia, tech explainer). Ganti lewat ELEVENLABS_VOICE_ID;
+# klon suara Aulia = isi ELEVENLABS_AULIA_RAHMAN_VOICEID (lihat suara.md). /auto-post selalu mengisi
+# ELEVENLABS_VOICE_ID secara eksplisit supaya satu video memakai satu suara yang tercatat.
 VOICE=${ELEVENLABS_VOICE_ID:-2KPPJrKH5OCdxifqqdZe}
 python3 - "$txt" > "$pre.req.json" <<'PY'
 import json,sys,os
@@ -39,4 +40,5 @@ PY
 if [[ $TEMPO == 1 || $TEMPO == 1.0 ]]; then mv "$pre.raw.mp3" "$pre.mp3"
 else ffmpeg -v error -y -i "$pre.raw.mp3" -af "atempo=$TEMPO" -b:a 192k "$pre.mp3" && rm -f "$pre.raw.mp3"; fi
 rm -f "$pre.req.json" "$pre.resp.json"
+printf '%s\n' "$VOICE" > "$pre.voice"  # id suara yang benar-benar dipakai; dicek cek-awal (storyboard.suara)
 ffprobe -v error -show_entries format=duration -of csv=p=0 "$pre.mp3"

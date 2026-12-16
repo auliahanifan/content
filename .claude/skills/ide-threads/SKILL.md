@@ -1,6 +1,6 @@
 ---
 name: ide-threads
-description: Cari ide Reels yang benar-benar fresh dari topik yang sedang hot di Threads Indonesia (≤72 jam) untuk personal brand Aulia Rahman. Dua radar lewat ScrapeCreators: radar umum (sampel luas Threads Indonesia lewat kata umum, mengukur yang ramai se-Indonesia lalu disaring yang bisa ditarik ke AI) dan radar AI (akun AI Indonesia, hot = jauh di atas rata-rata akunnya). Bedah balasan untuk debat dan pertanyaan, saring dua jalur (reaksi cepat langsung dibuatkan naskah lewat /naskah, jalur normal jadi usulan), tulis ke tab Talking Head dan catat semua thread di tab Threads. Gunakan ketika pengguna meminta /ide-threads, ide dari Threads, topik yang lagi hot/viral di Threads, atau ide konten paling fresh.
+description: Cari ide Reels yang benar-benar fresh dari topik yang sedang hot di Threads Indonesia (≤72 jam) untuk personal brand Aulia Rahman. Dua radar lewat ScrapeCreators: radar umum (sampel luas Threads Indonesia lewat kata umum, mengukur yang ramai se-Indonesia lalu disaring yang bisa ditarik ke AI) dan radar AI (akun AI Indonesia, hot = jauh di atas rata-rata akunnya). Bedah balasan untuk debat dan pertanyaan, saring dua jalur (reaksi cepat langsung dibuatkan naskah lewat /naskah, jalur normal jadi usulan), tulis ke tab Talking Head dan catat semua thread di tab Threads. Gunakan ketika pengguna meminta /ide-threads, ide dari Threads, topik yang lagi hot/viral di Threads, atau ide konten paling fresh. Mode `--mesin` dipakai /auto-post kanal Threads.
 ---
 
 # Ide dari Threads Indonesia
@@ -8,6 +8,12 @@ description: Cari ide Reels yang benar-benar fresh dari topik yang sedang hot di
 Baca dulu `.claude/skills/naskah/references/tab-talking-head.md` (kolom, syarat kedalaman, syarat produksi, arc, anti dobel, aturan tulis sheet) dan `.claude/skills/aulia-brand/references/brand-rules.md`. Sheet: link di `CLAUDE.md`. Butuh konektor Google Sheets dan env `SCRAPECREATORS_API_KEY`.
 
 Keputusan pengguna (4 Nov 2026): hanya Threads Indonesia; jendela 72 jam; hot = cepat ramai + debat di balasan + banyak pertanyaan; cakupan AI atau yang bisa ditarik ke AI dengan jujur; maks 8 ide per run; ±40 kredit per run; dijalankan manual.
+
+## Mode `--mesin` (dipanggil `/auto-post` kanal Threads saat bank tipis, sejak 16 Des 2026)
+Tanpa manusia dan murah: paling banyak 12 kredit, sekali sehari (tab `Log`), hanya bila saldo instan.ai ≥44.
+- Radar AI saja: 8-10 akun aktif di tab `Akun Threads` dengan `Terakhir dicek` paling lama (instan.ai `v1/threads/user/posts`, atau `scripts/threads.py akun` bila `SCRAPECREATORS_API_KEY` ada). Tanpa radar umum dan tanpa `balas`, kecuali 1-2 post terkuat bila kredit masih ada.
+- Saringan langkah 3 tetap. Tulis paling banyak 4 ide ke Talking Head (Format `utas` atau `ucap`, Status `usulan`, Sumber `threads`), masing-masing dengan bukti (a) Threads di Kenapa bisa viral: link, like, balasan, rasio akun.
+- Tidak ada jalur cepat ke `/naskah`; `/auto-post` yang menulis utasnya. Tab `Threads` dan `Akun Threads` diperbarui seperti langkah 5. Usulan akun baru tetap `usulan`.
 
 ## Kenapa dua radar
 Pencarian Threads mencocokkan frasa persis dan hanya mengembalikan ±15-20 post teratas. Kata AI ("ChatGPT", "Gemini") hampir selalu memberi post Inggris (dan "Gemini" memberi post zodiak), frasa Indonesia ("pake AI") kosong. Kata Indonesia umum ("gimana", "banget") memberi sampel Threads Indonesia yang benar-benar sedang ramai. Jadi:

@@ -51,7 +51,9 @@ Alur dengan **checkpoint**; jangan lompat ke render final tanpa persetujuan.
 - Frame 0 memperlihatkan hasil atau bukti nyata (hasil jadi dari putaran itu, kartu harga resmi lewat `bukti.mjs`, butir pertama daftar) dengan kalimat hook utuh. Kartu judul kosong tidak lolos.
 - Tidak mengubah kode: tidak ada ilustrasi atau elemen baru di `remotion/src`. Pakai elemen dan ilustrasi yang sudah terdaftar; ide yang butuh ilustrasi baru diganti `evidence`, `steps`, `ui`, atau `card`. Kode baru hanya lewat sesi manual yang di-commit ke `main`.
 - Tutorial `[REKAM: ...]` tidak diproduksi (tidak ada rekaman); `/auto-post` tidak memilih ide seperti itu.
-- `pnpm cek` dan `pnpm density` exit 0, stills `f0`, `0.5`, 35%, 65% dilihat, lalu render final langsung.
+- **Kolom komentar** (`ui` `comments`) di mode otomatis: label setiap komentar "Penonton", tanpa nama atau handle; teks komentar persis dari Link sumber, atau satu ajakan generik. `pnpm cek` menolak label lain bila `MESIN=1`.
+- **Aset nama** (`aulia-brand/references/aset-pembeda.md`): Paper Cutout Aulia tampil di hook atau langkah pertama dan di penutup; panel terakhir memuat `ui` `profile` (`meta: "@auliarahmanhf"`, tanpa angka follower/like karangan); storyboard memuat `"otomatis": true` dan `"suara": "aulia|stok"` (dari `/auto-post`), dan `pnpm cek` mencocokkannya dengan `tts/*.voice`; 1,5 detik terakhir memperlihatkan lagi benda kunci frame 0 supaya video terasa menyambung bila diputar ulang (dugaan yang belum diuji di akun ini; `/belajar` yang menilai). Header otomatis menampilkan tanda tangan, "Aulia Rahman", dan handle.
+- `pnpm cek` dan `pnpm density` exit 0, stills `f0`, `0.5`, 35%, 65%, dan detik terakhir dilihat, lalu render final langsung.
 
 Setelah selesai tawarkan judul + deskripsi + hashtag (opsional). Bila naskah menjanjikan aset (prompt, template), pastikan teks lengkapnya ada di caption atau komentar yang disematkan.
 Studio interaktif (Mac): `cd remotion && pnpm studio ../dates/<tgl>/<slug>`.

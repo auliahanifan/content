@@ -1,0 +1,24 @@
+# Gambar: tidak ada. Berkas ini contoh uji cek-utas.mjs (16 Des 2026); faktanya belum dicek dan tidak untuk diposting.
+# Inti: Tiga kebutuhan AI harian bisa pakai versi gratis.
+# Sumber: chatgpt.com/pricing, claude.com/pricing, gemini.google/subscriptions (dicek 16 Des 2026)
+
+warga threads yang masih bayar ChatGPT Plus Rp349 ribu sebulan, tiga kebutuhan ini sebenarnya bisa gratis:
+
+1. nulis dan ngerangkum: ChatGPT Free
+2. baca PDF panjang: Claude Free
+3. riset panjang: Gemini gratis, ada Deep Research
+
+batasnya di balasan bawah.
+---
+yang dibatasi di versi gratis:
+- ChatGPT Free: upload, gambar, dan suara dibatasi
+- Claude Free: jatah dihitung per 5 jam
+- Gemini: Deep Research dibatasi per hari
+
+bayar baru masuk akal kalau pekerjaan harian Anda mentok di batas itu.
+---
+sumber harga dan fitur, dicek 16 Des 2026: https://chatgpt.com/pricing
+
+rumit jadi jelas.
+
+Anda paling sering mentok di yang mana: upload, gambar, atau jatah pesan?

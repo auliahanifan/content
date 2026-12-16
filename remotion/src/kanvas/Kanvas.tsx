@@ -168,11 +168,18 @@ const Header: React.FC<{topic?: string}> = ({topic}) => {
       <Img src={staticFile(`shared/${sb.series}.svg`)} style={{width: g.height * 1.15, height: g.height, objectFit: 'contain', objectPosition: 'left center'}} />
       <div style={{flex: 1}} />
       {chip && (
-        <div style={{fontFamily: FONT_BODY, fontWeight: 800, fontSize: 28, color: K.card, background: fill, borderRadius: 14, padding: '13px 28px', whiteSpace: 'nowrap', maxWidth: 600, overflow: 'hidden', textOverflow: 'ellipsis', boxShadow: SHADOW}}>
+        <div style={{fontFamily: FONT_BODY, fontWeight: 800, fontSize: 28, color: K.card, background: fill, borderRadius: 14, padding: '13px 28px', whiteSpace: 'nowrap', maxWidth: 440, overflow: 'hidden', textOverflow: 'ellipsis', boxShadow: SHADOW}}>
           {chip}
         </div>
       )}
-      <Img src={staticFile('shared/logo-signature-black.svg')} style={{height: 64, width: 120, objectFit: 'contain', objectPosition: 'right center'}} />
+      {/* aset pembeda nama (16 Des 2026): tanda tangan + nama lengkap teks biasa + handle yang bisa dicari, sama di setiap video */}
+      <div style={{display: 'flex', alignItems: 'center', gap: 10, width: 320, justifyContent: 'flex-end'}}>
+        <Img src={staticFile('shared/logo-signature-black.svg')} style={{height: Math.min(64, g.height), width: 90, objectFit: 'contain', objectPosition: 'right center'}} />
+        <div style={{display: 'flex', flexDirection: 'column', alignItems: 'flex-start', lineHeight: 1.05}}>
+          <div style={{fontFamily: FONT_BODY, fontWeight: 800, fontSize: 26, color: K.ink, whiteSpace: 'nowrap'}}>Aulia Rahman</div>
+          <div style={{fontFamily: FONT_BODY, fontWeight: 700, fontSize: 20, color: K.ink, opacity: 0.7, whiteSpace: 'nowrap'}}>{sb.handle ?? '@auliarahmanhf'}</div>
+        </div>
+      </div>
     </div>
   );
 };
