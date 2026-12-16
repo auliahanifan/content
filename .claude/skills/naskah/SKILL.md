@@ -26,6 +26,20 @@ Format: Instagram Reels (talking head atau faceless `/video-karakter` mode kanva
 Angka kata mengikuti suara standar (±2,4-2,6 kata/dtk; @hisvill 2,37, Aulia 2,48). Di bawah batas bawah boleh, asal semua langkah dan contoh sudah lengkap; jangan memanjangkan dengan pengulangan.
 Panjang hanya boleh bila tiap 10-15 detik ada langkah baru, contoh baru, atau perubahan peraga. Video panjang tanpa muatan kalah (riset `dates/2026-11-04/riset-hisvill.md`: 177 detik tanpa rekaman asli gagal, 85-166 detik dengan langkah nyata menang).
 
+## Mode otomatis (dipanggil `/auto-post`)
+
+Run terjadwal tidak punya orang yang menjawab. Semua tahap mode naskah tetap jalan, dengan perbedaan ini:
+- **Tidak ada pertanyaan ke pengguna.** Di tempat skill ini menyuruh bertanya (klaim kemampuan tanpa bukti praktik, wawancara perbandingan, "Perlu konfirmasi Aul" soal fakta), ide **gugur** dan `/auto-post` pindah ke cadangan. Butir yang hanya soal gaya diselesaikan dengan default.
+- **Struktur dan durasi dari cetakan** (`auto-post/references/cetakan.md`, kolom Cetakan di Alasan Skor). Rentang durasi cetakan menimpa tabel durasi di atas. Struktur di tahap 3 tetap dipakai di dalam cetakan (contoh: cetakan E memakai Perbandingan per kasus).
+- **Hook** lewat `hook` mode otomatis (satu putaran uji buta, hanya untuk menggugurkan; `hook_menang` di tab `Arah` dihitung bank hook tembus).
+- **Skor dinilai ulang** setelah hook dan naskah final (tahap `naskah` di `references/skor-ide.md`) dan ditulis ke sheet; `/auto-post` yang memutuskan lolos atau tidak.
+- **Klaim hasil.** Hasil yang disebut di naskah (prompt yang diuji, keluaran, video jadi) harus benar-benar dibuat di putaran itu dengan alat yang disebut, dan berkasnya disimpan di folder video. Tidak bisa dibuat: ide gugur.
+- Keluaran tahap 6 wajib memuat baris `Langkah pertama:` dan lolos `cek-awal.mjs --naskah - --otomatis --durasi <rentang cetakan>` sebelum ditulis ke sheet.
+- **Tanpa kalimat persona lisan** selama suara bukan rekaman atau klon suara Aul (suara stok Reza): kalimat "Saya Aulia." (kerangka wajib butir 8) diganti nama Aulia sebagai teks di layar detik 3-6. Penonton tidak boleh mengira suara stok adalah suara Aul.
+- Tidak ada `[ISI: ...]` (slot suara Aul) atau `[REKAM: ...]` di naskah final; `Perlu diisi` harus "Tidak ada".
+- Review brand (tahap 4b) harus "Sudah selaras". Revisi setelah review dikirim ke review ulang satu kali; masih belum selaras berarti gagal.
+- Setiap perulangan (uji penonton awam, challenge ulang, cek-awal ulang) maksimal 2 putaran.
+
 ## Mode pecah (CORE → ide talking head)
 
 Untuk setiap ID CORE yang diminta:
@@ -98,7 +112,7 @@ Hook menentukan penonton berhenti scroll atau tidak. Ini tahap terpenting; janga
 
 Untuk tiap hook dan tiap persona: BERHENTI atau SCROLL, tebakan isi video, dan alasan; lalu 3 hook terkuat per persona, dan masalah utama hook yang di-scroll kedua persona. Jika tebakan soal isi video meleset dari naskah, hook itu gugur. Jika pilihannya berbeda dari pilihan Anda, ikuti pilihannya. Hook yang di-scroll kedua persona ditulis ulang dan diuji lagi dengan subagent **baru** (jangan memakai ulang subagent yang sudah melihat versi lama). Maksimal dua putaran; jika masih kalah di kedua persona, laporkan ide itu berpotensi rendah, jangan dipaksa.
 
-**e. Pilih** 1 hook utama + 2 cadangan dari **pola yang berbeda**, supaya cadangan bisa dipakai untuk uji A/B saat posting. Uji A/B saat posting harus disengaja: isi sama, jeda unggah minimal 3 jam, dan **hook baru diunggah lebih dulu** supaya efek hook tidak tercampur dengan efek urutan (pada pasangan tidak sengaja di akun ini, versi kedua selalu lebih ditonton di Instagram). Catat jam dan hook tiap versi di kolom Catatan review. Ringkasan uji buta disimpan di kolom **Hasil uji**, dan potensinya di kolom **Potensi** (aturan di tahap 6).
+**e. Pilih** 1 hook utama + 2 cadangan dari **pola yang berbeda**, supaya cadangan bisa dipakai untuk uji A/B saat posting. Uji A/B dengan dua unggahan hanya untuk produksi manual atas keputusan Aul; mesin (`/auto-post`) melarang unggah ulang dalam 14 hari. Uji A/B saat posting harus disengaja: isi sama, jeda unggah minimal 3 jam, dan **hook baru diunggah lebih dulu** supaya efek hook tidak tercampur dengan efek urutan (pada pasangan tidak sengaja di akun ini, versi kedua selalu lebih ditonton di Instagram). Catat jam dan hook tiap versi di kolom Catatan review. Ringkasan uji buta disimpan di kolom **Hasil uji**, dan potensinya di kolom **Potensi** (aturan di tahap 6).
 
 Gerbang ini menaikkan peluang, bukan menjamin viral. Jangan menyebut hook "pasti viral" di laporan; yang membuktikan adalah data retensi 3 detik setelah posting.
 
@@ -280,13 +294,13 @@ Di chat, urutkan saran posting dari Potensi tertinggi.
 
 Penilaian hook dan hasil uji buta hanya dipakai untuk memilih hook, tidak disimpan.
 
-Perbarui **skor Hook ke tahap naskah** di tab Talking Head (kolom T, Total di W, Tahap di X, Alasan di Z) memakai hasil uji buta: 50% skor Hook tahap ide (perbandingan dengan bank hook tembus, dinilai ulang dari hook utama yang terpilih) ditambah 50% uji buta yang diskalakan ke 30 (BERHENTI putaran 1 = 30, putaran 2 = 18, SCROLL = 0, rata-rata persona Owner dan Pemula AI). Hook bernilai maksimal 30. Rincian di `references/skor-ide.md`. Angka yang sudah ditimpa Aul tidak diubah.
+Perbarui **skor Hook ke tahap naskah** di tab Talking Head (kolom T, Total di W, Tahap di X, Alasan di Z) memakai hasil uji buta (bila uji tidak sah, aturan `proksi` di `references/skor-ide.md`): 50% skor Hook tahap ide (perbandingan dengan bank hook tembus, dinilai ulang dari hook utama yang terpilih) ditambah 50% uji buta yang diskalakan ke 30 (BERHENTI putaran 1 = 30, putaran 2 = 18, SCROLL = 0, rata-rata persona Owner dan Pemula AI). Hook bernilai maksimal 30. Rincian di `references/skor-ide.md`. Angka yang sudah ditimpa Aul tidak diubah.
 
 Setelah baris ditulis dan diverifikasi, ubah Status baris tersebut di tab Talking Head menjadi `lolos-challenge` jika challenge teknis lolos, atau `naskah` jika gagal (hanya kolom Status; baris CORE tidak diubah). Lalu di chat: tabel ringkas per ide (ID, status fresh, hook utama, verdict, jumlah [ISI]) dan tautan sheet.
 
 ## Daur ulang pemenang
 
-Naskah yang tembus (pengguna menyebut views-nya, patokan ≥3x median akun) diproduksi ulang dalam 1-2 minggu. Akun pembanding mendapat sekitar 3 juta views dari satu naskah yang diposting ulang tiga kali dengan visual berbeda. Versi yang gagal (19 ribu) bukan karena visual, melainkan isinya diganti topik yang kurang akrab bagi penontonnya.
+Naskah yang tembus (rasio ≥3x median akun di tab Performa) diproduksi ulang dengan visual berbeda setelah minimal 14 hari dan dalam 4 minggu (aturan unggah ulang mesin di `auto-post/references/mesin.md`). Akun pembanding mendapat sekitar 3 juta views dari satu naskah yang diposting ulang tiga kali dengan visual berbeda. Versi yang gagal (19 ribu) bukan karena visual, melainkan isinya diganti topik yang kurang akrab bagi penontonnya.
 
 `/naskah ulang <ID Naskah>`:
 1. Baca baris itu di tab Naskah (atau ArchiveN lewat tab `Cari`). Pertahankan inti yang terbukti: taruhan, struktur, kata kunci pembalik, payoff.

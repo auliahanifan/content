@@ -21,7 +21,7 @@ Mengukur berapa banyak orang yang sudah peduli dengan topik ini sebelum Aul memb
 **Video serupa tembus (0-20).** Cari 1-2 kata kunci topik di TikTok lewat instan.ai (`/v1/tiktok/search/keyword`, `region=ID`, `date_posted=last-3-months`, `trim=true`). Simpan hasilnya ke file, jangan dibaca ke konteks.
 - **Hanya hitung video yang relevan:** membahas tool, fitur, atau masalah yang sama dengan ide. Nilai dari caption. Video affiliate, tutorial generik "AI tools gratis", atau topik lain yang kebetulan cocok kata kuncinya **tidak dihitung**. (Pelajaran 2 Des: pencarian "AI balas komentar pelanggan" menghasilkan video affiliate 911 rb views yang tidak ada hubungannya dengan TH-174.)
 - Views video relevan tertinggi: ≥500 rb = 20; ≥100 rb = 15; ≥20 rb = 8; di bawah itu atau tidak ada yang relevan = 0.
-- Tulis di Alasan: views tertinggi, kata kunci, dan satu link video relevan.
+- Tulis di Alasan: views tertinggi, kata kunci, dan satu link video relevan. Tandai `ID` bila video itu berbahasa Indonesia (`serupa 450000 ID`). `/auto-post` hanya mengerjakan ide dengan video serupa berbahasa Indonesia ≥100 rb views (permintaan terbukti), jadi tanda ini menentukan.
 
 **Keramaian sosmed (0-15).** Dari post pemicu (thread, tweet, Reddit) yang benar-benar dibuka:
 - ≥1.000 like/upvote atau ≥200 balasan = 15; ≥200 like atau ≥50 balasan = 10; ada keramaian kecil = 5; tidak ada pemicu sosmed = 0.
@@ -51,7 +51,7 @@ Bukti bahwa hook menentukan: TH-099 diposting dua kali dengan isi hampir sama. H
 - **Benda yang dikenal di kalimat pertama (0-8).** 8: nama tool, fitur, atau benda yang sudah dipakai atau dicari penonton (Claude, ChatGPT, CapCut, WhatsApp, limit, gratis). 4: kategori umum ("AI", "chatbot"). 0: istilah yang belum dikenal penonton.
 - **Celah penasaran (0-10).** 10: hook memancing pertanyaan yang baru terjawab di tengah video ("satu berhenti gratis di orang keempat": yang mana, kenapa?). 5: ada janji manfaat tapi jawabannya bisa ditebak. 0: hook sudah berisi jawabannya atau hanya mengumumkan fakta ("Sejak 6 Oktober, X tersedia untuk...").
 
-**Tahap naskah** (diperbarui `/naskah` setelah uji buta): Hook = 50% skor Hook tahap ide di atas (dinilai ulang dari hook utama yang terpilih) + 50% hasil uji buta yang diskalakan ke 30 (rata-rata persona Owner dan Pemula AI: BERHENTI putaran 1 = 30, putaran 2 = 18, SCROLL = 0). Bila uji buta asli tidak ada, pakai label Potensi tab Naskah dan tandai `proksi`: Tertinggi 30, Tinggi 25, Tinggi (pemula) 25, Sedang (owner) 12, Rendah 0.
+**Tahap naskah** (diperbarui `/naskah` setelah uji buta): Hook = 50% skor Hook tahap ide di atas (dinilai ulang dari hook utama yang terpilih) + 50% hasil uji buta yang diskalakan ke 30 (rata-rata persona Owner dan Pemula AI: BERHENTI putaran 1 = 30, putaran 2 = 18, SCROLL = 0). Bila uji buta asli tidak ada, pakai label Potensi tab Naskah dan tandai `proksi`: Tertinggi 30, Tinggi 25, Tinggi (pemula) 25, Sedang (owner) 12, Rendah 0. **Mode otomatis (`/auto-post`)**, apa pun hasil uji buta: Hook = skor Hook tahap ide yang dinilai ulang dari hook final (100%), tandai `proksi`, karena di mode itu uji buta hanya dipakai untuk menggugurkan (skill `hook`). **Di sesi manual, bila uji buta dijalankan tetapi tidak sah** (kalibrasi gagal, Potensi `proksi: belum diuji`): Hook = skor Hook tahap ide yang dinilai ulang dari hook final (100%), tandai `proksi`. Uji yang tidak sah tidak membawa informasi, jadi tidak boleh dihitung nol; aturan lama menurunkan TH-194 dari 53 ke 41 hanya karena kalibrasi persona gagal (15 Des 2026).
 
 ## Segmen (0-15)
 Data Performa Okt-Nov 2026: ide untuk pemula (TH-098, TH-099) tembus, ide khusus owner (TH-095, TH-118, TH-174) rendah.
@@ -73,7 +73,9 @@ Dihitung ulang dari Tanggal pemicu terhadap hari penilaian: ≤3 hari = 10; ≤7
 S Skor Minat, T Skor Hook, U Skor Segmen, V Skor Kesegaran, W Skor Total, X Tahap Skor (`ide`, `naskah`, atau `retro`, ditambah `belum terkalibrasi` dan `proksi` bila berlaku), Y Skor Diperbarui (`YYYY-MM-DD`), Z Alasan Skor, AA Produksi (`cepat`/`sedang`/`berat`).
 
 Alasan Skor memakai format tetap supaya bisa dibaca `/belajar`:
-`Minat: serupa <views> (<kata kunci>, <link>), sosmed <angka>, tanya <n>, jenuh <0/-10>, jenis <0/-5/-10>. Hook: pola <ID/link/->, benda <8/4/0>, celah <10/5/0>. Segmen: <pemula/campuran/owner>. Segar: <n> hari. STEPPS: <elemen kuat>.`
+`Minat: serupa <views> [ID] (<kata kunci>, <link>), sosmed <angka>, tanya <n>, jenuh <0/-10>, jenis <0/-5/-10>. Hook: pola <ID/link/->, benda <8/4/0>, celah <10/5/0>. Segmen: <pemula/campuran/owner>. Segar: <n> hari. STEPPS: <elemen kuat>. Jenis: <cara-bikin/penjelasan-seri/penjelasan-lepas/tips/berita/risiko/persona>. Klaster: <alat/tugas>. Cetakan: <A-E/->.`
+
+Tiga penanda terakhir (sejak 16 Des 2026) dibaca mesin: `/auto-post` menolak jenis berita dan risiko, mencegah klaster yang sama tayang dua kali dalam 7 hari, dan menambah bobot jenis dan cetakan dari tab `Arah`; `/belajar` mengelompokkan post dengannya. Klaster ditulis `alat/tugas` dengan huruf kecil dan kata yang sama untuk hal yang sama (`claude/video-animasi`, bukan kadang `claude/animasi`); sebelum membuat klaster baru, cek klaster yang sudah ada di Alasan Skor baris lain.
 
 STEPPS tetap dicatat untuk analisis share dan simpan di `/belajar`, tapi tidak lagi menambah skor.
 

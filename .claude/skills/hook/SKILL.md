@@ -7,7 +7,7 @@ description: Tulis dan uji hook (3 detik pertama) Reels/TikTok Aulia Rahman dari
 
 Hook menentukan apakah orang berhenti scroll. Skill ini menggantikan tahap "asah hook" yang dulu tersebar di `naskah`. `naskah` dan `auto-post` memanggil skill ini; jalankan juga sendiri bila hook terasa lemah.
 
-Baca dulu [data-hisvill.md](references/data-hisvill.md): hook yang menang, yang sepi, dan set kalibrasi. Lalu `dates/2026-12-15/riset-retensi-10-detik.md`: di akun Aulia sendiri penonton TikTok pergi di detik 7-17, tepat saat kalimat 2-4 menarik kembali janji hook. Bila tab `Pelajaran` dan `Performa` di sheet (link di `CLAUDE.md`) ada, baca barisnya yang menyebut hook; angka akun Aulia sendiri mengalahkan data akun pembanding.
+Baca dulu [data-hisvill.md](references/data-hisvill.md): hook yang menang, yang sepi, dan set kalibrasi. Lalu `dates/2026-12-15/riset-retensi-10-detik.md`: di akun Aulia sendiri penonton TikTok pergi di detik 7-17, tepat saat kalimat 2-4 menarik kembali janji hook. Bila tab `Pelajaran`, `Performa`, dan `Arah` di sheet (link di `CLAUDE.md`) ada, baca baris yang menyebut hook dan semua baris `hook_menang:*` di Arah; angka akun Aulia sendiri mengalahkan data akun pembanding.
 
 Input: topik, ID `TH-xxx`, atau naskah. Perlu juga lembar fakta (tab `Fakta`) bila hook memuat klaim. Tanpa lembar fakta, hook tidak boleh memuat angka, tanggal, atau klaim fitur.
 
@@ -74,6 +74,8 @@ Minta untuk tiap hook: BERHENTI atau SCROLL, tebakan isi video, alasan satu kali
 **Aturan sah:** hook menang kalibrasi harus mendapat BERHENTI dari persona yang relevan lebih sering daripada hook kalah. Bila penguji tidak bisa memisahkan menang dari kalah, uji dinyatakan tidak sah: ulangi dengan subagent baru dan instruksi yang lebih ketat, maksimal dua kali. Bila tetap tidak sah, laporkan "uji buta tidak sahih" dan pilih hook lewat gerbang saja; jangan menulis "lolos uji".
 
 Hook yang dipilih harus masuk 3 teratas di persona sasarannya, dan tebakan isinya cocok dengan naskah.
+
+**Mode otomatis (dipanggil `/auto-post` lewat `naskah`).** Satu putaran uji buta saja, hanya untuk menggugurkan hook yang di-SCROLL semua penguji. Tidak sah pun tidak diulang: pilih lewat gerbang, dengan syarat hook utama memakai pola 1-6 atau meniru mekanisme salah satu `hook_menang` di tab `Arah`; Potensi ditulis `proksi`. Tanpa salah satu itu, laporkan "hook belum cukup kuat" dan `/auto-post` pindah ke cadangan. Alasannya: dua uji tidak sah berturut-turut memakan waktu dan biaya tanpa informasi (TH-193, TH-194).
 
 ## 6. Keluaran
 

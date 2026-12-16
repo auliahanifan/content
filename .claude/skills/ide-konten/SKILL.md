@@ -1,9 +1,23 @@
 ---
 name: ide-konten
-description: Cari sampai 20 ide Reels yang dalam (pola anggapan → padahal → kenapa) dan mudah diproduksi untuk personal brand Aulia Rahman, format ucap maupun tutorial rekam layar, disusun jadi arc bersambung, dari sosmed (Reddit, X, Threads), berita AI ≤14 hari, berita bisnis/UMKM Indonesia, kerangka evergreen, komentar/pertanyaan audiens, dan episode lanjutan, lalu tulis ke tab "Talking Head" di Google Sheet content bank. Gunakan ketika pengguna meminta /ide-konten, cari ide konten fresh, atau isi bank talking head. Tidak memakai bank CORE sebagai bahan (itu tugas /naskah mode pecah).
+description: Dua mode. Default: cari sampai 20 ide Reels yang dalam (pola anggapan → padahal → kenapa) dan mudah diproduksi untuk personal brand Aulia Rahman, format ucap maupun tutorial rekam layar, disusun jadi arc bersambung, dari sosmed (Reddit, X, Threads), berita AI ≤14 hari, berita bisnis/UMKM Indonesia, kerangka evergreen, komentar/pertanyaan audiens, dan episode lanjutan, lalu tulis ke tab "Talking Head" di Google Sheet content bank. Mode `--buru` (dipakai /auto-post saat bank tipis): berburu video AI berbahasa Indonesia yang sudah tembus 100 rb+ dalam 90 hari lewat instan.ai, lalu menulis 4-8 ide versi Aulia dengan cetakan yang terbukti. Gunakan ketika pengguna meminta /ide-konten, cari ide konten fresh, isi bank talking head, atau buru ide yang terbukti. Tidak memakai bank CORE sebagai bahan (itu tugas /naskah mode pecah).
 ---
 
 # Ide konten fresh
+
+## Mode `--buru` (permintaan terbukti, untuk mesin)
+
+Dipanggil `/auto-post` bila bank kurang dari 3 kandidat, atau oleh pengguna. Mesin menargetkan ratusan ribu views, jadi ide berangkat dari **topik yang sudah mencapai angka itu di Indonesia**, bukan dari berita. Dasar: `dates/2026-12-14/riset-10k.md` (49 video; akun 1-12 rb follower rutin tembus 50 rb sampai 1,5 juta dengan lima cetakan). Cetakan: `auto-post/references/cetakan.md`.
+
+1. Baca tab `Arah` (`hindari_klaster`, bobot) dan 30 baris terakhir `Performa`, supaya klaster yang baru tayang atau sedang dihindari tidak diulang.
+2. Pencarian TikTok instan.ai, `region=ID`, `date_posted=last-3-months`, `trim=true`, minimal 8 kata kunci: dasar `claude gratis`, `chatgpt gratis`, `gemini gratis`, `bikin pakai ai gratis`, `prompt ai`, `cara pakai ai`, `bikin video ai`, `ai tools gratis`, ditambah 2-4 dari klaster yang `bobot` positif di Arah. Hasil MCP yang besar otomatis tersimpan ke file; jangan dibaca ke konteks. Saring dengan `node remotion/scripts/buru.mjs --min 100000 <file>...` (bahasa caption `id` dari `desc_language`, tanpa iklan, paid partnership, atau affiliate, umur ≤90 hari; keluaran satu baris per video: views, follower, detik, share, simpan, tanggal, akun, link, caption). Satu halaman pencarian ±11 video; ambil halaman kedua (`cursor`) hanya untuk kata kunci yang halaman pertamanya memberi video ≥100 rb. Kata kunci yang mengembalikan nol video tidak dipotong kredit. Uji 16 Des 2026: tiga kata kunci, 23 video, 3 lolos (1,5 jt gratis lawan bayar ChatGPT; 485 rb dan 126 rb animasi Claude gratis), jadi pasokan topik 100 rb+ tipis dan berulang.
+3. Kelompokkan per alat + hasil (= klaster). Tiap kelompok: views tertinggi, jumlah video ≥100 rb, cetakan pemenang.
+4. Tentukan **sudut Aulia** yang belum dipakai pemenang: hitungan rupiah yang lebih jujur, mekanisme yang belum dijelaskan, koreksi klaim berlebihan, atau versi untuk alat lain yang dipakai penonton. Sudut sama persis dengan pemenang = jenuh (potongan -10 di `skor-ide.md`).
+5. Saring dengan gerbang biasa (kedalaman, produksi, anti dobel lewat tab `Cari`). Tambahan: harus bisa dibuat **tanpa rekam layar Aul** (Format `ucap`, Produksi `cepat`); yang butuh rekaman ditulis dengan Format `tutorial` supaya Aul bisa memilihnya, dan tidak dihitung untuk mesin.
+6. Tulis 4-8 baris ke Talking Head, Sumber `buru`, Link sumber = video pemicu, Kenapa bisa viral = views pemicu + cetakan, Status `usulan`, skor S-AA lengkap termasuk `Jenis:`, `Klaster:`, `Cetakan:` di Alasan Skor. Baca ulang setelah menulis.
+7. Laporan: tabel ringkas (ID, klaster, cetakan, views pemicu, sudut Aulia) dan kata kunci yang tidak menghasilkan apa pun. Kredit instan.ai: ±1 per kata kunci; jangan lebih dari 14 kata kunci per putaran.
+
+## Mode default
 
 Baca dulu `.claude/skills/naskah/references/tab-talking-head.md` (kolom termasuk Format/Arc/Episode/Peminta, syarat kedalaman, syarat produksi, arc, anti dobel, aturan tulis sheet) dan `.claude/skills/aulia-brand/references/brand-rules.md`.
 
@@ -33,6 +47,7 @@ Pola yang sudah terlihat di akun ini (per 14 Des 2026, indikasi; cek `Pelajaran`
 | Kenalan alat niche atau repo GitHub | | 6.664 (n=5) |
 
 Topik yang kalah di kedua akun: Claude Duet, label konten AI Reels. Yang menang di kedua akun: bikin skill Claude sendiri, bikin video animasi dengan Claude. Karena itu:
+- **Penanda mesin:** setiap ide yang ditulis wajib punya `Jenis:`, `Klaster:`, dan `Cetakan:` di Alasan Skor (format di `skor-ide.md`), supaya `/auto-post` bisa menolak berita, mencegah klaster kembar, dan `/belajar` bisa mengelompokkan hasil. Bila tab `Arah` ada, ide di klaster `hindari_klaster` yang berlaku tidak ditulis.
 - **Kuota per batch:** minimal 60% ide berjenis "cara bikin/pakai X dengan AI yang sudah Anda pakai" (Format `tutorial`, atau `ucap` yang memandu langkah). Berita, fitur, dan ketentuan maksimal 1 dari 5 ide, dan **hanya bila bisa ditulis sebagai tutorial** ("Cara mematikan Duet sebelum 17 Desember, tiga langkah"), bukan penjelasan apa yang berubah.
 - **Alat yang sudah terpasang di HP penonton mengalahkan alat baru.** Utamakan Claude, ChatGPT, Gemini, CapCut, Canva, WhatsApp, Instagram. Repo GitHub dan alat niche hanya bila hasilnya bisa dipamerkan di detik pertama.
 - **Audiens Reels yang terbukti:** orang yang baru belajar AI dan pembuat konten (PL-002, PL-012). Ide khusus owner tetap boleh, tetapi tidak lebih dari 1 dari 5 di Instagram.
@@ -59,7 +74,7 @@ Buka sumber sebelum memakai faktanya. Catat URL dan tanggal terbit. Sumber >14 h
 
 ## 3. Saring jadi 20
 - Wajib lolos syarat kedalaman dan syarat produksi (termasuk barang bawa pulang). Kolom Anggapan, Padahal, dan Format wajib terisi.
-- **Komposisi:** ikuti kuota jenis isi di tahap 1 (minimal 60% cara bikin/pakai, berita maksimal 1 dari 5). Minimal 8 ide Format `tutorial` bila ada yang lolos.
+- **Komposisi:** ikuti kuota jenis isi di tahap 1 (minimal 60% cara bikin/pakai, berita maksimal 1 dari 5). Minimal 6 ide Format `ucap` berjenis cara bikin/pakai yang bisa dibuat tanpa rekam layar (bahan `/auto-post`, yang tidak bisa memproduksi tutorial), dan sampai 6 ide `tutorial` untuk direkam Aul.
 - **Arc kurikulum harian (wajib satu per batch).** Satu arc 7-10 episode untuk pemula yang bisa tayang berurutan setiap hari, dari yang paling mudah ke yang lebih dalam, dengan satu benang (contoh: bikin konten dengan Claude gratis: video animasi → skill → suara narasi → talking head → foto produk → caption). Tiap episode menyebut episode sebelumnya dan sesudahnya di kolom Arc/Episode. Puncak @hisvill (18-31 Okt, median 50 rb) adalah 15 video berurutan seperti ini; setelah ia beralih ke topik lepas, median turun ke 5-7 rb. Episode lanjutan dari arc yang sudah berjalan didahulukan.
 - Padahal harus sudah dibuka sumbernya di tahap ini; jika belum sempat, tandai `(belum diverifikasi)`. Ide yang padahal-nya ternyata keliru gugur di tahap fakta /naskah.
 - **Sumber padahal maksimal 6 bulan.** Padahal dari paper atau riset hanya boleh dari studi yang terbit dalam 6 bulan terakhir; revisi paper lama tidak dihitung baru. Paper lebih tua hanya pendukung. Jika tidak ada studi dalam 6 bulan, ide dibuang, bukan diisi paper lama. Jika studi baru bertentangan atau mempersempit temuan lama, ubah padahal-nya. Sebutkan bulan dan tahun terbit di kolom Padahal, serta batas model yang diuji.

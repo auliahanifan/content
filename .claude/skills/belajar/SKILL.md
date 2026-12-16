@@ -1,17 +1,21 @@
 ---
 name: belajar
-description: Belajar dari konten Aulia Rahman yang sudah diposting. Tarik angka performa tiap post (Buffer, ScrapeCreators, atau angka yang ditempel pengguna), hubungkan ke baris Talking Head/Naskah (seri, format, pola hook, potensi hasil uji buta), bandingkan dengan median akun, lalu simpulkan apa yang berhasil, apa yang tidak, dan kenapa. Hasilnya ditulis ke tab "Performa" dan "Pelajaran" di Google Sheet content bank, dan pelajaran yang aktif dibaca oleh /ide-konten dan /naskah. Gunakan ketika pengguna meminta /belajar, evaluasi konten, review performa, apa yang works dan tidak works, kenapa video ini flop atau tembus, atau menempelkan views untuk dianalisis.
+description: Belajar dari konten Aulia Rahman yang sudah diposting, dan menutup loop mesin konten (dijalankan terjadwal 1x sehari sebelum /auto-post). Tarik angka performa tiap post (Buffer, ScrapeCreators, atau angka yang ditempel pengguna), hubungkan ke baris Talking Head/Naskah (seri, format, pola hook, potensi hasil uji buta), bandingkan dengan median akun, lalu simpulkan apa yang berhasil, apa yang tidak, dan kenapa. Hasilnya ditulis ke tab "Performa", "Pelajaran", dan "Arah" di Google Sheet content bank; Arah dibaca tiap putaran /auto-post, Pelajaran dibaca /ide-konten, /hook, dan /naskah. Gunakan ketika pengguna meminta /belajar, evaluasi konten, review performa, apa yang works dan tidak works, kenapa video ini flop atau tembus, atau menempelkan views untuk dianalisis.
 ---
 
 # Belajar dari konten yang sudah tayang
 
 Tujuan: memperbaiki skill di repo ini (`naskah`, `ide-konten`, `hook`, `video-karakter`, dan seterusnya) supaya konten berikutnya mendapat views lebih baik. Angka post hanya bahan; hasil akhirnya adalah skill yang berubah. Bukan laporan analitik. Setiap temuan harus berakhir sebagai satu dari tiga hal: aturan baru, aturan yang diubah, atau "belum cukup data".
 
-Baca dulu [tab-performa-pelajaran.md](references/tab-performa-pelajaran.md) (kolom, tingkat bukti, aturan tulis). Sheet: content bank di `CLAUDE.md`. Tab arsip jangan dibaca penuh; pakai `.claude/skills/arsip/references/baca-arsip-hemat.md`.
+**Loop mesin (sejak 16 Des 2026).** `/auto-post` jalan sampai 3x sehari dan `/belajar` 1x sehari sebelumnya (jadwal di `auto-post/references/mesin.md`). Run terjadwal bekerja di branch sesi yang tidak otomatis masuk `main`, jadi **jalur utama pelajaran ke putaran berikutnya adalah tab `Arah`** ([tab-arah.md](references/tab-arah.md)), bukan commit skill. Perubahan teks skill tetap ditulis, tetapi sebagai usulan di branch yang harus digabung Aul.
+
+**Tanpa manusia.** Saat jalan terjadwal, jangan bertanya. Post yang tidak cocok ke ID dicatat tanpa ID dengan alasan di Catatan; keputusan yang butuh Aul (bobot `skor-ide.md`, perubahan skill) ditulis di laporan sebagai usulan.
+
+Baca dulu [tab-performa-pelajaran.md](references/tab-performa-pelajaran.md) (kolom, tingkat bukti, aturan tulis) dan [tab-arah.md](references/tab-arah.md). Sheet: content bank di `CLAUDE.md`. Tab arsip jangan dibaca penuh; pakai `.claude/skills/arsip/references/baca-arsip-hemat.md`.
 
 ## Input
-- `/belajar`: semua post yang tayang 3-45 hari lalu dan belum tercatat di `Performa`.
-- `/belajar <hari>`: jendela berbeda (umur post minimal 3 hari, supaya angka sudah stabil).
+- `/belajar`: semua post yang tayang 20 jam sampai 45 hari lalu (20 jam supaya post 07.00 kemarin ikut terbaca oleh run 04.30). Post umur 20-72 jam dicatat dengan Tingkat `awal` di Catatan (angka belum stabil) dan hanya boleh dipakai untuk `hindari_klaster` di Arah; rasio, pelajaran, dan bobot memakai post umur ≥3 hari.
+- `/belajar <hari>`: jendela berbeda (umur minimal tetap 20 jam).
 - `/belajar <TH-xxx>`: satu naskah (diagnosis mendalam, lihat tahap 5).
 - `/belajar rangkum`: tidak menarik data baru, hanya menyusun ulang `Pelajaran` dari `Performa` yang sudah ada.
 - Pengguna boleh menempelkan angka sendiri (tangkapan layar insight, tabel, CSV). Itu sumber yang sah dan menang atas hasil tarikan bila berbeda.
@@ -19,7 +23,7 @@ Baca dulu [tab-performa-pelajaran.md](references/tab-performa-pelajaran.md) (kol
 ## 1. Kumpulkan post dan angkanya
 Urutan sumber, berhenti di yang memberi angka cukup:
 1. **Buffer** (muat dengan ToolSearch "buffer"): `get_account` → `list_channels` → `list_posts` status terkirim di jendela → `get_post` untuk metrik per post, `get_aggregated_post_metrics` untuk rata-rata kanal. Jangan menebak channel ID. Sebut nama organisasi dan kanal yang dipakai.
-2. **ScrapeCreators** (skill `scrapecreators-api`) untuk akun Instagram/TikTok Aulia bila Buffer tidak punya angka tontonan, atau untuk akun pembanding. Handle diambil dari Buffer; jika tidak ada, tanyakan sekali.
+2. **ScrapeCreators** (skill `scrapecreators-api`) untuk akun Instagram/TikTok Aulia bila Buffer tidak punya angka tontonan, atau untuk akun pembanding. Handle diambil dari Buffer (`@auliarahmanhf` di IG dan TikTok per 15 Des 2026); jika tidak ada, tanyakan sekali di sesi interaktif, lewati dan catat di run terjadwal.
 3. **Angka dari pengguna.**
 
 Catat per post: tanggal-jam tayang, platform, link, durasi, views/plays, reach, like, komentar, share, simpan, rata-rata durasi tonton, retensi 3 detik, persentase tonton sampai habis, follow dari post. Metrik yang tidak disediakan platform dibiarkan kosong, jangan diisi perkiraan. Angka beda antar platform tidak dijumlahkan; satu video yang tayang di Reels dan TikTok jadi dua baris.
@@ -35,12 +39,13 @@ Jangan menarik komentar penuh di tahap ini. Bila pengguna ingin tahu *kenapa* or
 
 ## 2. Hubungkan post ke naskahnya
 Tanpa hubungan ke naskah, angka tidak bisa jadi pelajaran. Cocokkan tiap post ke ID `TH-xxx`:
+- **Post dari `/auto-post` (sejak 16 Des 2026):** kolom `Mesin` (AB) baris Talking Head memuat `tayang <waktu> buffer ig:<postId> tt:<postId> | langkah <detik> dtk | cetakan <X> | bukti <views>`. Cocokkan lewat postId Buffer dulu; itu pasti, tanpa menebak. Detik langkah pertama, cetakan, dan bukti permintaan diambil dari kolom ini, karena folder video ada di branch sesi run, bukan di `main`.
 - Cocokkan kalimat pertama caption/hook dengan kolom Hook, Hook cadangan, dan Judul di tab Naskah dan Talking Head lewat tab `Cari` (rumus `MATCH`/`SEARCH`, hemat token; yang sudah diarsipkan dicari di `ArchiveTH`/`ArchiveN` dengan cara yang sama).
 - Folder video di `dates/<tanggal>/<slug>/` (storyboard, versi v2/v3) menjelaskan gaya visual, durasi, dan versi.
-- Yang tidak ketemu: tampilkan daftar dan minta pengguna menyebut ID-nya. Jangan menebak. Post tanpa naskah di sheet tetap dicatat dengan atribut yang bisa dibaca dari video itu sendiri.
+- Yang tidak ketemu: jangan menebak. Di sesi interaktif, tampilkan daftar dan minta pengguna menyebut ID-nya; di run terjadwal, biarkan ID kosong dan tulis "ID belum dicocokkan" di Catatan. Post tanpa naskah di sheet tetap dicatat dengan atribut yang bisa dibaca dari video itu sendiri.
 - Hook yang dipakai di post bisa hook cadangan (uji A/B). Catat hook *yang benar-benar tayang*, bukan hook utama di sheet.
 
-Atribut yang dicatat per post (dari sheet dan folder video): Seri, Format (`ucap`/`tutorial`/`faceless-kanvas`/`game`), Sumber ide, Status fresh, Pola hook (nomor pola di `naskah`), Struktur naskah, Potensi hasil uji buta, Arc dan episode, Peminta (Nitip, Mas), ada CTA kata kunci atau tidak, hari dan jam tayang, **Jenis isi** (`cara-bikin`, `penjelasan-seri`, `penjelasan-lepas`, `tips`, `berita`, `risiko`, `persona`; kelompok utama di riset 15 Des 2026), ada pembuka persona atau tidak, jenis ajakan komentar (`konkret`/`opini`), jarak dari post sebelumnya (jam), dan apakah ada video lain dalam 3 jam.
+Atribut yang dicatat per post (dari sheet dan folder video): Seri, Format (`ucap`/`tutorial`/`faceless-kanvas`/`game`), Sumber ide, Status fresh, Pola hook (nomor pola di `naskah`), Struktur naskah, Potensi hasil uji buta, Arc dan episode, Peminta (Nitip, Mas), ada CTA kata kunci atau tidak, hari dan jam tayang, **Jenis isi** (`cara-bikin`, `penjelasan-seri`, `penjelasan-lepas`, `tips`, `berita`, `risiko`, `persona`; kelompok utama di riset 15 Des 2026), **Klaster** dan **Cetakan** (dari Alasan Skor; `Klaster:` dan `Cetakan:`), slot tayang (07.00/12.00/17.00 atau lain), berapa post di kanal itu pada hari yang sama, detik langkah pertama (`pnpm cek`), ada pembuka persona atau tidak, jenis ajakan komentar (`konkret`/`opini`), jarak dari post sebelumnya (jam), dan apakah ada video lain dalam 3 jam.
 
 ## 3. Nilai relatif terhadap akun sendiri
 Views mentah menyesatkan karena akun tumbuh dan platform berbeda. Nilai tiap post terhadap **median 15 post sebelumnya di platform yang sama** (bukan rata-rata; satu post tembus merusak rata-rata).
@@ -80,6 +85,12 @@ Aturan supaya tidak menipu diri sendiri:
 13. **Akun pembanding sebulan sekali.** Tarik ulang reels @hisvill (`scrapecreators-api`, proxy instan.ai, ±7 kredit untuk semua halaman) dan perbarui tabel jenis isi dan topik dua akun di `dates/<tanggal>/riset-*.md` dan `hook/references/data-hisvill.md`. Transkrip hanya untuk reels baru; video >120 detik pakai Whisper lokal (`pip install openai-whisper`, model `small`, ±3 menit per video di CPU) supaya kredit tidak habis (mode panjang API 30 kredit per video).
 14. **STEPPS dan Branding 2.0.** Kelompokkan post menurut elemen STEPPS utama (dari Alasan Skor kolom Z, contoh `STEPPS: S,T,E`; elemen pertama dianggap utama) dan bandingkan share per 1.000 views serta simpan per 1.000 views, dengan disiplin n dan pembaur di atas. Untuk Branding 2.0 (`aulia-brand/references/subiakto.md`, Uji Branding 2.0 butir 4), baca komentar dan catat bagaimana penonton menyebut Aulia atau videonya; laporkan apakah makna "Rumit Jadi Jelas, Mahal Jadi Murah" sampai, dengan kutipan komentar, bukan skor.
 
+15. **Mesin (sejak 16 Des 2026).** Empat perbandingan wajib tiap run, masing-masing dengan disiplin n di atas:
+    - **Ritme:** median views per post di hari dengan 3 post vs hari dengan 1 post, dan periode 3x sehari vs 15 post sebelum periode itu. Hasilnya menjalankan aturan rem di `auto-post/references/mesin.md` (tulis `maks_post_per_hari`).
+    - **Slot:** median rasio per jam tayang (minimal 4 post per slot per platform). Hasilnya boleh mengubah `jam_tayang` dalam batas tab Arah.
+    - **Klaster, jenis, dan cetakan:** median rasio per kelompok untuk `bobot_jenis`, `bobot_cetakan`, dan `hindari_klaster`.
+    - **Kalibrasi gerbang:** detik langkah pertama (`pnpm cek`) dan views video serupa (bukti permintaan) terhadap rasio. Bila video dengan langkah pertama di bawah 10 detik tidak lebih baik dari yang lama setelah n ≥10, laporkan: aturan sepuluh detik belum terbukti di akun ini.
+
 Hasil tahap ini per perbandingan: kelompok A vs B, n masing-masing, selisih median rasio, metrik yang menjelaskan, pembaur, tingkat bukti.
 
 ## 5. Diagnosis satu naskah (`/belajar <TH-xxx>` atau post yang mencolok)
@@ -95,12 +106,15 @@ Dalam satu panggilan per tab (pola tulis di referensi):
 - **Pelajaran**: satu baris per aturan. Aturan yang sudah ada diperbarui (tambah bukti, ubah tingkat, atau tandai `gugur`), jangan membuat baris kembar. Aturan baru dari `dugaan` tidak masuk ke yang dibaca skill lain sampai naik ke `indikasi`.
 - Jangan mengubah tab lain. Status baris Talking Head menjadi `posting` hanya bila pengguna menyatakan sudah tayang dan baris itu belum berstatus tersebut.
 
+## 6b. Tulis tab Arah dan Log
+Setelah Performa dan Pelajaran ditulis, perbarui tab `Arah` mengikuti [tab-arah.md](references/tab-arah.md): kenop ritme, slot, bobot jenis dan cetakan, klaster yang dihindari, dan hook menang. Hanya dalam batas yang ditetapkan di sana; nilai di luar batas tidak ditulis, tetapi diusulkan di laporan. Hapus baris `hindari_klaster` yang lewat tanggal. Baca ulang tab sesudah menulis. Lalu satu baris di tab `Log` (`auto-post/references/mesin.md`), Run `belajar`.
+
 ## 7. Terapkan ke skill
-Ini langkah yang membuat `/belajar` berguna. Setelah Performa dan Pelajaran ditulis:
+Setelah Performa, Pelajaran, dan Arah ditulis:
 1. Untuk tiap pelajaran `indikasi` atau `terbukti` yang baru atau berubah, cari skill yang memuat aturan terkait (`naskah`, `ide-konten`, `hook`, `video-karakter`, `video-faceless`, `aulia-brand`) dan edit teksnya langsung: tambah, ubah, atau hapus aturan yang bertentangan. Tulis sebagai kecenderungan dengan label tanggal dan tingkat bukti ("per <tanggal>, indikasi"), bukan larangan.
 2. Pelajaran `dugaan` tidak mengubah skill. Perubahan pada bobot `skor-ide.md` tetap butuh persetujuan Aul sampai n ≥ 20.
 3. Aturan yang `gugur` dihapus atau dikoreksi di skill tempat ia tertulis.
-4. Commit dan push perubahan skill (satu commit, pesan menyebut pelajaran PL-xxx yang mendasari), tanpa membuat pull request kecuali diminta.
+4. Commit perubahan skill (satu commit, pesan menyebut PL-xxx yang mendasari) ke branch sesi run ini (yang dibuat dari `main` terbaru), push, tanpa pull request kecuali diminta. Jangan push ke `main` dari run terjadwal. Tulis di laporan nama branch dan daftar perubahan, supaya Aul bisa menggabungkannya; sampai digabung, yang dipakai mesin adalah tab Arah.
 
 ## 8. Laporan di chat
 Jangan mengulang seluruh tabel. Urutan:
@@ -108,9 +122,10 @@ Jangan mengulang seluruh tabel. Urutan:
 2. **Yang berhasil / yang tidak**: masing-masing maksimal 3-5 poin, tiap poin berisi pola, bukti (n dan selisih), tingkat bukti, dan satu kalimat mekanisme. Poin `dugaan` dipisah di bawah "Masih dugaan".
 3. **Post tembus dan post terendah**: ID, hook yang tayang, rasio, titik patah corong.
 4. **Kalibrasi uji buta**: cocok atau meleset, dengan angkanya.
-5. **Perubahan pada skill**: yang sudah diterapkan (file dan baris) dan yang perlu diputuskan pengguna.
-6. **Tes berikutnya**: maksimal tiga, masing-masing satu variabel.
-7. Data yang kurang (metrik yang tidak tersedia, post tanpa naskah, sampel kecil) dan tautan sheet.
+5. **Perubahan pada Arah** (kunci, lama → baru, dasar) dan **usulan skill** (branch, file, alasan) yang menunggu Aul.
+6. **Posisi terhadap tahap sukses** (`auto-post/references/mesin.md`): median 15 post terakhir per platform, video tertinggi 30 hari, dan berapa putaran `/auto-post` yang tayang, dilewati, atau gagal sejak run kemarin.
+7. **Tes berikutnya**: maksimal tiga, masing-masing satu variabel.
+8. Data yang kurang (metrik yang tidak tersedia, post tanpa naskah, sampel kecil) dan tautan sheet.
 
 Nada laporan: apa adanya. Kalau datanya belum cukup untuk menyimpulkan, katakan itu dan jangan mengisi dengan cerita yang masuk akal.
 

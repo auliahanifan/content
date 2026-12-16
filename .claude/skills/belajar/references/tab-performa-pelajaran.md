@@ -34,6 +34,16 @@ Spreadsheet yang sama dengan content bank (link di `CLAUDE.md`). Jika tab belum 
 | Follow/1k | |
 | Titik patah | Satu kata: `jangkauan`, `hook`, `tubuh`, `aksi`, atau kosong |
 | Catatan | Pembaur (topik sedang ramai, format baru, jam tayang tidak biasa, pasangan uji A/B, repost) |
+| Jenis | Dari Alasan Skor (`Jenis:`), sejak 16 Des 2026 |
+| Klaster | Dari Alasan Skor (`Klaster:`) |
+| Cetakan | Dari kolom `Mesin` atau Alasan Skor (`Cetakan:`), kosong bila bukan cetakan |
+| Slot | Jam tayang WIB dibulatkan ke slot (`07:00`, `12:00`, `17:00`) atau `lain` |
+| Post hari itu | Jumlah post di kanal ini pada hari kalender yang sama (WIB) |
+| Detik langkah | Detik langkah pertama dari kolom `Mesin` (hasil `pnpm cek`), kosong untuk post lama |
+| Bukti permintaan | Views video bukti permintaan dari kolom `Mesin` atau Alasan Skor |
+| Views 48j | Views saat pertama kali diukur di umur 20-72 jam; tidak ditimpa tarikan berikutnya (dipakai aturan `awal` di tab Arah) |
+
+Kolom Jenis sampai Views 48j ditambahkan di sebelah kanan Catatan (AD-AK). Bila header belum ada, tulis sekali; jangan menggeser kolom lama. Post lama boleh dibiarkan kosong di kolom ini.
 
 Angka yang tidak tersedia dikosongkan, bukan 0.
 

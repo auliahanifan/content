@@ -10,7 +10,7 @@ Spreadsheet yang sama dengan bank CORE (link di `CLAUDE.md`). Nama tab: `Talking
 |---|---|
 | ID | `TH-001`, berurutan. Lanjutkan dari nomor terbesar di tab Talking Head **dan** ArchiveTH, agar ID yang sudah diarsipkan tidak dipakai ulang. Ambil angkanya dengan rumus di tab `Cari`, jangan membaca kolom ID arsip (lihat bagian "Tab arsip"). |
 | Tanggal | Tanggal ide dibuat, `YYYY-MM-DD`. |
-| Sumber | Salah satu: `CORE#<id>`, `berita AI`, `berita UMKM`, `sosmed`, `evergreen`, `audiens`, `komentar` (komentar/DM di akun Aulia yang ditempel pengguna), `arc` (episode lanjutan sebuah arc), `threads` / `threads-cepat` (dari `/ide-threads`; `-cepat` = jalur reaksi cepat yang langsung dibuatkan naskah) |
+| Sumber | Salah satu: `CORE#<id>`, `berita AI`, `berita UMKM`, `sosmed`, `evergreen`, `audiens`, `komentar` (komentar/DM di akun Aulia yang ditempel pengguna), `arc` (episode lanjutan sebuah arc), `threads` / `threads-cepat` (dari `/ide-threads`; `-cepat` = jalur reaksi cepat yang langsung dibuatkan naskah), `buru` (dari `/ide-konten --buru`: video berbahasa Indonesia yang sudah tembus, link dan views-nya di Link sumber dan Kenapa bisa viral) |
 | Link sumber | URL yang benar-benar dibuka. Kosong untuk evergreen. Untuk audiens: kutipan singkat pertanyaannya. |
 | Tanggal pemicu | Tanggal terbit sumber, `YYYY-MM-DD`. Kosong untuk evergreen. |
 | Status fresh | `Fresh` (≤14 hari), `Evergreen`, atau `Basi` |
@@ -26,6 +26,8 @@ Spreadsheet yang sama dengan bank CORE (link di `CLAUDE.md`). Nama tab: `Talking
 | Arc | Nama arc kurikulum bila ide bagian dari seri bersambung (mis. `prompt-dasar`, `agent-pemula`), kosong bila lepas |
 | Episode | `<n>/<total>` lalu ID episode sebelumnya dan sesudahnya, mis. `2/5 · ←TH-061 →TH-063`. Kosong bila lepas |
 | Peminta | Handle atau nama penonton yang meminta topik ini (dari komentar yang ditempel pengguna), atau kosong. Jangan mengarang |
+
+**Kolom AB `Mesin`** (sejak 16 Des 2026) hanya ditulis `/auto-post` dan dibaca `/belajar`: kunci baris, alasan gagal, atau jejak tayang (`tayang <waktu WIB> buffer ig:<postId> tt:<postId> | langkah <detik> dtk | cetakan <X> | bukti <views> | <folder>`). Format lengkap di `auto-post/references/mesin.md`. Bila header AB1 belum ada, tulis sekali. `/arsip` ikut memindahkan kolom ini (jumlah kolom sumber dan arsip harus sama; tambahkan header AB di ArchiveTH bila belum ada).
 
 Kolom Format, Arc, Episode, Peminta ditambahkan November 2026 di sebelah kanan Status (kolom O-R; header sudah ada di sheet sejak 4 Nov 2026). Bila header tab belum punya kolom itu, tulis dulu keempat header-nya di baris 1 (sekali), lalu isi. Jangan menggeser kolom lama.
 

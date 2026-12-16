@@ -25,6 +25,7 @@ Palet kertas: kraft, krem, navy kertas, koral, teal, mustard, hijau daun; judul 
   "character": "paper",                    // paper (default, Paper Cutout) | bold | pixel
   "hook": {"until": 9, "items": [ /* elemen benda kunci */ ]},  // teks raksasa kata 0..until (utuh sejak frame 0; "reveal": "words" untuk jatuh per kata), lalu mengecil
   "payoff": 24,                            // WAJIB: indeks kata kalimat `Langkah pertama` naskah; render gagal bila > 10 dtk (remotion/scripts/cek-awal.mjs)
+  "langkahPertama": "Satu, kerjakan satu tugas bareng Claude.", // WAJIB sejak 16 Des 2026: teks kalimat itu kata per kata; cek-awal menolak payoff yang tidak cocok
   "punch": [27, 58],                       // kamera menendang sedikit pada kata ini (3-6 per video)
   "series": "bukan-sulap",
   "topic": "Bukan Sulap · dasar agent",     // chip header: seri · topik (maks ±32 karakter)
