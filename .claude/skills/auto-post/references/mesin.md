@@ -50,8 +50,8 @@ Ditulis `/auto-post` dan `/belajar` di akhir putaran. Bila tab belum ada, buat d
 | Slot | jam tayang, atau kosong |
 | Buru | `ya` (`ide-konten --buru`), `besar` (`--buru --besar`), atau `threads` (`ide-threads --mesin`) bila perburuan dijalankan di putaran ini, selain itu kosong. Kanal Threads: satu perburuan per hari, jenis apa pun |
 | Alasan | satu kalimat: kenapa lewati, kosong, atau gagal; kandidat yang gugur |
-| Suara | `aulia` atau `stok` (auto-post kanal video; kosong untuk Threads) |
-| Kanal | `threads` atau `video` |
+| Suara | `aulia` atau `stok` (auto-post Reels; kosong untuk Threads) |
+| Kanal | `reels` atau `threads` |
 | Follower IG | angka follower Instagram saat itu (ditulis `/belajar`, dari instan.ai `v1/instagram/profile`) |
 | Follower TikTok | angka follower TikTok saat itu (ditulis `/belajar`, dari instan.ai `v1/tiktok/profile`) |
 | Follower Threads | angka follower Threads @auliahanifan (ditulis `/belajar`, dari instan.ai `v1/threads/profile`; 354 pada 16 Des 2026) |
@@ -90,7 +90,7 @@ Run terjadwal tidak bertanya. Setiap keadaan punya keputusan:
 
 ## Biaya (dibaca sebelum menambah putaran)
 
-- **Threads (bawaan sejak 16 Des 2026):** tanpa TTS dan render, jadi biaya model per putaran jauh di bawah putaran video; angkanya belum diukur, catat dari run pertama. Deteksi terobosan Threads gratis (metrik Buffer). Kredit instan.ai per hari bila kanal Threads saja: radar `ide-threads --mesin` ≤12 (bila bank tipis), bukti permintaan ≤9 (3 per putaran), balasan `/belajar` ≤2, follower Threads 1. Sekitar 3-24 kredit per hari; saldo 16 Des ±165 cukup untuk ±7 hari pada pemakaian tertinggi.
+- **Threads (opsional, hanya bila `kanal_utama = threads`):** tanpa TTS dan render, jadi biaya model per putaran jauh di bawah putaran video; angkanya belum diukur, catat dari run pertama. Deteksi terobosan Threads gratis (metrik Buffer). Kredit instan.ai per hari bila kanal Threads saja: radar `ide-threads --mesin` ≤12 (bila bank tipis), bukti permintaan ≤9 (3 per putaran), balasan `/belajar` ≤2, follower Threads 1. Sekitar 3-24 kredit per hari; saldo 16 Des ±165 cukup untuk ±7 hari pada pemakaian tertinggi.
 - **Video:**
 
 - Satu putaran yang sampai render diperkirakan ±US$10 biaya model. Ini dari satu run saja (15 Des: US$9,81, 17 menit, bank sudah terisi, satu kandidat, tanpa perburuan, tidak sampai posting), jadi anggap batas bawah; putaran dengan perburuan dan cadangan bisa lebih mahal. Tiga putaran sehari ±US$30, ±US$900 per 30 hari, belum termasuk karakter ElevenLabs (±1.200-1.600 per video) dan kredit instan.ai: `--buru` ±1 kredit per kata kunci (sampai 14), `/belajar` ±2 kredit follower + sampai 4 kredit panen komentar + profil video. Cek terobosan di putaran 10.30 dan 15.30 menambah ±4 kredit per hari. Perkiraan 21-33 kredit per hari (angka tunggal yang dipakai di semua dokumen); saldo 16 Des ±170 kredit habis dalam ±5-8 hari, karena itu ada aturan saldo < 30 di tabel keputusan.
@@ -102,7 +102,7 @@ Tujuan Aulia: nama Aulia Rahman viral, bukan hanya views (`aulia-brand/reference
 
 **Nama** (dari tab Log dan komentar, per platform): follower IG 78 dan TikTok 22 sebagai titik awal (14 Nov dan 15 Des 2026). Tahap N1: 1.000 follower di salah satu platform. N2: 10 rb follower, dan komentar yang menyebut nama ("Aulia", "Mas Aul") muncul tiap pekan. N3: 100 rb follower. Follow per 1.000 views yang turun sementara views naik berarti video ditonton tanpa nama diingat: periksa aset nama dulu, bukan topik.
 
-**Views** (median 15 post terakhir, per platform):
+**Views** (median 15 reel Instagram terakhir; TikTok dicatat sebagai pembanding):
 
 1. **Tahap 1:** median 5 rb views per post (sekarang ±500 TikTok, ±300 Instagram).
 2. **Tahap 2:** setidaknya satu video 100 rb dalam 30 hari.

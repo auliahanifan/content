@@ -77,3 +77,9 @@ Aulia: "bisa ga pakai suara bukan saya, its fine kok ga harus suara saya.... dan
 - Kanal bawaan mesin menjadi Threads (utas teks). Aturan dan data: `auto-post/references/threads.md`, `riset-threads.md`.
 - Aset nama di Threads: "rumit jadi jelas." di setiap utas, dan nama tampil profil. Profil Threads masih "Aulia Hanifan"; menggantinya ke "Aulia Rahman" adalah langkah terbesar untuk nama yang bisa dilakukan Aulia sendiri di kanal ini.
 - Deteksi terobosan Threads memakai views Buffer (gratis). Uji mundur pada data 16 Des: dengan waktu acuan 8 Des 12.00 WIB, skrip menandai post 13.129 views (rasio 19,2) dan 6.694 views (rasio 9,8) sebagai terobosan; views itu angka per 16 Des, jadi uji ini hanya menunjukkan skrip membaca data Buffer dengan benar.
+
+## 8. Koreksi: fokus ke Instagram Reels, bukan Threads (16 Des 2026, sore)
+
+Aulia mengoreksi bahwa "fokus ke threads aja" maksudnya Instagram Reels. Kanal utama mesin sekarang Reels @auliarahmanhf: angka Reels yang menentukan acuan, bobot, bukti permintaan (b), deteksi terobosan, dan tahap; video yang sama ikut ke TikTok bila `ikut_tiktok = ya` (bawaan), tanpa memengaruhi keputusan. Suara stok bawaan, label AI tetap. Jalur Threads (bagian 7, `riset-threads.md`, `threads.md`, `cek-utas.mjs`) disimpan sebagai jalur opsional yang hanya jalan bila Aulia menulis `kanal_utama = threads`.
+
+Titik awal Reels (instan.ai, 12 reel terakhir per 16 Des 2026, `data/terobosan/instagram-auliarahmanhf-2026-12-16.json`): median 207 plays untuk reel berumur >72 jam; tertinggi 1.449 dan 1.185. Follower Instagram 78 (14 Nov 2026).

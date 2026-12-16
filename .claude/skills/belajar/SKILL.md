@@ -20,16 +20,14 @@ Baca dulu [tab-performa-pelajaran.md](references/tab-performa-pelajaran.md) (kol
 - `/belajar rangkum`: tidak menarik data baru, hanya menyusun ulang `Pelajaran` dari `Performa` yang sudah ada.
 - Pengguna boleh menempelkan angka sendiri (tangkapan layar insight, tabel, CSV). Itu sumber yang sah dan menang atas hasil tarikan bila berbeda.
 
-## 0. Threads lebih dulu (kanal bawaan sejak 16 Des 2026)
-Aulia, 16 Des 2026: "fokus ke threads aja". Selama `kanal_utama` di tab `Arah` bernilai `threads` (bawaan), run ini menilai Threads lebih dulu, lalu video seperti biasa bila masih ada post video dalam 45 hari:
-1. **Angka:** Buffer `list_posts` kanal `threads`, status `sent`, 45 hari terakhir, `includeMetrics: true` (simpan ke file; baca dengan skrip). Satu baris Performa per post: Platform `Threads`, Views, Like (reactions), Balasan (comments), Repost, Kutipan, link dari `get_post` (`externalLink`). Post dengan views 0 dicatat tanpa Rasio, dengan Catatan: `belum terukur` bila umurnya <36 jam (metrik Buffer tertinggal), `kembar` bila teks yang sama diposting dalam 30 menit sebelumnya, selain itu `0 views`.
-2. **Acuan:** median views 15 post Threads terakhir yang views-nya > 0 dan berumur ≥36 jam (16 Des 2026: 836; median semua 34 post 690). Rasio dan Tingkat dihitung terhadap acuan ini, terpisah dari video.
-3. **Pola Threads yang diuji** (atribut dari kolom `Mesin` Talking Head, karena teks Buffer terpotong 160 karakter dan folder utas ada di branch sesi; post manual Aul dibaca dari teksnya): ada pertanyaan penutup, panjang utas (jumlah post), ada gambar, sapaan "warga", jenis isi, cetakan, jam tayang, balasan per 1.000 views. Data awal di `dates/2026-12-16/riset-threads.md` menunjukkan kenaikan di akun ini datang dari tawaran waktu Aulia sendiri, bukan dari nada; utas mesin dibandingkan dulu dengan post AI Aul tanpa tawaran (median 694, n=3), dan aturan baru mulai dari `dugaan`. Bukti permintaan bertanda `bukti video` dibandingkan dengan bukti Threads asli.
-4. **Terobosan Threads:** `node remotion/scripts/terobosan.mjs --sekarang <waktu ber-zona> --kanal <idThreads> --median-threads <acuan butir 2> <file Buffer>` (gratis). `TEROBOSAN`: baris `ikuti:<ID>` seperti 6a-0.
-5. **Balasan:** untuk 2 post Threads dengan balasan terbanyak dalam 7 hari (balasan > 0, saldo instan.ai ≥30), tarik post lewat instan.ai `v1/threads/post` (1 kredit, memuat balasan). Permintaan nyata jadi baris Talking Head seperti 6a (Sumber `komentar`, Peminta, teks persis dan id di Link sumber, tanpa menyebut handle di post). Pertanyaan yang muncul ≥3 kali di balasan juga jadi ide (Format `utas`).
-6. **Follower:** instan.ai `v1/threads/profile` handle `auliahanifan` (1 kredit, saldo ≥22) ke kolom Follower Threads di Log.
-7. Kenop yang ditulis untuk Threads memakai awalan `threads:` di tab Arah (`tab-arah.md`), dihitung hanya dari post Threads (satu platform: aturan "dua platform" diganti "n ≥3 post Threads").
-8. **Video saat Threads jadi kanal utama:** langkah 1 dan seterusnya hanya untuk kanal selain Threads. Tarikan instan.ai untuk video (follower IG/TikTok, panen komentar video, profil video, terobosan video) dilewati kecuali ada post video berumur <7 hari, supaya kredit dipakai untuk Threads.
+## 0. Reels yang menentukan (kanal utama sejak 16 Des 2026)
+Aulia, 16 Des 2026: fokus ke Instagram Reels. Selama `kanal_utama` di tab `Arah` bernilai `reels` (bawaan):
+1. **Acuan dan kenop dari Instagram Reels saja:** acuan median 15 reel terakhir, Rasio, Tingkat, bobot Arah, `hindari_klaster`, `hook_menang`, tahap sukses, dan aturan rem dihitung dari Reels. TikTok tetap dicatat di Performa sebagai pembanding, tanpa mengubah kenop.
+2. **Data Reels per post:** Buffer `get_post` dengan metrik (views, jangkauan, like, komentar, share, simpan bila ada) dan instan.ai `v1/instagram/user/reels` (`trim: true`, 1 kredit, saldo ≥20) untuk play count terbaru. Tulis keduanya; bila berbeda jauh, pakai angka instan.ai untuk views dan catat sumbernya.
+3. **Terobosan:** 6a-0 dengan file reels IG (`--median-ig` dari acuan butir 1). TikTok ditarik hanya bila saldo ≥33.
+4. **Komentar:** panen 6a memakai 2 reel teratas Instagram dalam 7 hari (komentar > 0); TikTok hanya bila kredit masih di atas 33 setelah itu.
+5. **Follower:** Instagram selalu (bila saldo ≥22); TikTok hanya bila saldo ≥33.
+6. Bila `kanal_utama` = `threads` (hanya bila Aul menulisnya), ikuti bagian Threads di `auto-post/references/threads.md` dan nilai Threads dengan cara yang sama: acuan dari views Buffer kanal Threads, terobosan `terobosan.mjs --kanal <idThreads>`.
 
 ## 1. Kumpulkan post dan angkanya
 Urutan sumber, berhenti di yang memberi angka cukup:

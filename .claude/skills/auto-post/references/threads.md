@@ -1,6 +1,6 @@
 # Auto-post kanal Threads (utas)
 
-Aulia, 16 Des 2026: "bisa ga pakai suara bukan saya, its fine kok ga harus suara saya.... dan fokus ke threads aja". Sejak itu kanal bawaan mesin adalah **Threads @auliahanifan**, dengan format **utas teks**. Video Reels/TikTok tidak dibuat di run terjadwal kecuali tab `Arah` berisi `kanal_utama = video` (ditulis Aul). Dasar data: `dates/2026-12-16/riset-threads.md`.
+**Jalur opsional, tidak aktif.** Ditulis 16 Des 2026 saat permintaan Aulia "fokus ke threads aja" dipahami sebagai Threads; Aulia lalu mengoreksi bahwa maksudnya Instagram Reels. Kanal utama mesin adalah Reels (`SKILL.md`). Jalur ini hanya dipakai bila Aul sendiri menulis `kanal_utama = threads` di tab `Arah`. Format: **utas teks** di Threads @auliahanifan. Dasar data: `dates/2026-12-16/riset-threads.md`.
 
 Semua aturan umum `SKILL.md` tetap berlaku (tanpa bertanya, tanpa mengubah kode, kunci baris, tab Log, batas keras, laporan), kecuali yang khusus video: suara, render, label AI video, cek `ffprobe`. Bagian ini menggantikan langkah 0.2, 0.4, 0.5, **0b**, 2, 3, 4, dan 5 `SKILL.md` untuk kanal Threads; tarikan instan.ai video di `SKILL.md` 0b tidak dijalankan. `--dry`: jalan sampai `utas.txt` lolos semua gerbang, berhenti sebelum `create_post`, lepas kunci, Log `dry`.
 

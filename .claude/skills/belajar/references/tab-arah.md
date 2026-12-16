@@ -18,7 +18,8 @@ Spreadsheet sama dengan content bank (`CLAUDE.md`). Bila tab belum ada, buat den
 ## Kunci dan batas (nilai di luar batas diabaikan pembaca dan dilaporkan)
 | Kunci | Bawaan | Batas | Siapa yang boleh mengubah |
 |---|---|---|---|
-| `kanal_utama` | `threads` | `threads` atau `video` | **Hanya Aul** (16 Des 2026: "fokus ke threads aja"); `/belajar` tidak pernah menulisnya |
+| `kanal_utama` | `reels` | `reels` atau `threads` | **Hanya Aul** (16 Des 2026: fokus ke IG Reels); `/belajar` tidak pernah menulisnya |
+| `ikut_tiktok` | `ya` | `ya` atau `tidak` | Hanya Aul. `ya`: video Reels juga dijadwalkan ke TikTok, angkanya dicatat tetapi tidak mengubah kenop |
 | `threads:<kunci>` | `maks_post_per_hari`, `jam_tayang`, `min_skor`: mewarisi kunci umum. Bobot, `hindari_klaster`, `hook_menang`, `slot_besar`: 0, kosong, atau `12:00`, **tidak** mewarisi kunci umum (dihitung dari video) | batas sama dengan kunci umumnya; berlaku hanya untuk kanal Threads | sama dengan kunci umumnya; dihitung hanya dari post Threads, dengan aturan satu platform: n ≥3 post Threads menggantikan "dua platform" |
 | `maks_post_per_hari` | 3 | 1-3 | `/belajar` lewat aturan rem di `auto-post/references/mesin.md`; Aul |
 | `jam_tayang` | `07:00,12:00,17:00` | 1-3 jam, jarak antar jam ≥4,5 jam, antara 05:00 dan 21:00 WIB | `/belajar` hanya dengan tingkat `indikasi` dari ≥4 post per slot; Aul |
@@ -34,8 +35,8 @@ Jenis (`cara-bikin`, `penjelasan-seri`, `penjelasan-lepas`, `tips`, `berita`, `r
 
 ## Aturan menulis
 - Satu baris per kunci; perbarui, jangan menambah baris kembar. Baris `hindari_klaster` dan `ikuti` yang sudah lewat tanggal dihapus dari tab (oleh `/belajar`, atau `/auto-post` saat membaca) (bukan ditandai), karena tab ini harus tetap pendek.
-- **Tingkat `awal` hanya boleh menulis `hindari_klaster`**, dan hanya bila dua post terakhir klaster itu sama-sama di bawah 0,5x median acuan di kedua platform pada umur 48 jam. Berlaku 7 hari. Bobot dan jam butuh `indikasi` atau `terbukti` dari post umur ≥3 hari.
-- Bobot dihitung dari median rasio kelompok dibanding median semua post 30 hari terakhir: rasio kelompok ≥2x → +10; 1,3-2x → +5; 0,67-1,3x → 0; 0,4-0,67x → -5; <0,4x → -10. Minimal n=3 per kelompok per platform; Instagram dan TikTok dihitung terpisah, lalu diambil yang lebih kecil nilai mutlaknya bila arahnya sama, dan 0 bila arahnya berlawanan.
+- **Tingkat `awal` hanya boleh menulis `hindari_klaster`**, dan hanya bila dua reel terakhir klaster itu sama-sama di bawah 0,5x median acuan Instagram pada umur 48 jam. Berlaku 7 hari. Bobot dan jam butuh `indikasi` atau `terbukti` dari post umur ≥3 hari.
+- Bobot dihitung dari median rasio kelompok dibanding median semua post 30 hari terakhir: rasio kelompok ≥2x → +10; 1,3-2x → +5; 0,67-1,3x → 0; 0,4-0,67x → -5; <0,4x → -10. Minimal n=3 per kelompok. Sejak 16 Des 2026 (kanal utama Reels) bobot dihitung dari **Instagram Reels saja**; TikTok dilaporkan sebagai pembanding dan tidak mengubah bobot.
 - `hook_menang` paling banyak 8 baris; yang terlama dibuang lebih dulu.
 - Setiap perubahan ditulis juga di laporan `/belajar` dalam satu baris: kunci, nilai lama → baru, dasar.
 
