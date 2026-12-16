@@ -203,6 +203,9 @@ export type Storyboard = {
   hook?: {until: number; items?: KEl[]; reveal?: 'full' | 'words'}; // kanvas: hook teks raksasa sampai kata `until`, dengan benda kunci. reveal 'full' (default sejak 15 Des 2026): kalimat hook utuh terbaca sejak frame 0, benda kunci awal juga sudah ada di frame 0; 'words': jatuh per kata mengikuti suara
   payoff?: number; // indeks kata langkah/hasil pertama; remotion/scripts/cek-awal.mjs menggagalkan render bila > 10 dtk (sejak 16 Des 2026)
   langkahPertama?: string; // teks kalimat `Langkah pertama:` dari naskah, kata per kata; cek-awal mencocokkannya ke words.json dan menolak payoff yang tidak sama
+  otomatis?: boolean; // video /auto-post: cek-awal mewajibkan suara terkunci dan kartu profil di panel terakhir
+  suara?: 'aulia' | 'stok'; // jenis suara TTS; dicocokkan cek-awal dengan tts/*.voice (16 Des 2026)
+  handle?: string; // handle yang tampil di header di bawah tanda tangan; bawaan '@auliarahmanhf' (aset pembeda nama, 16 Des 2026)
   topic?: string; // chip header kanvas, mis. "Bukan Sulap · dasar agent"
   lines?: KLine[]; // kanvas: headline (pengganti caption kata per kata)
   panels?: KPanel[]; // kanvas: isi panggung

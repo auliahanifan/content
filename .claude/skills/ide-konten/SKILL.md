@@ -1,6 +1,6 @@
 ---
 name: ide-konten
-description: Dua mode. Default: cari sampai 20 ide Reels yang dalam (pola anggapan → padahal → kenapa) dan mudah diproduksi untuk personal brand Aulia Rahman, format ucap maupun tutorial rekam layar, disusun jadi arc bersambung, dari sosmed (Reddit, X, Threads), berita AI ≤14 hari, berita bisnis/UMKM Indonesia, kerangka evergreen, komentar/pertanyaan audiens, dan episode lanjutan, lalu tulis ke tab "Talking Head" di Google Sheet content bank. Mode `--buru` (dipakai /auto-post saat bank tipis): berburu video AI berbahasa Indonesia yang sudah tembus 100 rb+ dalam 90 hari lewat instan.ai, lalu menulis 4-8 ide versi Aulia dengan cetakan yang terbukti. Gunakan ketika pengguna meminta /ide-konten, cari ide konten fresh, isi bank talking head, atau buru ide yang terbukti. Tidak memakai bank CORE sebagai bahan (itu tugas /naskah mode pecah).
+description: Dua mode. Default: cari sampai 20 ide Reels yang dalam (pola anggapan → padahal → kenapa) dan mudah diproduksi untuk personal brand Aulia Rahman, format ucap maupun tutorial rekam layar, disusun jadi arc bersambung, dari sosmed (Reddit, X, Threads), berita AI ≤14 hari, berita bisnis/UMKM Indonesia, kerangka evergreen, komentar/pertanyaan audiens, dan episode lanjutan, lalu tulis ke tab "Talking Head" di Google Sheet content bank. Mode `--buru` (dipakai /auto-post saat bank tipis): berburu video AI berbahasa Indonesia yang sudah tembus 100 rb+ dalam 90 hari lewat instan.ai, lalu menulis 4-8 ide versi Aulia dengan cetakan yang terbukti; `--buru --besar` untuk slot besar (≥1 juta). Mode `--ikuti <TH>`: paling banyak 3 susulan untuk video terobosan. Gunakan ketika pengguna meminta /ide-konten, cari ide konten fresh, isi bank talking head, atau buru ide yang terbukti. Tidak memakai bank CORE sebagai bahan (itu tugas /naskah mode pecah).
 ---
 
 # Ide konten fresh
@@ -16,6 +16,16 @@ Dipanggil `/auto-post` bila bank kurang dari 3 kandidat, atau oleh pengguna. Mes
 5. Saring dengan gerbang biasa (kedalaman, produksi, anti dobel lewat tab `Cari`). Tambahan: harus bisa dibuat **tanpa rekam layar Aul** (Format `ucap`, Produksi `cepat`); yang butuh rekaman ditulis dengan Format `tutorial` supaya Aul bisa memilihnya, dan tidak dihitung untuk mesin.
 6. Tulis 4-8 baris ke Talking Head, Sumber `buru`, Link sumber = video pemicu, Kenapa bisa viral = views pemicu + cetakan, Status `usulan`, skor S-AA lengkap termasuk `Jenis:`, `Klaster:`, `Cetakan:` di Alasan Skor. Baca ulang setelah menulis.
 7. Laporan: tabel ringkas (ID, klaster, cetakan, views pemicu, sudut Aulia) dan kata kunci yang tidak menghasilkan apa pun. Kredit instan.ai: ±1 per kata kunci; jangan lebih dari 14 kata kunci per putaran.
+
+## Mode `--ikuti <ID>` (susulan terobosan, untuk mesin)
+Dipakai `/auto-post` Mode ikuti. `<ID>` adalah `TH-xxx`, atau `<platform>-<id video>` untuk video tanpa baris Talking Head (mis. post manual Aul). Baca baris TH itu dan naskahnya di tab Naskah (atau caption dan transkrip video itu), dan komentar video itu bila sudah dipanen `/belajar`. Tulis paling banyak 3 baris Talking Head baru, Status `usulan`, Format `ucap`, Produksi `cepat`, Arc = `ikuti-<ID>`, Episode berurutan mulai 2, Sumber `arc`, dan `Ikuti: <ID>` di Alasan Skor:
+1. **Sekuel "bagian 2"**: langkah berikutnya yang wajar setelah video itu, berdiri sendiri bagi penonton baru.
+2. **Remix**: pola hook dan cetakan yang sama pada alat atau tugas saudara. Klasternya lain, jadi butuh bukti permintaan sendiri, (a) atau (c); tanpa bukti itu remix tidak ditulis.
+3. **Jawaban komentar teratas**: hanya bila ada permintaan nyata di komentar video itu (kolom Peminta, teks persis di Link sumber).
+Kenapa bisa viral menyebut `terobosan <platform> <views> rasio <x>`. Skor S-AA seperti biasa; tidak ada bonus skor karena terobosan.
+
+### Tambahan `--buru --besar`
+Sama dengan `--buru`, tetapi `buru.mjs --min 1000000`, dan kata kunci boleh keluar dari AI untuk kerja ke AI atau teknologi yang dipakai orang Indonesia sehari-hari (HP, aplikasi, penipuan berbasis AI, AI untuk pelajar dan orang tua). Tetap hanya jenis cara bikin atau penjelasan seri, tanpa topik politik, SARA, kesehatan, atau keuangan pribadi. Juga tanpa cara menyontek ujian atau tugas, dan tanpa tiruan video "link di bio" yang menjual aplikasi. Topik peringatan diubah jadi langkah: video "hati-hati penipuan suara AI" (2,4 jt views, 10 Nov 2026) menjadi "cara bikin kata sandi keluarga supaya suara tiruan AI tidak bisa menipu". Ide yang lolos ditandai `Slot: besar` di Alasan Skor.
 
 ## Mode default
 
@@ -62,7 +72,7 @@ Yang dicari bukan berita, tapi **anggapan** yang bisa dibongkar. Untuk setiap ba
 - **Berita AI ≤14 hari:** rilis model/tool, perubahan harga, tool yang ditutup, insiden keamanan. Cari salah paham yang muncul dari berita itu, atau detail di dokumen resmi yang tidak dimuat di judul berita. Berita dipakai sebagai **pemicu tutorial** ("fitur baru X: begini cara memakainya untuk Y, empat langkah"), bukan sebagai isi utama.
 - **Berita bisnis/UMKM Indonesia ≤14 hari:** hanya jika beritanya menyentuh cara owner memakai AI (fitur AI marketplace, chatbot, otomatisasi). Regulasi dan pajak murni tidak dipakai.
 - **Evergreen:** anggapan umum soal AI dan tool yang bisa dibongkar dengan cara kerjanya (dokumentasi resmi, paper, standar). Bukan saran umum seperti "hitung dulu sebelum…", dan bukan ide yang isinya hanya menjumlah tarif. Hitungan harga lawan manfaat (titik impas dengan waktu atau kualitas) boleh.
-- **Audiens / komentar:** hanya dari teks yang ditempel pengguna. Jangan mengarang pertanyaan audiens. Tiap permintaan konkret ("tutor Claude, Bang", "versi ChatGPT-nya gimana?") jadi kandidat Nitip, Mas dengan kolom Peminta terisi.
+- **Audiens / komentar:** dari teks yang ditempel pengguna, atau baris Sumber `komentar` yang dipanen `/belajar` dari video Aulia sendiri (sejak 16 Des 2026). Jangan mengarang pertanyaan audiens. Tiap permintaan konkret ("tutor Claude, Bang", "versi ChatGPT-nya gimana?") jadi kandidat Nitip, Mas dengan kolom Peminta terisi.
 - **Tutorial:** fitur atau cara kerja yang bisa didemokan Aulia di layar HP/laptop dalam ≤9 langkah (fitur baru vendor, pengaturan yang jarang diketahui, alat gratis yang menggantikan yang berbayar). Cek langkahnya ke dokumentasi atau catatan rilis resmi. Format `tutorial`.
 - **Episode lanjutan:** baca tab Talking Head dan Naskah untuk ide berstatus `posting` dan kolom Arc. Usulkan episode berikutnya dari arc yang berjalan, terutama yang videonya ramai (views dari pengguna) atau yang komentarnya meminta lanjutan.
 

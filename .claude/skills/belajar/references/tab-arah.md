@@ -2,7 +2,7 @@
 
 Kenapa tab ini ada: run terjadwal bekerja di branch sesi masing-masing, jadi perubahan skill yang ditulis `/belajar` tidak pernah sampai ke `main` yang dibaca `/auto-post` berikutnya. Tab di Google Sheet dibaca langsung tiap putaran, jadi pelajaran hari ini dipakai tiga putaran besok tanpa menunggu merge.
 
-Spreadsheet sama dengan content bank (`CLAUDE.md`). Bila tab belum ada, buat dengan header di bawah, bekukan baris 1. Hanya `/belajar` yang menulis; Aul boleh menimpa (baris yang Kolom Oleh-nya `Aul` tidak ditimpa `/belajar`).
+Spreadsheet sama dengan content bank (`CLAUDE.md`). Bila tab belum ada, buat dengan header di bawah, bekukan baris 1. Hanya `/belajar` yang menulis, kecuali baris `ikuti:<ID>` yang juga boleh ditulis `/auto-post` (langkah 0b); Aul boleh menimpa (baris yang Kolom Oleh-nya `Aul` tidak ditimpa `/belajar`).
 
 ## Kolom
 | Kolom | Isi |
@@ -13,7 +13,7 @@ Spreadsheet sama dengan content bank (`CLAUDE.md`). Bila tab belum ada, buat den
 | Tingkat | `awal` (umur post 24-72 jam), `indikasi`, `terbukti`, atau `bawaan` |
 | Berlaku sampai | `YYYY-MM-DD`, wajib untuk `hindari_klaster`; kosong = sampai diubah |
 | Diperbarui | `YYYY-MM-DD` |
-| Oleh | `belajar` atau `Aul` |
+| Oleh | `belajar`, `auto-post` (hanya baris `ikuti`), atau `Aul` |
 
 ## Kunci dan batas (nilai di luar batas diabaikan pembaca dan dilaporkan)
 | Kunci | Bawaan | Batas | Siapa yang boleh mengubah |
@@ -25,11 +25,13 @@ Spreadsheet sama dengan content bank (`CLAUDE.md`). Bila tab belum ada, buat den
 | `bobot_cetakan:<A-E>` | 0 | -10 sampai +10 | `/belajar` dari `indikasi`/`terbukti` |
 | `hindari_klaster:<klaster>` | - | Berlaku sampai ≤21 hari dari hari ditulis | `/belajar`, termasuk dari tingkat `awal` (lihat aturan) |
 | `hook_menang:<ID>` | - | Teks hook yang tayang, rasio ≥3 di platform mana pun | `/belajar` |
+| `ikuti:<ID>` | - | Video terobosan yang sedang diikuti (`remotion/scripts/terobosan.mjs` keluar `TEROBOSAN`); Nilai = `<platform> <views> rasio <x>`; Berlaku sampai = 3 hari dari deteksi pertama, ditetapkan sekali dan tidak diperpanjang | `/belajar` dan `/auto-post` (langkah 0b); paling banyak 2 baris aktif |
+| `slot_besar` | `12:00` | Salah satu jam di `jam_tayang`, atau `tidak` | `/belajar` hanya dengan `indikasi` dari ≥6 post slot besar; Aul |
 
 Jenis (`cara-bikin`, `penjelasan-seri`, `penjelasan-lepas`, `tips`, `berita`, `risiko`, `persona`) dan klaster (`alat/tugas`, huruf kecil, contoh `claude/video-animasi`) ditulis di Alasan Skor tab Talking Head oleh `/ide-konten` (`naskah/references/skor-ide.md`).
 
 ## Aturan menulis
-- Satu baris per kunci; perbarui, jangan menambah baris kembar. Baris `hindari_klaster` yang sudah lewat tanggal dihapus dari tab (bukan ditandai), karena tab ini harus tetap pendek.
+- Satu baris per kunci; perbarui, jangan menambah baris kembar. Baris `hindari_klaster` dan `ikuti` yang sudah lewat tanggal dihapus dari tab (oleh `/belajar`, atau `/auto-post` saat membaca) (bukan ditandai), karena tab ini harus tetap pendek.
 - **Tingkat `awal` hanya boleh menulis `hindari_klaster`**, dan hanya bila dua post terakhir klaster itu sama-sama di bawah 0,5x median acuan di kedua platform pada umur 48 jam. Berlaku 7 hari. Bobot dan jam butuh `indikasi` atau `terbukti` dari post umur ≥3 hari.
 - Bobot dihitung dari median rasio kelompok dibanding median semua post 30 hari terakhir: rasio kelompok ≥2x → +10; 1,3-2x → +5; 0,67-1,3x → 0; 0,4-0,67x → -5; <0,4x → -10. Minimal n=3 per kelompok per platform; Instagram dan TikTok dihitung terpisah, lalu diambil yang lebih kecil nilai mutlaknya bila arahnya sama, dan 0 bila arahnya berlawanan.
 - `hook_menang` paling banyak 8 baris; yang terlama dibuang lebih dulu.

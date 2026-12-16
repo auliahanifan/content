@@ -4,7 +4,7 @@ description: Terapkan dan periksa personal brand Aulia Rahman pada ide, naskah, 
 ---
 # Aulia Brand
 
-Baca [brand-rules.md](references/brand-rules.md) dan [subiakto.md](references/subiakto.md) (Branding 2.0 ala Pak Subiakto: brand = makna di benak penonton, janji tagline harus dibuktikan) sebelum menulis atau menilai. Gunakan keputusan terbaru pengguna di percakapan sebagai prioritas atas referensi. Jangan otomatis menyimpan perubahan brand permanen tanpa permintaan pengguna.
+Baca [brand-rules.md](references/brand-rules.md), [aset-pembeda.md](references/aset-pembeda.md) (aset yang selalu sama di setiap video supaya nama "Aulia Rahman" diingat; tujuan Aulia 16 Des 2026: "namaku viral"), dan [subiakto.md](references/subiakto.md) (Branding 2.0 ala Pak Subiakto: brand = makna di benak penonton, janji tagline harus dibuktikan) sebelum menulis atau menilai. Gunakan keputusan terbaru pengguna di percakapan sebagai prioritas atas referensi. Jangan otomatis menyimpan perubahan brand permanen tanpa permintaan pengguna.
 
 ## Tentukan mode
 

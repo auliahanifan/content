@@ -1,0 +1,104 @@
+{
+"aweme_list": [
+{
+"aweme_id": "7719383449315986706",
+"create_time": 1797309014,
+"author": {
+"unique_id": "auliarahmanhf"
+},
+"statistics": {
+"play_count": 9000
+}
+},
+{
+"aweme_id": "7719316712000195841",
+"create_time": 1797293479,
+"author": {
+"unique_id": "auliarahmanhf"
+},
+"statistics": {
+"play_count": 496
+}
+},
+{
+"aweme_id": "7718949607782354182",
+"create_time": 1797208007,
+"author": {
+"unique_id": "auliarahmanhf"
+},
+"statistics": {
+"play_count": 476
+}
+},
+{
+"aweme_id": "7718577242351111444",
+"create_time": 1797121306,
+"author": {
+"unique_id": "auliarahmanhf"
+},
+"statistics": {
+"play_count": 482
+}
+},
+{
+"aweme_id": "7718251040390253876",
+"create_time": 1797045357,
+"author": {
+"unique_id": "auliarahmanhf"
+},
+"statistics": {
+"play_count": 427
+}
+},
+{
+"aweme_id": "7718083951541177621",
+"create_time": 1797006450,
+"author": {
+"unique_id": "auliarahmanhf"
+},
+"statistics": {
+"play_count": 132
+}
+},
+{
+"aweme_id": "7718080778059402503",
+"create_time": 1797005705,
+"author": {
+"unique_id": "auliarahmanhf"
+},
+"statistics": {
+"play_count": 433
+}
+},
+{
+"aweme_id": "7718067445503692052",
+"create_time": 1797002603,
+"author": {
+"unique_id": "auliarahmanhf"
+},
+"statistics": {
+"play_count": 493
+}
+},
+{
+"aweme_id": "7718026380994301204",
+"create_time": 1796993044,
+"author": {
+"unique_id": "auliarahmanhf"
+},
+"statistics": {
+"play_count": 504
+}
+},
+{
+"aweme_id": "7717720833505938740",
+"create_time": 1796921908,
+"author": {
+"unique_id": "auliarahmanhf"
+},
+"statistics": {
+"play_count": 1756
+}
+}
+]
+}

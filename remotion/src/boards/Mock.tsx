@@ -339,7 +339,7 @@ const Profile: React.FC<{b: UiB; start: number}> = ({b, start}) => (
   <div style={{position: 'relative'}}>
     <Card width={700}>
       <div style={{padding: '34px 40px 38px', display: 'flex', flexDirection: 'column', gap: 22}}>
-        <div style={{fontSize: 30, fontWeight: 800}}>{b.meta ?? 'auliarahman'}</div>
+        <div style={{fontSize: 30, fontWeight: 800}}>{b.meta ?? '@auliarahmanhf'}</div>
         <div style={{display: 'flex', alignItems: 'center', gap: 34}}>
           <Avatar size={150} />
           <div style={{display: 'flex', flex: 1, justifyContent: 'space-around'}}>

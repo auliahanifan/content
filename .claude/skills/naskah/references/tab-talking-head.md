@@ -10,7 +10,7 @@ Spreadsheet yang sama dengan bank CORE (link di `CLAUDE.md`). Nama tab: `Talking
 |---|---|
 | ID | `TH-001`, berurutan. Lanjutkan dari nomor terbesar di tab Talking Head **dan** ArchiveTH, agar ID yang sudah diarsipkan tidak dipakai ulang. Ambil angkanya dengan rumus di tab `Cari`, jangan membaca kolom ID arsip (lihat bagian "Tab arsip"). |
 | Tanggal | Tanggal ide dibuat, `YYYY-MM-DD`. |
-| Sumber | Salah satu: `CORE#<id>`, `berita AI`, `berita UMKM`, `sosmed`, `evergreen`, `audiens`, `komentar` (komentar/DM di akun Aulia yang ditempel pengguna), `arc` (episode lanjutan sebuah arc), `threads` / `threads-cepat` (dari `/ide-threads`; `-cepat` = jalur reaksi cepat yang langsung dibuatkan naskah), `buru` (dari `/ide-konten --buru`: video berbahasa Indonesia yang sudah tembus, link dan views-nya di Link sumber dan Kenapa bisa viral) |
+| Sumber | Salah satu: `CORE#<id>`, `berita AI`, `berita UMKM`, `sosmed`, `evergreen`, `audiens`, `komentar` (komentar/DM di akun Aulia yang ditempel pengguna, atau dipanen `/belajar` 6a dari post Aulia sendiri), `arc` (episode lanjutan sebuah arc), `threads` / `threads-cepat` (dari `/ide-threads`; `-cepat` = jalur reaksi cepat yang langsung dibuatkan naskah), `buru` (dari `/ide-konten --buru`: video berbahasa Indonesia yang sudah tembus, link dan views-nya di Link sumber dan Kenapa bisa viral) |
 | Link sumber | URL yang benar-benar dibuka. Kosong untuk evergreen. Untuk audiens: kutipan singkat pertanyaannya. |
 | Tanggal pemicu | Tanggal terbit sumber, `YYYY-MM-DD`. Kosong untuk evergreen. |
 | Status fresh | `Fresh` (≤14 hari), `Evergreen`, atau `Basi` |
@@ -25,9 +25,9 @@ Spreadsheet yang sama dengan bank CORE (link di `CLAUDE.md`). Nama tab: `Talking
 | Format | `ucap` (talking head/faceless tanpa rekam layar) atau `tutorial` (Aulia merekam layar; langkah ditandai `[REKAM: ...]` di naskah) |
 | Arc | Nama arc kurikulum bila ide bagian dari seri bersambung (mis. `prompt-dasar`, `agent-pemula`), kosong bila lepas |
 | Episode | `<n>/<total>` lalu ID episode sebelumnya dan sesudahnya, mis. `2/5 · ←TH-061 →TH-063`. Kosong bila lepas |
-| Peminta | Handle atau nama penonton yang meminta topik ini (dari komentar yang ditempel pengguna), atau kosong. Jangan mengarang |
+| Peminta | Handle penonton yang meminta topik ini (dari komentar yang ditempel pengguna atau dipanen `/belajar`), dipisah koma bila lebih dari satu, atau kosong. Jangan mengarang. Teks komentar persis dan id komentarnya ada di Link sumber. Hanya untuk catatan: run terjadwal tidak menyebut handle ini di naskah atau caption |
 
-**Kolom AB `Mesin`** (sejak 16 Des 2026) hanya ditulis `/auto-post` dan dibaca `/belajar`: kunci baris, alasan gagal, atau jejak tayang (`tayang <waktu WIB> buffer ig:<postId> tt:<postId> | langkah <detik> dtk | cetakan <X> | bukti <views> | <folder>`). Format lengkap di `auto-post/references/mesin.md`. Bila header AB1 belum ada, tulis sekali. `/arsip` ikut memindahkan kolom ini (jumlah kolom sumber dan arsip harus sama; tambahkan header AB di ArchiveTH bila belum ada).
+**Kolom AB `Mesin`** (sejak 16 Des 2026) hanya ditulis `/auto-post` dan dibaca `/belajar`: kunci baris, alasan gagal, atau jejak tayang (`tayang <waktu WIB> buffer ig:<postId> tt:<postId>[ yt:<postId>] |[ ikuti <ID> |] langkah <detik> dtk | cetakan <X> | bukti <views> | <folder>`). Format lengkap di `auto-post/references/mesin.md`. Bila header AB1 belum ada, tulis sekali. `/arsip` ikut memindahkan kolom ini (jumlah kolom sumber dan arsip harus sama; tambahkan header AB di ArchiveTH bila belum ada).
 
 Kolom Format, Arc, Episode, Peminta ditambahkan November 2026 di sebelah kanan Status (kolom O-R; header sudah ada di sheet sejak 4 Nov 2026). Bila header tab belum punya kolom itu, tulis dulu keempat header-nya di baris 1 (sekali), lalu isi. Jangan menggeser kolom lama.
 
@@ -59,7 +59,7 @@ Uji cepat: kalau penonton bisa mendapat isi video hanya dari membaca judul berit
 - **Sumber terbaru (maksimal 6 bulan).** Padahal dari paper atau riset hanya boleh memakai studi yang terbit dalam 6 bulan terakhir (sesuai AGENTS.md proyek). Revisi paper lama tidak dihitung baru; pakai tanggal terbit asli. Paper lebih tua hanya boleh jadi pendukung, dan temuan yang dibantah atau dipersempit studi baru harus diperbarui. Cantumkan bulan dan tahun terbit serta batas model yang diuji. Jika tidak ada studi dalam 6 bulan untuk suatu klaim, ide itu dibuang, bukan diisi paper lama.
 - `Fresh` hanya jika padahal-nya dari bahan ≤14 hari. Pemicu baru dengan bukti lama tetap `Evergreen`.
 
-Prioritas seri: Bukan Sulap, Garapan Weekend (tutorial yang bisa direkam Aulia), Nitip, Mas (permintaan dari komentar), lalu Katanya Nyatanya dan Sing Murah Wae. AI Umum hanya jika ada salah paham yang jelas dari sebuah berita. Nitip, Mas hanya dari komentar/DM nyata yang ditempel pengguna; jangan mengarang permintaan.
+Prioritas seri: Bukan Sulap, Garapan Weekend (tutorial yang bisa direkam Aulia), Nitip, Mas (permintaan dari komentar), lalu Katanya Nyatanya dan Sing Murah Wae. AI Umum hanya jika ada salah paham yang jelas dari sebuah berita. Nitip, Mas hanya dari komentar/DM nyata yang ditempel pengguna atau dipanen `/belajar`; jangan mengarang permintaan.
 
 ## Tab Threads (dari /ide-threads)
 `Threads` (log semua thread hot yang diperiksa), `Akun Threads` (akun radar AI), `Kata Kunci Threads` (kata umum radar umum). Kolom dan aturannya di `.claude/skills/ide-threads/SKILL.md`. Link di tab `Threads` ikut dicek untuk anti dobel.
