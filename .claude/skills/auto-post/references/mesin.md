@@ -34,11 +34,12 @@ Talking Head tidak punya kolom catatan, jadi mesin memakai kolom **AB `Mesin`** 
 - Memilih: Status `dipilih`, `Mesin` = `kunci <YYYY-MM-DD HH:MM WIB> slot <HH:MM>[ | ikuti <ID>]`.
 - Putaran lain melewati baris berkunci yang umurnya kurang dari 12 jam. Kunci lebih tua dianggap ditinggal run yang mati dan boleh diambil.
 - Gagal: Status kembali `usulan`, `Mesin` = `gagal <tanggal>: <alasan singkat>` (baris ini boleh dicoba lagi setelah 7 hari bila alasannya bukan fakta).
-- Tayang: `Mesin` = `tayang <dueAt WIB> buffer ig:<postId> tt:<postId>[ yt:<postId>] |[ ikuti <ID> |] langkah <detik> dtk | cetakan <A-E> | bukti <views> | <folder>`.
+- Tayang Threads: `Mesin` = `tayang <dueAt WIB> buffer th:<postId> |[ ikuti <ID> |] post <n> | tanya <jenis> | gambar <0/1> | bukti <angka> | <folder>` (`threads.md`).
+- Tayang video: `Mesin` = `tayang <dueAt WIB> buffer ig:<postId> tt:<postId>[ yt:<postId>] |[ ikuti <ID> |] langkah <detik> dtk | cetakan <A-E> | bukti <views> | <folder>`.
 
 ## Tab `Log` (satu baris per putaran, apa pun hasilnya)
 
-Ditulis `/auto-post` dan `/belajar` di akhir putaran. Bila tab belum ada, buat dengan header ini dan bekukan baris 1. Bila tab sudah ada tetapi header kurang kolom di bawah (Suara, Follower IG, Follower TikTok ditambah 16 Des 2026), tambahkan kolom yang kurang di ujung kanan baris 1 **sekali**, tanpa mengubah kolom lama, lalu tulis baris seperti biasa.
+Ditulis `/auto-post` dan `/belajar` di akhir putaran. Bila tab belum ada, buat dengan header ini dan bekukan baris 1. Bila tab sudah ada tetapi header kurang kolom di bawah (Suara, Kanal, Follower IG, Follower TikTok, Follower Threads ditambah 16 Des 2026), tambahkan kolom yang kurang di ujung kanan baris 1 **sekali**, tanpa mengubah kolom lama, lalu tulis baris seperti biasa.
 
 | Kolom | Isi |
 |---|---|
@@ -47,11 +48,13 @@ Ditulis `/auto-post` dan `/belajar` di akhir putaran. Bila tab belum ada, buat d
 | Hasil | `tayang`, `lewati`, `kosong` (tidak ada kandidat lolos), `gagal` (prasyarat, render, Buffer), `dry` |
 | ID | `TH-xxx` bila ada |
 | Slot | jam tayang, atau kosong |
-| Buru | `ya` bila `ide-konten --buru` dijalankan di putaran ini, selain itu kosong |
+| Buru | `ya` (`ide-konten --buru`), `besar` (`--buru --besar`), atau `threads` (`ide-threads --mesin`) bila perburuan dijalankan di putaran ini, selain itu kosong. Kanal Threads: satu perburuan per hari, jenis apa pun |
 | Alasan | satu kalimat: kenapa lewati, kosong, atau gagal; kandidat yang gugur |
-| Suara | `aulia` atau `stok` (auto-post) |
+| Suara | `aulia` atau `stok` (auto-post kanal video; kosong untuk Threads) |
+| Kanal | `threads` atau `video` |
 | Follower IG | angka follower Instagram saat itu (ditulis `/belajar`, dari instan.ai `v1/instagram/profile`) |
 | Follower TikTok | angka follower TikTok saat itu (ditulis `/belajar`, dari instan.ai `v1/tiktok/profile`) |
+| Follower Threads | angka follower Threads @auliahanifan (ditulis `/belajar`, dari instan.ai `v1/threads/profile`; 354 pada 16 Des 2026) |
 
 `/auto-post` membaca Log hari ini untuk aturan "berburu paling banyak sekali sehari". `/belajar` membaca Log untuk menghitung putaran tayang, lewati, kosong, dan gagal, serta aturan rem tiga hari tanpa kandidat.
 
@@ -76,13 +79,19 @@ Run terjadwal tidak bertanya. Setiap keadaan punya keputusan:
 | Buffer `error` | Baca pesan; buat ulang sekali bila kanal itu belum punya post dari video ini. Masih gagal: lapor, jangan coba jalur lain. |
 | Satu platform sukses, satu gagal | Status `posting`; laporkan apa adanya. |
 | `SUARA_KLON=aktif` tetapi tes klon gagal | Slot kosong, Log `suara klon gagal`, lapor. Tidak turun ke suara stok. Tiga kali berturut-turut: baris pertama laporan meminta Aul memperbaiki langganan atau mengosongkan `SUARA_KLON`. |
-| Saldo kredit instan.ai (dicek `v1/account/credit-balance` sebelum setiap pemakaian) | Urutan prioritas supaya deteksi terobosan mati paling akhir: `--buru`/`--buru --besar` hanya bila saldo ≥44; cek bukti permintaan ≥33; panen komentar `/belajar` ≥30; potret follower ≥22; deteksi terobosan ≥20. Di bawah 20: tanpa panggilan instan.ai sama sekali, pilih dari bank yang ada. Laporan menyebut saldo dan meminta Aul mengisi ulang. |
+| Saldo kredit instan.ai (dicek `v1/account/credit-balance` sebelum setiap pemakaian) | Urutan prioritas supaya deteksi terobosan mati paling akhir: perburuan apa pun (`--buru`, `--buru --besar`, `ide-threads --mesin`) hanya bila saldo ≥44; cek bukti permintaan ≥33; panen komentar atau balasan `/belajar` ≥30; potret follower ≥22; deteksi terobosan video ≥20 (terobosan Threads gratis dari Buffer). Di bawah 20: tanpa panggilan instan.ai sama sekali, pilih dari bank yang ada. Laporan menyebut saldo dan meminta Aul mengisi ulang. |
 | `terobosan.mjs` keluar `TEROBOSAN` | Tulis `ikuti:<ID>` di Arah, putaran ini Mode ikuti. Susulan tetap lewat semua gerbang; tidak ada yang lolos: pemilihan biasa. |
 | Kanal YouTube tidak ada di Buffer | Jadwalkan IG dan TikTok saja; laporan menyebut "YouTube belum terhubung" paling banyak sekali sehari. |
 | Slot besar tanpa kandidat ≥1 juta | Pakai kandidat biasa; jangan mengosongkan slot. |
+| Kanal Threads tidak ada atau lebih dari satu di Buffer | Berhenti, Log `gagal`, lapor. Tidak beralih ke video sendiri. |
+| `cek-utas.mjs` gagal | Satu perbaikan; masih gagal: cadangan berikutnya (maks 3 kandidat). |
+| Item utas yang tersimpan di Buffer tidak sama jumlahnya dengan yang dikirim | Jangan mengedit atau menghapus; baris pertama laporan dan Log, supaya Aul memperbaiki sebelum jam tayang. |
 | Apa pun yang tidak ada di tabel | Pilih langkah yang tidak menayangkan apa pun dan lapor. |
 
 ## Biaya (dibaca sebelum menambah putaran)
+
+- **Threads (bawaan sejak 16 Des 2026):** tanpa TTS dan render, jadi biaya model per putaran jauh di bawah putaran video; angkanya belum diukur, catat dari run pertama. Deteksi terobosan Threads gratis (metrik Buffer). Kredit instan.ai per hari bila kanal Threads saja: radar `ide-threads --mesin` ≤12 (bila bank tipis), bukti permintaan ≤9 (3 per putaran), balasan `/belajar` ≤2, follower Threads 1. Sekitar 3-24 kredit per hari; saldo 16 Des ±165 cukup untuk ±7 hari pada pemakaian tertinggi.
+- **Video:**
 
 - Satu putaran yang sampai render diperkirakan ±US$10 biaya model. Ini dari satu run saja (15 Des: US$9,81, 17 menit, bank sudah terisi, satu kandidat, tanpa perburuan, tidak sampai posting), jadi anggap batas bawah; putaran dengan perburuan dan cadangan bisa lebih mahal. Tiga putaran sehari ±US$30, ±US$900 per 30 hari, belum termasuk karakter ElevenLabs (±1.200-1.600 per video) dan kredit instan.ai: `--buru` ±1 kredit per kata kunci (sampai 14), `/belajar` ±2 kredit follower + sampai 4 kredit panen komentar + profil video. Cek terobosan di putaran 10.30 dan 15.30 menambah ±4 kredit per hari. Perkiraan 21-33 kredit per hari (angka tunggal yang dipakai di semua dokumen); saldo 16 Des ±170 kredit habis dalam ±5-8 hari, karena itu ada aturan saldo < 30 di tabel keputusan.
 - Putaran yang `LEWATI` di langkah 0 murah: slot dicek tepat setelah Buffer, sebelum tes suara, sheet, dan perburuan.

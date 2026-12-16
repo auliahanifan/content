@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 // Deteksi video Aulia yang sedang meledak (terobosan), untuk /auto-post langkah 0b dan /belajar.
 // Pemakaian:
-//   node terobosan.mjs --sekarang <ISO dengan zona> [--akun auliarahmanhf] [--median-tiktok <views>] [--median-ig <views>] [--rasio 5] [--min 3000] [--jam 72] <berkas>...
-// Masukan: hasil instan.ai v3 tiktok profile videos dan/atau v1 instagram user reels milik Aulia
-//   (boleh terbungkus hasil MCP, boleh beberapa berkas).
+//   node terobosan.mjs --sekarang <ISO dengan zona> [--akun auliarahmanhf] [--median-tiktok <views>] [--median-ig <views>] [--median-threads <views>] [--kanal <idThreads>] [--rasio 5] [--min 3000] [--jam 72] <berkas>...
+// Masukan: hasil instan.ai v3 tiktok profile videos dan/atau v1 instagram user reels milik Aulia, dan/atau
+//   Buffer list_posts dengan includeMetrics (post Threads: channelService threads, metrik views)
+//   (boleh terbungkus hasil MCP, boleh beberapa berkas). Untuk berkas Buffer, --akun diabaikan: kanal sudah milik Aulia.
 // Baseline: --median-tiktok / --median-ig (dari tab Performa, 15 post terakhir platform itu) bila diberikan; bila tidak,
 //   median views post di berkas yang umurnya > --jam (post lama lebih adil: views sudah hampir final).
 // Keluaran:
@@ -29,11 +30,12 @@ const parseViews = (x, nama) => {
   return v;
 };
 if (a.includes('--median')) gagal('--median diganti --median-tiktok dan --median-ig (baseline tiap platform berbeda)');
-const medianArgs = { tiktok: parseViews(opt('--median-tiktok'), '--median-tiktok'), instagram: parseViews(opt('--median-ig'), '--median-ig') };
+const medianArgs = { tiktok: parseViews(opt('--median-tiktok'), '--median-tiktok'), instagram: parseViews(opt('--median-ig'), '--median-ig'), threads: parseViews(opt('--median-threads'), '--median-threads') };
 const rasioMin = Number(opt('--rasio', '5'));
 const viewsMin = Number(opt('--min', '3000'));
 const jamMaks = Number(opt('--jam', '72'));
-const akunArg = opt('--akun', 'auliarahmanhf'); // hanya video akun ini yang dihitung (berkas akun lain diabaikan)
+const akunArg = opt('--akun', 'auliarahmanhf');
+const kanalArg = opt('--kanal'); // id kanal Buffer Threads; post Buffer kanal lain diabaikan // hanya video akun ini yang dihitung (berkas akun lain diabaikan)
 if (!sekarangArg || !/[zZ]|[+-]\d\d:?\d\d$/.test(sekarangArg)) gagal('--sekarang wajib, ISO dengan zona (currentTime dari Buffer get_account)');
 const now = Date.parse(sekarangArg);
 if (Number.isNaN(now)) gagal(`--sekarang "${sekarangArg}" bukan waktu`);
@@ -51,6 +53,13 @@ for (const f of a) {
     if (typeof o === 'string' && /^\s*[\[{]/.test(o)) { try { walk(JSON.parse(o)); } catch { /* bukan JSON */ } return; }
     if (Array.isArray(o)) return o.forEach(walk);
     if (!o || typeof o !== 'object') return;
+    // Buffer: node post dengan metrics [{type:'views', value}] dan sentAt (hanya Threads; views 0 dilewati karena itu
+    // post kembar atau item lanjutan, lihat dates/2026-12-16/riset-threads.md)
+    if (o.channelService === 'threads' && Array.isArray(o.metrics) && o.sentAt && (!kanalArg || o.channelId === kanalArg)) {
+      const v = o.metrics.find((m) => m.type === 'views');
+      if (v && Number(v.value) > 0) vids.set('th:' + o.id, { platform: 'threads', id: o.id, views: Number(v.value), t: Date.parse(o.sentAt), akun: '(buffer)' });
+      return;
+    }
     // TikTok: aweme dengan statistics.play_count
     if (o.aweme_id && o.statistics && o.statistics.play_count !== undefined) {
       vids.set('tt:' + o.aweme_id, { platform: 'tiktok', id: o.aweme_id, views: Number(o.statistics.play_count), t: Number(o.create_time) * 1000, akun: o.author?.unique_id });
@@ -68,16 +77,17 @@ for (const f of a) {
   })(d);
 }
 const terbaca = [...vids.values()].filter((v) => Number.isFinite(v.views) && Number.isFinite(v.t) && v.t > 0);
-if (!terbaca.length) gagal('tidak ada video terbaca; berkas bukan hasil profil TikTok/Instagram instan.ai atau kosong');
-const lain = terbaca.filter((v) => !v.akun || v.akun.toLowerCase() !== akunArg.toLowerCase());
+if (!terbaca.length) gagal('tidak ada post terbaca; berkas bukan profil TikTok/Instagram instan.ai atau list_posts Buffer Threads (dengan includeMetrics), atau kosong');
+const milik = (v) => v.akun === '(buffer)' || (v.akun && v.akun.toLowerCase() === akunArg.toLowerCase());
+const lain = terbaca.filter((v) => !milik(v));
 if (lain.length) console.error(`abaikan ${lain.length} video yang bukan milik @${akunArg} atau tanpa nama akun (${[...new Set(lain.map((v) => v.akun ? '@' + v.akun : 'tanpa akun'))].join(', ')})`);
-const all = terbaca.filter((v) => v.akun && v.akun.toLowerCase() === akunArg.toLowerCase());
+const all = terbaca.filter(milik);
 if (!all.length) gagal(`tidak ada video milik @${akunArg} di berkas`);
 
 const median = (xs) => { const s = [...xs].sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 let hasil = 0;
 let gagalPlatform = 0;
-for (const platform of ['tiktok', 'instagram']) {
+for (const platform of ['tiktok', 'instagram', 'threads']) {
   const pv = all.filter((v) => v.platform === platform);
   if (!pv.length) continue;
   const umur = (v) => (now - v.t) / 3600e3;
@@ -85,12 +95,12 @@ for (const platform of ['tiktok', 'instagram']) {
   const mArg = medianArgs[platform];
   let base = mArg !== undefined ? mArg : (lama.length >= 3 ? median(lama) : NaN);
   if (!(base > 0)) {
-    console.log(`GAGAL ${platform}: baseline tidak bisa dihitung (${lama.length} post lebih tua dari ${jamMaks} jam di berkas); beri --median-${platform === 'tiktok' ? 'tiktok' : 'ig'} dari tab Performa`);
+    console.log(`GAGAL ${platform}: baseline tidak bisa dihitung (${lama.length} post lebih tua dari ${jamMaks} jam di berkas); beri --median-${platform === 'instagram' ? 'ig' : platform} dari tab Performa`);
     gagalPlatform++;
     continue;
   }
   base = Math.max(base, 100); // akun kecil: hindari rasio palsu dari median puluhan
-  console.log(`${platform}: ${pv.length} video, baseline ${Math.round(base)} views${mArg !== undefined ? ' (tab Performa)' : ` (median ${lama.length} post >${jamMaks} jam)`}`);
+  console.log(`${platform}: ${pv.length} post, baseline ${Math.round(base)} views${mArg !== undefined ? ' (tab Performa)' : ` (median ${lama.length} post >${jamMaks} jam)`}`);
   for (const v of pv.sort((x, y) => y.views - x.views)) {
     const r = v.views / base;
     const u = umur(v);

@@ -17,6 +17,10 @@ Tujuan Aulia (16 Des 2026): "The goal is viral is namaku viral!" Video yang dito
 | Kartu profil | Elemen `ui` `profile` dengan `meta: "@auliarahmanhf"`, tanpa angka follower atau like | 2-3 detik terakhir | Wajib di penutup kanvas video `/auto-post` (`pnpm cek` memeriksanya bila `storyboard.otomatis`). Angka karangan dilarang. |
 | Caption | Baris terakhir sebelum hashtag: "Aulia Rahman · Rumit jadi jelas" lalu `#RumitJadiJelas` | Setiap post | Tanpa em dash. |
 
+## Threads (kanal bawaan mesin sejak 16 Des 2026)
+- Utas memuat "rumit jadi jelas." tepat sekali, di post terakhir, sebelum pertanyaan penutup (`cek-utas.mjs`).
+- Nama di Threads datang dari profil. Per 16 Des 2026 profil @auliahanifan masih bernama tampil "Aulia Hanifan", sedangkan nama yang ingin diingat adalah "Aulia Rahman" (IG dan TikTok @auliarahmanhf). Mengganti nama tampil dan menambahkan "Rumit jadi jelas" di bio adalah keputusan Aul; mesin tidak mengubah profil dan tidak menulis "Aulia Rahman" di utas sebagai pengganti.
+
 ## Yang dilarang
 - Suara stok yang mengucapkan "Aulia", "Rahman", atau "saya", atau menyiratkan bahwa itu suara Aul.
 - Menyebut atau menampilkan handle orang yang berkomentar di video atau caption run terjadwal.

@@ -33,7 +33,7 @@ Kerangka yang sengaja tidak dipakai sebagai aturan: kelangkaan dan urgensi palsu
 ## 3. Rekomendasi untuk Aulia (yang tidak bisa dikerjakan mesin)
 
 Urut dari dampak terbesar per jam kerja:
-1. **Aktifkan suara sendiri (±30 menit + langganan ElevenLabs).** Klon "Aulia Rahman" masih tercantum di workspace; pemakaiannya lewat API belum dites sejak langganan berhenti. Yang dibutuhkan langganan aktif, lalu `ELEVENLABS_AULIA_RAHMAN_VOICEID` dan `SUARA_KLON=aktif` di environment routine auto-post. Begitu terisi, semua video memakai klon (tidak berganti-ganti dengan suara stok); bila klon gagal, slot itu kosong. Lebih baik lagi: rekam ulang 1-2 menit suara asli yang bersih untuk klon baru. Dengan suara sendiri, mesin boleh mengucapkan "Saya Aulia Rahman." di setiap video. Ini aset nama terkuat yang bisa diotomatisasi.
+1. **(Tidak lagi diperlukan sejak 16 Des 2026; lihat bagian 7.) Aktifkan suara sendiri (±30 menit + langganan ElevenLabs).** Klon "Aulia Rahman" masih tercantum di workspace; pemakaiannya lewat API belum dites sejak langganan berhenti. Yang dibutuhkan langganan aktif, lalu `ELEVENLABS_AULIA_RAHMAN_VOICEID` dan `SUARA_KLON=aktif` di environment routine auto-post. Begitu terisi, semua video memakai klon (tidak berganti-ganti dengan suara stok); bila klon gagal, slot itu kosong. Lebih baik lagi: rekam ulang 1-2 menit suara asli yang bersih untuk klon baru. Dengan suara sendiri, mesin boleh mengucapkan "Saya Aulia Rahman." di setiap video. Ini aset nama terkuat yang bisa diotomatisasi.
 2. **Satu video wajah per pekan (±2-3 jam).** Talking head asli dari baris Talking Head berstatus `posting` yang tembus (rasio ≥3), dipotong lewat `/edit-video-viral`. Wajah asli adalah aset yang tidak bisa dibuat mesin; satu per pekan cukup untuk mengaitkan suara dan karakter dengan orang sungguhan.
 3. **Balas komentar dalam 24 jam pertama (±15 menit per hari).** Balasan dengan nama sendiri di video yang sedang naik memperbesar percakapan dan memberi bahan "permintaan dikabulkan".
 4. **Profil yang menjelaskan janji.** Nama profil "Aulia Rahman", bio yang sama di IG dan TikTok dengan kalimat "Rumit jadi jelas" dan apa yang dibagikan tiap hari.
@@ -69,3 +69,11 @@ Aulia meminta target 100 juta views per video, lalu setuju angka itu menjadi bin
 **Perbaikan dari kritik ketiga (16 Des):** batas 3 susulan sekarang bisa dihitung (penanda `ikuti` ada di format kunci dan tayang), masa berlaku tidak diperpanjang, remix ke klaster lain butuh bukti permintaan sendiri, YouTube tidak lagi ikut menentukan slot IG dan TikTok, baseline dihitung per platform, klon suara butuh `SUARA_KLON=aktif` dari Aul, dan deteksi terobosan punya cadangan kredit paling akhir.
 
 **Yang tidak bisa dikendalikan mesin:** distribusi algoritme, apakah satu video kebetulan masuk gelombang besar, wajah dan suara asli Aul, balasan komentar dengan akun Aul, keputusan memperluas brand ke luar AI dan teknologi, kanal YouTube, saldo kredit instan.ai, dan langganan ElevenLabs. Angka 100 juta per video belum pernah terlihat di niche ini dalam data kami; video tertinggi yang kami temukan ±5 juta.
+
+## 7. Pindah fokus ke Threads (16 Des 2026, siang)
+
+Aulia: "bisa ga pakai suara bukan saya, its fine kok ga harus suara saya.... dan fokus ke threads aja". Akibatnya:
+- Klon suara tidak lagi direkomendasikan sebagai langkah Aulia; suara stok adalah bawaan untuk video, dan aturan bahwa suara stok tidak bicara sebagai Aulia tetap.
+- Kanal bawaan mesin menjadi Threads (utas teks). Aturan dan data: `auto-post/references/threads.md`, `riset-threads.md`.
+- Aset nama di Threads: "rumit jadi jelas." di setiap utas, dan nama tampil profil. Profil Threads masih "Aulia Hanifan"; menggantinya ke "Aulia Rahman" adalah langkah terbesar untuk nama yang bisa dilakukan Aulia sendiri di kanal ini.
+- Deteksi terobosan Threads memakai views Buffer (gratis). Uji mundur pada data 16 Des: dengan waktu acuan 8 Des 12.00 WIB, skrip menandai post 13.129 views (rasio 19,2) dan 6.694 views (rasio 9,8) sebagai terobosan; views itu angka per 16 Des, jadi uji ini hanya menunjukkan skrip membaca data Buffer dengan benar.

@@ -18,6 +18,8 @@ Spreadsheet sama dengan content bank (`CLAUDE.md`). Bila tab belum ada, buat den
 ## Kunci dan batas (nilai di luar batas diabaikan pembaca dan dilaporkan)
 | Kunci | Bawaan | Batas | Siapa yang boleh mengubah |
 |---|---|---|---|
+| `kanal_utama` | `threads` | `threads` atau `video` | **Hanya Aul** (16 Des 2026: "fokus ke threads aja"); `/belajar` tidak pernah menulisnya |
+| `threads:<kunci>` | `maks_post_per_hari`, `jam_tayang`, `min_skor`: mewarisi kunci umum. Bobot, `hindari_klaster`, `hook_menang`, `slot_besar`: 0, kosong, atau `12:00`, **tidak** mewarisi kunci umum (dihitung dari video) | batas sama dengan kunci umumnya; berlaku hanya untuk kanal Threads | sama dengan kunci umumnya; dihitung hanya dari post Threads, dengan aturan satu platform: n ≥3 post Threads menggantikan "dua platform" |
 | `maks_post_per_hari` | 3 | 1-3 | `/belajar` lewat aturan rem di `auto-post/references/mesin.md`; Aul |
 | `jam_tayang` | `07:00,12:00,17:00` | 1-3 jam, jarak antar jam ≥4,5 jam, antara 05:00 dan 21:00 WIB | `/belajar` hanya dengan tingkat `indikasi` dari ≥4 post per slot; Aul |
 | `min_skor` | 45 | 45-80 (tidak pernah di bawah 45) | `/belajar` boleh menaikkan bila ≥10 post auto-post menunjukkan skor di bawah ambang baru selalu `rendah`; Aul |

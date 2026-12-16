@@ -22,12 +22,12 @@ Spreadsheet yang sama dengan bank CORE (link di `CLAUDE.md`). Nama tab: `Talking
 | Hook | Satu hook utama, saya/Anda, ≤15 kata |
 | Kenapa bisa viral | Satu kalimat, merujuk pola di checklist viral (kontras, berlawanan arus beralasan, pertanyaan milik penonton, bisa disimpan, pemicu share) |
 | Status | `usulan` → `dipilih` → `naskah` → `lolos-challenge` → `rekam` → `posting`, atau `arsip` |
-| Format | `ucap` (talking head/faceless tanpa rekam layar) atau `tutorial` (Aulia merekam layar; langkah ditandai `[REKAM: ...]` di naskah) |
+| Format | `ucap` (talking head/faceless tanpa rekam layar), `tutorial` (Aulia merekam layar; langkah ditandai `[REKAM: ...]` di naskah), atau `utas` (utas teks Threads, sejak 16 Des 2026; `auto-post/references/threads.md`) |
 | Arc | Nama arc kurikulum bila ide bagian dari seri bersambung (mis. `prompt-dasar`, `agent-pemula`), kosong bila lepas |
 | Episode | `<n>/<total>` lalu ID episode sebelumnya dan sesudahnya, mis. `2/5 · ←TH-061 →TH-063`. Kosong bila lepas |
 | Peminta | Handle penonton yang meminta topik ini (dari komentar yang ditempel pengguna atau dipanen `/belajar`), dipisah koma bila lebih dari satu, atau kosong. Jangan mengarang. Teks komentar persis dan id komentarnya ada di Link sumber. Hanya untuk catatan: run terjadwal tidak menyebut handle ini di naskah atau caption |
 
-**Kolom AB `Mesin`** (sejak 16 Des 2026) hanya ditulis `/auto-post` dan dibaca `/belajar`: kunci baris, alasan gagal, atau jejak tayang (`tayang <waktu WIB> buffer ig:<postId> tt:<postId>[ yt:<postId>] |[ ikuti <ID> |] langkah <detik> dtk | cetakan <X> | bukti <views> | <folder>`). Format lengkap di `auto-post/references/mesin.md`. Bila header AB1 belum ada, tulis sekali. `/arsip` ikut memindahkan kolom ini (jumlah kolom sumber dan arsip harus sama; tambahkan header AB di ArchiveTH bila belum ada).
+**Kolom AB `Mesin`** (sejak 16 Des 2026) hanya ditulis `/auto-post` dan dibaca `/belajar`: kunci baris, alasan gagal, atau jejak tayang (`tayang <waktu WIB> buffer ig:<postId> tt:<postId>[ yt:<postId>] |` untuk video, atau `tayang <waktu WIB> buffer th:<postId> |` untuk Threads;[ ikuti <ID> |] langkah <detik> dtk | cetakan <X> | bukti <views> | <folder>`). Format lengkap di `auto-post/references/mesin.md`. Bila header AB1 belum ada, tulis sekali. `/arsip` ikut memindahkan kolom ini (jumlah kolom sumber dan arsip harus sama; tambahkan header AB di ArchiveTH bila belum ada).
 
 Kolom Format, Arc, Episode, Peminta ditambahkan November 2026 di sebelah kanan Status (kolom O-R; header sudah ada di sheet sejak 4 Nov 2026). Bila header tab belum punya kolom itu, tulis dulu keempat header-nya di baris 1 (sekali), lalu isi. Jangan menggeser kolom lama.
 
