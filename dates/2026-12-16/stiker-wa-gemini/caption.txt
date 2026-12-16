@@ -1,0 +1,23 @@
+Masih membuat stiker WhatsApp dengan aplikasi stiker? Cara gratisnya cukup aplikasi Gemini dan menu stiker bawaan WhatsApp.
+
+Langkah:
+1. Buka aplikasi Gemini (pasang atau perbarui ke versi terbaru), unggah foto Anda, lalu salin kalimat perintah ini:
+"Ambil orang di foto ini dan jadikan stiker. Tambahkan garis tepi putih tebal. Latar belakang transparan."
+2. Unduh gambar hasilnya ke galeri. Gambar berlatar transparan dari Gemini tersimpan sebagai PNG transparan.
+3. Buka chat di WhatsApp, lalu ketuk ikon stiker.
+Android: Buat > Terbaru > Lihat selengkapnya > Foto.
+iPhone: ikon Buat stiker > Gunakan foto.
+4. Pilih gambar dari Gemini, tambahkan teks, emoji, atau coretan bila perlu, lalu kirim. Stiker otomatis tersimpan di baki stiker.
+
+Kenapa harus transparan? Setiap titik pada gambar PNG transparan menyimpan nilai bening. Stiker WhatsApp memang berupa gambar berlatar transparan, jadi yang terlihat di chat hanya Anda, tanpa latar foto.
+
+Yang perlu diketahui:
+- Nano Banana 3 di aplikasi Gemini tersedia untuk semua pengguna berusia 18 tahun ke atas. Batas pemakaiannya berbeda per paket; tanpa paket, gambar diunduh dalam resolusi 1K.
+- Pakai foto orang lain hanya dengan izinnya.
+
+Sumber: blog.google (9 Des 2026), Bantuan Aplikasi Gemini, Pusat Bantuan WhatsApp. Dicek 16 Des 2026.
+Suara pada video ini dibuat dengan AI.
+
+Episode 1 dari 7 seri AI gratis di HP. Besok mau yang mana: menerjemahkan poster berbahasa Inggris tanpa merusak desainnya, atau menyimpan gaya desain Anda di Gemini? Tulis satu kata: poster atau gaya.
+
+#RumitJadiJelas #GarapanWeekend

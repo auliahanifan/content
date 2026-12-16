@@ -1,0 +1,719 @@
+{
+ "style": "kanvas",
+ "character": "paper",
+ "series": "garapan-weekend",
+ "topic": "Garapan Weekend · stiker WA",
+ "tail": 1.5,
+ "keywords": [
+  2,
+  7
+ ],
+ "captionFix": {
+  "3": "WA",
+  "43": "Nano",
+  "91": "PNG"
+ },
+ "captionMerge": [
+  {
+   "from": 43,
+   "to": 45,
+   "text": "Nano Banana 3."
+  },
+  {
+   "from": 61,
+   "to": 65,
+   "text": "18 tahun ke atas,"
+  }
+ ],
+ "hook": {
+  "until": 12,
+  "items": [
+   {
+    "kind": "card",
+    "tag": "STIKER WA DARI FOTO ANDA",
+    "title": "Tanpa aplikasi stiker",
+    "value": "Gratis",
+    "tone": "good",
+    "icon": {
+     "name": "phone",
+     "color": "accent"
+    },
+    "stamp": {
+     "at": 10,
+     "text": "Gemini + WA",
+     "tone": "accent"
+    },
+    "w": 620
+   }
+  ]
+ },
+ "payoff": 15,
+ "punch": [
+  15,
+  49,
+  90,
+  144,
+  169,
+  202
+ ],
+ "loop": {
+  "from": 29,
+  "until": 240,
+  "text": "Perintah di akhir",
+  "done": "Ini perintahnya 👇"
+ },
+ "lines": [
+  {
+   "from": 0,
+   "split": 5,
+   "key": [
+    7
+   ]
+  },
+  {
+   "from": 8,
+   "split": 11,
+   "key": [
+    12
+   ]
+  },
+  {
+   "from": 13,
+   "split": 13
+  },
+  {
+   "from": 15,
+   "split": 16,
+   "key": [
+    18
+   ]
+  },
+  {
+   "from": 19,
+   "split": 22,
+   "key": [
+    24
+   ]
+  },
+  {
+   "from": 24,
+   "split": 26,
+   "key": [
+    28
+   ]
+  },
+  {
+   "from": 29,
+   "split": 30,
+   "key": [
+    30
+   ]
+  },
+  {
+   "from": 36,
+   "split": 41,
+   "key": [
+    43
+   ]
+  },
+  {
+   "from": 46,
+   "split": 49,
+   "key": [
+    57
+   ]
+  },
+  {
+   "from": 54,
+   "split": 57,
+   "key": [
+    58
+   ]
+  },
+  {
+   "from": 59,
+   "split": 60,
+   "key": [
+    61
+   ]
+  },
+  {
+   "from": 66,
+   "split": 69,
+   "key": [
+    70
+   ]
+  },
+  {
+   "from": 72,
+   "split": 74,
+   "key": [
+    74
+   ]
+  },
+  {
+   "from": 75,
+   "split": 79,
+   "key": [
+    81
+   ]
+  },
+  {
+   "from": 82,
+   "split": 85,
+   "key": [
+    86
+   ]
+  },
+  {
+   "from": 90,
+   "split": 93,
+   "key": [
+    95
+   ]
+  },
+  {
+   "from": 96,
+   "split": 98,
+   "key": [
+    98
+   ]
+  },
+  {
+   "from": 101,
+   "split": 104,
+   "key": [
+    104
+   ]
+  },
+  {
+   "from": 106,
+   "split": 106,
+   "key": [
+    108
+   ]
+  },
+  {
+   "from": 109,
+   "split": 113,
+   "key": [
+    117
+   ]
+  },
+  {
+   "from": 118,
+   "split": 123,
+   "key": [
+    124
+   ]
+  },
+  {
+   "from": 125,
+   "split": 126,
+   "key": [
+    129
+   ]
+  },
+  {
+   "from": 130,
+   "split": 133,
+   "key": [
+    136
+   ]
+  },
+  {
+   "from": 139,
+   "split": 141,
+   "key": [
+    142
+   ]
+  },
+  {
+   "from": 144,
+   "split": 145,
+   "key": [
+    148
+   ]
+  },
+  {
+   "from": 149,
+   "split": 150,
+   "key": [
+    152
+   ]
+  },
+  {
+   "from": 153,
+   "split": 155,
+   "key": [
+    156
+   ]
+  },
+  {
+   "from": 160,
+   "split": 162,
+   "key": [
+    164
+   ]
+  },
+  {
+   "from": 166,
+   "split": 167,
+   "key": [
+    167
+   ]
+  },
+  {
+   "from": 169,
+   "split": 170,
+   "key": [
+    173
+   ]
+  },
+  {
+   "from": 175,
+   "split": 176,
+   "key": [
+    176
+   ]
+  },
+  {
+   "from": 179,
+   "split": 180,
+   "key": [
+    181
+   ]
+  },
+  {
+   "from": 184,
+   "split": 185,
+   "key": [
+    188
+   ]
+  },
+  {
+   "from": 190,
+   "split": 192,
+   "key": [
+    194
+   ]
+  },
+  {
+   "from": 196,
+   "split": 198,
+   "key": [
+    199
+   ]
+  },
+  {
+   "from": 202,
+   "split": 204,
+   "key": [
+    204
+   ]
+  },
+  {
+   "from": 205,
+   "split": 207,
+   "key": [
+    207
+   ]
+  },
+  {
+   "from": 208,
+   "split": 212,
+   "key": [
+    213
+   ]
+  },
+  {
+   "from": 214,
+   "split": 216,
+   "key": [
+    218
+   ]
+  },
+  {
+   "from": 219,
+   "split": 221,
+   "key": [
+    222
+   ]
+  },
+  {
+   "from": 226,
+   "split": 228,
+   "key": [
+    229
+   ]
+  },
+  {
+   "from": 230,
+   "split": 232,
+   "key": [
+    232
+   ]
+  },
+  {
+   "from": 234,
+   "split": 237,
+   "key": [
+    237
+   ]
+  },
+  {
+   "from": 240,
+   "split": 244,
+   "key": [
+    246
+   ]
+  },
+  {
+   "from": 247,
+   "split": 248,
+   "key": [
+    248
+   ]
+  },
+  {
+   "from": 249,
+   "split": 249,
+   "key": [
+    253
+   ]
+  },
+  {
+   "from": 254,
+   "split": 257,
+   "key": [
+    258
+   ]
+  }
+ ],
+ "panels": [
+  {
+   "at": 13,
+   "char": "right",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "chatsim",
+     "app": "Gemini",
+     "items": [
+      {
+       "at": 16,
+       "side": "user",
+       "text": "📷 foto-saya.jpg"
+      },
+      {
+       "at": 23,
+       "side": "user",
+       "text": "Jadikan stiker, latar belakang transparan"
+      },
+      {
+       "at": 27,
+       "side": "ai",
+       "artifact": "stiker.png · latar transparan"
+      }
+     ],
+     "w": 600
+    }
+   ]
+  },
+  {
+   "at": 36,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "assets/img/bukti-gemini.png",
+     "source": "support.google.com · Bantuan Aplikasi Gemini (dicek 16 Des 2026)",
+     "w": 760,
+     "mark": {
+      "at": 49,
+      "rects": [
+       {
+        "x": 66.49,
+        "y": 76.87,
+        "w": 16.78,
+        "h": 6.8
+       },
+       {
+        "x": 12.73,
+        "y": 85.03,
+        "w": 63.17,
+        "h": 6.8
+       }
+      ]
+     },
+     "note": {
+      "at": 55,
+      "text": "ambil objek ke latar transparan",
+      "x": 6,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 59,
+   "char": "left",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Syaratnya",
+     "w": 600,
+     "items": [
+      {
+       "at": 60,
+       "text": "Umur 18 tahun ke atas",
+       "doneAt": 64
+      },
+      {
+       "at": 67,
+       "text": "Akun gratis: ada batas pemakaian",
+       "doneAt": 71,
+       "tone": "warn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 72,
+   "char": "none",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "illus",
+     "name": "sticker-peel",
+     "steps": [
+      75,
+      90,
+      98,
+      118
+     ],
+     "labels": [
+      "foto dari kamera",
+      "latar transparan",
+      "digunting ikut badan",
+      "stiker di chat"
+     ],
+     "w": 820
+    }
+   ],
+   "zoom": 1.2
+  },
+  {
+   "at": 125,
+   "char": "right",
+   "pose": "smartphone",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "download",
+      "color": "accent"
+     },
+     "tag": "LANGKAH 2",
+     "title": "Unduh ke galeri",
+     "text": "tersimpan sebagai PNG transparan",
+     "w": 560
+    }
+   ]
+  },
+  {
+   "at": 130,
+   "char": "none",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "row",
+     "items": [
+      {
+       "kind": "card",
+       "at": 130,
+       "tag": "ANDROID",
+       "title": "Buat › Foto",
+       "w": 460
+      },
+      {
+       "kind": "card",
+       "at": 133,
+       "tag": "IPHONE",
+       "title": "Buat stiker › Gunakan foto",
+       "w": 460
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 144,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "assets/img/bukti-wa.png",
+     "source": "faq.whatsapp.com · Membuat stiker kustom dari foto (Android)",
+     "w": 700,
+     "mark": {
+      "at": 155,
+      "rects": [
+       {
+        "x": 22.0,
+        "y": 87.6,
+        "w": 42.5,
+        "h": 4.3
+       },
+       {
+        "x": 11.5,
+        "y": 91.7,
+        "w": 39.5,
+        "h": 4.3
+       }
+      ]
+     },
+     "note": {
+      "at": 160,
+      "text": "iPhone: Buat stiker › Gunakan foto",
+      "x": 4,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 169,
+   "char": "none",
+   "pose": "smartphone",
+   "items": [
+    {
+     "kind": "ui",
+     "ui": "chat",
+     "app": "Grup keluarga",
+     "items": [
+      {
+       "at": 171,
+       "text": "[stiker dari Gemini]",
+       "side": "out"
+      },
+      {
+       "at": 180,
+       "text": "Siap, Bos! 🫡",
+       "side": "out"
+      }
+     ]
+    }
+   ],
+   "zoom": 1.3
+  },
+  {
+   "at": 184,
+   "char": "left",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "check",
+      "color": "good"
+     },
+     "tag": "OTOMATIS",
+     "title": "Tersimpan di baki stiker",
+     "text": "dipakai lagi kapan saja",
+     "tone": "good",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 196,
+   "char": "none",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "illus",
+     "name": "sticker-peel",
+     "steps": [
+      196,
+      202,
+      204,
+      205
+     ],
+     "labels": [
+      "foto Anda",
+      "Gemini menggunting",
+      "Gemini menggunting",
+      "WhatsApp menempel"
+     ],
+     "w": 600
+    }
+   ],
+   "zoom": 1.2
+  },
+  {
+   "at": 208,
+   "char": "right",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "team",
+      "color": "accent"
+     },
+     "tag": "KIRIM KE",
+     "title": "Grup keluarga",
+     "text": "yang paling rajin kirim stiker",
+     "w": 560
+    }
+   ]
+  },
+  {
+   "at": 219,
+   "char": "none",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "ui",
+     "ui": "comments",
+     "meta": "Episode 2 besok?",
+     "button": "poster / gaya",
+     "buttonAt": 234
+    }
+   ],
+   "zoom": 1.3
+  },
+  {
+   "at": 240,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "SALIN DARI CAPTION",
+     "title": "Kalimat perintah",
+     "text": "\"Ambil orang di foto ini dan jadikan stiker. Tambahkan garis tepi putih tebal. Latar belakang transparan.\"",
+     "tone": "accent",
+     "w": 860
+    }
+   ]
+  },
+  {
+   "at": 254,
+   "char": "right",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "ui",
+     "ui": "profile",
+     "zoom": 1.1
+    }
+   ]
+  }
+ ]
+}
