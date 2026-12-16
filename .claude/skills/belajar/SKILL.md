@@ -132,4 +132,4 @@ Nada laporan: apa adanya. Kalau datanya belum cukup untuk menyimpulkan, katakan 
 ## Batas
 - Jangan mengarang angka, retensi, atau komentar. Metrik yang tidak ada ditulis kosong.
 - Jangan membuka akun orang lain untuk menarik data pribadi; akun pembanding hanya data publik.
-- Jangan memasang label konten AI saat membahas posting Instagram lewat Buffer (aturan proyek) dan jangan menjadwalkan atau mengedit post dari skill ini. Skill ini hanya membaca.
+- Jangan menjadwalkan atau mengedit post dari skill ini; terhadap post, skill ini hanya membaca. Sejak 16 Des 2026 post mesin memakai label AI; catat di kolom Catatan Performa bila sebuah post tidak berlabel, supaya pengaruh label bisa dibandingkan.

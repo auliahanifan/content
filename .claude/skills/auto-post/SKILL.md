@@ -11,11 +11,11 @@ Baca dulu: [mesin.md](references/mesin.md) (loop harian, slot, kuota, kunci bari
 
 **Batas jujur.** Tidak ada pipeline yang menjamin ratusan ribu views. Skill ini hanya memproduksi topik yang permintaannya sudah terlihat di Indonesia, dengan sepuluh detik pertama yang lolos gerbang, lalu mengukur hasilnya lewat `/belajar`. Jangan menulis "pasti viral" di laporan. Tahap sukses yang diukur ada di `mesin.md`.
 
-Pemakaian: `/auto-post [TH-xxx] [--dry] [--sekarang] [--label-ai ya|tidak]`
+Pemakaian: `/auto-post [TH-xxx] [--dry] [--sekarang]`
 - `TH-xxx`: pakai ide itu, lewati pemilihan. Semua gerbang, kuota, dan jeda tetap berlaku.
 - `--dry`: jalankan sampai `video.mp4` final dan caption, berhenti sebelum unggah ke Buffer. Kunci dilepas di akhir; Log mencatat `dry`.
 - `--sekarang`: boleh memakai slot besok (`slot-tayang.mjs --besok`). Hanya bila Aul memintanya di pesannya sendiri untuk putaran ini; run terjadwal tidak pernah memakainya.
-- `--label-ai`: default `tidak` (aturan `CLAUDE.md`). Lihat "Label AI dan suara".
+- Label AI selalu dipasang (aturan `CLAUDE.md` sejak 16 Des 2026); tidak ada argumen untuk mematikannya di run terjadwal. Lihat "Label AI dan suara".
 - Tidak ada argumen untuk menurunkan ambang. Ambang hanya bisa naik lewat tab `Arah`.
 
 ## 0. Slot dulu, baru prasyarat mahal
@@ -85,8 +85,9 @@ Dari tab Naskah (Caption, Hook cadangan), lalu sesuaikan:
 2. Video atau caption yang sama sudah `sending`/`sent`/`scheduled` di kanal itu: jangan posting; lapor.
 3. `upload_asset` (nama dan ukuran byte persis) lalu PUT berkas dengan `curl` ke URL unggahan yang diberikan (jalur ini dipakai run 15 Des dan berhasil `ready`). `list_assets` sampai `ready`; `failed` boleh diunggah ulang sekali.
 4. `create_post` per kanal, `mode: customScheduled`, `dueAt` = slot (zona dari `get_account`), `schedulingType: automatic`, aset sama:
-   - Instagram: `metadata.instagram = { type: "reel", shouldShareToFeed: true, isAiGenerated: <--label-ai> }`.
-   - TikTok: `metadata.tiktok = { title: <judul>, isAiGenerated: <--label-ai> }`.
+   - Instagram: `metadata.instagram = { type: "reel", shouldShareToFeed: true, isAiGenerated: true }`.
+   - TikTok: `metadata.tiktok = { title: <judul>, isAiGenerated: true }`.
+   - Sesudah `get_post`, pastikan label tersimpan (`isAiGenerated` true di metadata yang dikembalikan). Bila label tidak tersimpan, jangan mengedit atau menghapus post; tulis di baris pertama laporan dan di Log supaya Aul bisa memperbaikinya sebelum jam tayang.
 5. `get_post` tiap post sampai `scheduled` (selang 30 detik, maksimal ±5 menit). `error`: baca pesannya; buat ulang hanya bila kanal itu tidak punya post `scheduled`/`sending`/`sent` dari video ini, maksimal sekali. Jangan pernah mengedit atau menghapus post lain.
 6. Satu platform sukses dan satu gagal: laporkan apa adanya.
 
@@ -94,11 +95,11 @@ Dari tab Naskah (Caption, Hook cadangan), lalu sesuaikan:
 - Talking Head (baca ulang sebelum menulis): Status `posting` bila minimal satu post `scheduled`/`sent`. Kolom `Mesin` diganti `tayang <dueAt WIB> buffer ig:<postId> tt:<postId> | langkah <detik> dtk | cetakan <A-E> | bukti <views> | <folder>`; `/belajar` mencocokkan post dan mengelompokkan hasil lewat kolom ini. Angka skor tidak diubah.
 - Tab `Log`: satu baris per putaran apa pun hasilnya (format di `mesin.md`).
 - Git: commit hanya `dates/<tgl>/<slug>/` (tanpa `out/`) ke branch sesi, push. Jangan ke `main`, jangan berkas lain.
-- Laporan (ringkas, Bahasa Indonesia): ID, topik, klaster, cetakan, nilai akhir (Skor Total + bobot Arah), bukti permintaan (views + link), durasi, detik langkah pertama, slot, ID post per platform dan statusnya, label AI, kandidat gugur dan alasannya, ide "menunggu rekaman" atau "menunggu Aul", folder video.
+- Laporan (ringkas, Bahasa Indonesia): ID, topik, klaster, cetakan, nilai akhir (Skor Total + bobot Arah), bukti permintaan (views + link), durasi, detik langkah pertama, slot, ID post per platform dan statusnya, label AI terpasang atau tidak, kandidat gugur dan alasannya, ide "menunggu rekaman" atau "menunggu Aul", folder video.
 
 ## Label AI dan suara
-- `--label-ai` default `tidak` (aturan `CLAUDE.md`); skill tidak mengubah aturan itu. Selalu tulis di laporan label yang dipakai, dan bahwa kebijakan Meta 2 Des 2026 mewajibkan label untuk audio realistis buatan AI; post yang wajib berlabel tetapi tidak dilabeli bisa tidak direkomendasikan ke non-follower (`dates/2026-12-14/label-ai-instagram/`). Dengan 3 post sehari risiko ini berlipat; keputusan di Aul.
-- Suara Reza adalah suara stok, bukan suara Aul. Selama itu, naskah mode otomatis **tidak** mengucapkan "Saya Aulia." (penonton akan mengira itu suara Aul); nama Aulia tampil sebagai teks di layar pada detik 3-6, dan caption memuat baris suara AI di atas.
+- **Label AI dipasang di setiap post** (`isAiGenerated: true` di Instagram dan TikTok). Aulia, 16 Des 2026: "its fine pakai label AI". Alasannya kebijakan Meta 2 Des 2026: audio realistis buatan AI yang wajib berlabel tetapi tidak dilabeli bisa membuat post tidak direkomendasikan ke non-follower, dan risikonya berlipat pada 3 post sehari (`dates/2026-12-14/label-ai-instagram/`).
+- Suara Reza adalah suara stok, bukan suara Aul. Selama itu, naskah mode otomatis **tidak** mengucapkan "Saya Aulia." (penonton akan mengira itu suara Aul); nama Aulia tampil sebagai teks di layar pada detik 3-6, dan caption memuat baris suara AI.
 
 ## Tanpa manusia: jangan bertanya
 Run terjadwal tidak punya orang yang menjawab. Pertanyaan di akhir run berarti slot kosong dan sesi menggantung (run 15 Des berhenti dengan pertanyaan setelah 17 menit dan ±US$10). Semua keputusan ikut tabel di `mesin.md`. Laporan boleh berisi saran untuk Aul, tetapi tidak menunggu jawaban.

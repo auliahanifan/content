@@ -43,23 +43,33 @@ Batas jujur: tidak ada pipeline yang menjamin ratusan ribu views. Yang bisa dija
 
 ±US$10 per putaran yang sampai render (run 15 Des US$9,81). Tiga putaran sehari ±US$30, ±US$900 per 30 hari, ditambah ElevenLabs (±1.200-1.600 karakter per video) dan kredit instan.ai (±1 per kata kunci; saldo 178 pada 16 Des, perburuan harian ±8-14 kredit, jadi saldo habis dalam ±2-3 minggu bila tidak diisi). Putaran yang `LEWATI` di langkah slot hampir tanpa biaya.
 
-## 6. Routine yang perlu diubah (hanya bisa diubah dari chat utama)
+## 6. Routine (Claude Code cloud, bukan routine Claude Duet)
 
-Prompt routine dibuat pendek supaya skill yang memegang aturan, bukan prompt.
+Aulia, 16 Des 2026: jadwal disetujui, "pakai claude cloud bukan di duet". Routine yang sekarang ada (dibaca 16 Des lewat daftar routine akun):
+- `Auto post harian jam 7` (`trig_011GacCkbej8ecfTtZrXxMXM`): routine Claude Code cloud, cron `CRON_TZ=Asia/Jakarta 0 7 * * *`, aktif. Sesinya mendapat repo `auliahanifan/content` dan environment `env_01USB7w9HyUsJDd8KLW3ghzW`; render berhasil di sana pada 15 Des, jadi environment itu yang dipakai. Prompt lama memaksa `TEMPO=1.25` dan tanpa label AI.
+- `Belajar harian` (`trig_01E1ZtTbXH6k6Lggj6MrMpnQ`): routine Claude Code cloud, cron `CRON_TZ=Asia/Jakarta 45 9 * * *`, aktif, tetapi **tanpa repo dan tanpa konektor**, jadi gagal tiap hari.
+- `Morning brief` dan `Heartbeat` adalah routine Claude Duet (bukan bagian mesin; tidak disentuh).
 
-**/belajar harian**, cron `CRON_TZ=Asia/Jakarta 30 4 * * *`, wajib dengan repo `github.com/auliahanifan/content` dan konektor Buffer, Google Sheets, Google Drive, instan:
-> Jalankan skill /belajar di repo ini dari branch main terbaru, sebagai run terjadwal tanpa manusia: tarik dan segarkan angka post dari Buffer, tulis tab Performa, Pelajaran, dan Arah, lalu commit usulan perubahan skill ke branch sesi ini (jangan push ke main). Jangan bertanya; ikuti aturan run terjadwal di skill. Laporan ringkas dalam Bahasa Indonesia.
+Pengaturan yang dipakai (permission mode `auto`, repo `https://github.com/auliahanifan/content`, environment `env_01USB7w9HyUsJDd8KLW3ghzW`, sesi baru tiap kali jalan):
 
-**/auto-post**, tiga cron `CRON_TZ=Asia/Jakarta 30 5 * * *`, `30 10 * * *`, `30 15 * * *` (atau satu cron `30 5,10,15 * * *`), repo yang sama, konektor Buffer, Google Sheets, Google Drive, instan, ElevenLabs:
-> Jalankan skill /auto-post di repo ini dari branch main terbaru, sebagai run terjadwal tanpa manusia. Ikuti .claude/skills/auto-post/SKILL.md dan references/mesin.md apa adanya: jangan bertanya, jangan menurunkan ambang, jangan mengubah kode atau skill, tanpa label AI. Commit hanya folder dates/<tanggal>/<slug> ke branch sesi ini. Laporan ringkas dalam Bahasa Indonesia.
+| Routine | Cron | Konektor |
+|---|---|---|
+| `Mesin: belajar harian` (ganti `Belajar harian`) | `CRON_TZ=Asia/Jakarta 30 4 * * *` | Buffer, Google Sheets, Google Drive, instan |
+| `Mesin: auto-post` (ganti `Auto post harian jam 7`) | `CRON_TZ=Asia/Jakarta 30 5,10,15 * * *` | Buffer, Google Sheets, Google Drive, instan, ElevenLabs |
 
-Hapus `TEMPO=1.25` dari prompt lama (biarkan bawaan `tts.sh`, 1,1); aturan suara ada di skill.
+Prompt `Mesin: belajar harian`:
+> Jalankan skill /belajar di repo ini dari branch main terbaru, sebagai run terjadwal tanpa manusia: tarik dan segarkan angka post dari Buffer, tulis tab Performa, Pelajaran, Arah, dan Log, lalu commit usulan perubahan skill ke branch sesi ini (jangan push ke main). Jangan bertanya; ikuti aturan run terjadwal di skill. Laporan ringkas dalam Bahasa Indonesia.
+
+Prompt `Mesin: auto-post`:
+> Jalankan skill /auto-post di repo ini dari branch main terbaru, sebagai run terjadwal tanpa manusia. Ikuti .claude/skills/auto-post/SKILL.md dan references/mesin.md apa adanya: jangan bertanya, jangan menurunkan ambang, jangan mengubah kode atau skill, pasang label AI di Instagram dan TikTok. Commit hanya folder dates/<tanggal>/<slug> ke branch sesi ini. Laporan ringkas dalam Bahasa Indonesia.
+
+Urutan aman: gabungkan branch ke `main` dulu, baru ubah routine. Bila routine diubah sebelum digabung, run akan membaca skill lama dengan prompt baru.
 
 ## 7. Kritik ulang (peninjau independen, 16 Des 2026)
 
 Peninjau yang tidak ikut menulis menyimulasikan satu putaran `/auto-post` 10.30 dan satu `/belajar` 05.00 hanya dari teks skill, dan mencoba membobol skrip. 40 temuan; yang diperbaiki di branch ini antara lain: kolom "Catatan review" yang dirujuk ternyata tidak ada di Talking Head (diganti kolom `Mesin`); `slot-tayang.mjs` lolos saat berkas post kosong atau terbungkus (sekarang gagal keras, `--kanal` wajib, hanya slot hari ini, jam divalidasi); `cek-awal --naskah` bisa dibobol dengan `Langkah pertama: Saya Aulia.` atau kalimat yang sama dengan hook, dan varian ejaan ("sama saja", "gak kerasa bedanya", "butuh paket Pro") lolos (semua sekarang gagal, diuji); payoff video bisa diisi sembarang (sekarang dicocokkan ke `langkahPertama`); review brand tidak menggugurkan; skor naskah dihukum uji buta; perburuan bisa berulang tiga kali sehari; tes suara berbayar sebelum cek slot; path `words.py` salah; logo putih Katanya Nyatanya tidak ada; suara stok mengucapkan "Saya Aulia".
 
-Yang tidak diubah dan perlu keputusan Aul: label AI (aturan proyek "jangan pasang label AI" vs kebijakan Meta untuk audio realistis), dan apakah 3 post sehari sepadan dengan biayanya.
+Sesudah itu Aul memutuskan label AI dipasang (16 Des 2026, aturan `CLAUDE.md` diubah). Yang masih keputusan Aul: apakah 3 post sehari sepadan dengan biayanya.
 
 ## 8. Yang belum teruji
 

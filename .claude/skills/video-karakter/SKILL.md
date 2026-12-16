@@ -64,6 +64,6 @@ Kanvas v4 Tactile Explainer (dunia Paper Cutout + 1-2 adegan metafora per video 
 - Bahasa: sentence case, "saya/Anda", tanpa em dash. Teks elemen ringkas (headline sudah memuat ucapan).
 - Jangan meniru tampilan akun lain (palet, header, gaya avatar). Prinsipnya yang dipakai; identitas Aulia tetap: palet faceless Aulia, Pixel Aulia, logo seri.
 - Pengguna memutuskan; jangan hapus/komit apa pun tanpa diminta. `.env` di-gitignore.
-- Posting Instagram (Buffer): **jangan pasang label konten AI** (`isAiGenerated` false). Keterangan suara AI cukup di caption bila naskah memuatnya.
+- Posting Instagram dan TikTok (Buffer): **pasang label konten AI** (`isAiGenerated` true, aturan `CLAUDE.md` sejak 16 Des 2026), dan caption tetap memuat "Suara pada video ini dibuat dengan AI.".
 - Container cloud: `scripts/run.mjs` otomatis memakai Chromium di `/opt/pw-browsers`; di Mac Remotion mengunduh Chrome Headless Shell sendiri sekali.
 - Aset Vol. 5 (mulut bicara, kedip) belum ada; promptnya di `assets/pixel-aulia/prompts-vol5.md`.
