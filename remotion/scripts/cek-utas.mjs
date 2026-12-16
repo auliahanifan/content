@@ -46,9 +46,9 @@ const semua = posts.join('\n');
 // 2. kejujuran dan janji atas nama Aulia
 const janji = [
   [/\b(komen|komentar|tulis|reply|balas)\b[^.\n]{0,40}\b(nanti|ntar|aku|gue|gua|gw|saya|kami)\b[^.\n]{0,20}\b(kirim|dm|send|japri)/i, 'umpan "komen X nanti saya kirim"; mesin tidak bisa mengirim pesan pribadi'],
-  [/\b(dm|japri|direct message|chat (saya|aku|gue)|hubungi (saya|aku)|wa saya|whatsapp)\b/i, 'meminta pesan pribadi ke Aulia; mesin tidak bisa membalas atas nama Aulia'],
-  [/\b(ketemu(an)? (di|sama|bareng|saya|aku|langsung)|ketemuan|ngopi|kopdar|ikutan|meetup|konsultasi|consult\w*|diundang|open (slot|consultation)|sesi 1-on-1|saya tunggu|daftar(kan)? diri|link pendaftaran)\b/i, 'tawaran waktu, pertemuan, atau konsultasi dengan Aulia; itu hanya boleh Aulia tulis sendiri'],
-  [/\b(kelas|privat|kuota|jasa|harga(nya)? (jasa|kelas)|saya bantu (pasang|bikin|setup))\b/i, 'tawaran jasa atau kelas Aulia'],
+  [/\b(dm|japri|direct message|chat (saya|aku|gue)|hubungi (saya|aku)|(wa|whatsapp) (saya|aku|ke saya|ke aku))\b|\b(kirim|chat|hubungi|kontak)\b[^.\n]{0,20}\b(wa|whatsapp)\b[^.\n]{0,20}\b(saya|aku)\b/i, 'meminta pesan pribadi ke Aulia; mesin tidak bisa membalas atas nama Aulia'],
+  [/\b(ketemu(an)? (di|sama|bareng|saya|aku|langsung)|ketemuan|ngopi|kopdar|ikutan|meetup|konsultasi|consult\w*|diundang|open (slot|consultation)|sesi 1-on-1|saya tunggu|nongkrong|sharing\s?(session|sesi)|(saya|aku) mau sharing|daftar(kan)? diri|link pendaftaran)\b/i, 'tawaran waktu, pertemuan, atau konsultasi dengan Aulia; itu hanya boleh Aulia tulis sendiri'],
+  [/\b(kelas|privat|jasa)\b[^.\n]{0,30}\b(saya|aku|kami)\b|\b(saya|aku|kami)\b[^.\n]{0,30}\b(buka|bikin|adakan|ngadain|tawarkan)\b[^.\n]{0,20}\b(kelas|privat|jasa|mentoring)\b|\bkuota\b[^.\n]{0,15}\b(terbatas|tinggal|sisa|peserta|orang)\b|harga(nya)? (jasa|kelas)|saya bantu (pasang|bikin|setup)/i, 'tawaran jasa atau kelas Aulia'],
   [/\bsaya\b[^.\n]{0,40}\b(jam \d|besok|hari ini|minggu (ini|depan)|di (kafe|cafe|kantor|kampus))/i, 'menyebut jadwal atau keberadaan Aulia'],
   [/\b(saya|kami|aku)\b[^.\n]{0,25}\b(kasih|bagi(kan)?|berikan)\b[^.\n]{0,25}\b(giveaway|hadiah|voucher|diskon)\b|\bgiveaway\b/i, 'giveaway, hadiah, atau diskon atas nama Aulia'],
   [/link di bio/i, '"link di bio"; mesin tidak mengatur isi bio'],

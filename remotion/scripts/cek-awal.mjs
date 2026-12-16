@@ -294,8 +294,11 @@ if (isKanvas) {
 
 // 3b. video /auto-post (storyboard.otomatis): suara terkunci dan aset nama di penutup
 const mesin = process.env.MESIN === '1'; // diset /auto-post: video mesin wajib lewat cek suara dan aset nama
-if (mesin && sb && !sb.otomatis) out('GAGAL', 'MESIN=1 tetapi storyboard tanpa "otomatis": true; video /auto-post wajib menandainya');
-if (sb?.otomatis || mesin) {
+// cek suara dan aset nama hanya untuk folder video; mode --naskah (teks) tidak punya storyboard
+const modeVideo = naskahArg === undefined;
+if (modeVideo && mesin && !sb) out('GAGAL', 'MESIN=1 tetapi folder video tanpa storyboard.json');
+if (modeVideo && mesin && sb && !sb.otomatis) out('GAGAL', 'MESIN=1 tetapi storyboard tanpa "otomatis": true; video /auto-post wajib menandainya');
+if (modeVideo && sb && (sb.otomatis || mesin)) {
   const sv = sb.suara;
   if (!['aulia', 'stok'].includes(sv)) out('GAGAL', 'storyboard.otomatis tanpa "suara": "aulia" atau "stok" (jenis suara yang dipakai TTS)');
   else {
