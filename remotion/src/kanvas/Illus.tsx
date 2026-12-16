@@ -9,7 +9,7 @@ import {A, bigCard, cardSkin, FONT_HEAD, K, SHADOW} from './theme';
  * Ilustrasi vektor beranimasi untuk panggung kanvas. Tiap ilustrasi digerakkan oleh `steps` (indeks kata):
  * tahap ke-n mulai saat kata steps[n] diucapkan. Semua digambar dengan kode (SVG/CSS), tanpa aset.
  */
-export type IllusName = 'flipbook' | 'recipe-code' | 'render' | 'skill-folder' | 'tiers' | 'screenrec' | 'doors' | 'recipe-kitchen' | 'mold' | 'snap' | 'effort-dial' | 'toc' | 'label-gate';
+export type IllusName = 'flipbook' | 'recipe-code' | 'render' | 'skill-folder' | 'tiers' | 'screenrec' | 'doors' | 'recipe-kitchen' | 'mold' | 'snap' | 'effort-dial' | 'toc' | 'label-gate' | 'sticker-peel';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
@@ -669,9 +669,67 @@ const LabelGate: React.FC<{steps?: number[]; start: number; labels?: string[]}> 
   );
 };
 
+
+/* ---------- sticker-peel: foto berlatar ramai → latar hilang (kotak-kotak transparan) → tepi putih, jadi stiker di chat. 0: foto masuk · 1: latar terkelupas · 2: tepi putih stiker · 3: stiker terkirim di chat ---------- */
+const StickerPeel: React.FC<{steps?: number[]; start: number; labels?: string[]}> = ({steps, start, labels}) => {
+  const frame = useCurrentFrame();
+  const atRaw = useSteps(steps, start);
+  const at = (n: number) => Math.min(atRaw(n), 1e9);
+  const L = labels ?? [];
+  const enter = useSpringAt(at(0), {damping: 13, stiffness: 150, mass: 0.7});
+  const peel = interpolate(frame, [at(1), at(1) + 22], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)});
+  const outline = useSpringAt(at(2), {damping: 10, stiffness: 200, mass: 0.6});
+  const send = useSpringAt(at(3), {damping: 13, stiffness: 140, mass: 0.8});
+  const chk = 'repeating-conic-gradient(#D9D2C3 0% 25%, #FBF6EA 0% 50%) 0 0 / 36px 36px';
+  const label = send > 0.05 ? (L[3] ?? 'stiker WA') : outline > 0.05 ? (L[2] ?? 'tepi putih') : peel > 0.05 ? (L[1] ?? 'latar transparan') : (L[0] ?? 'foto biasa');
+  const figScale = 1 - send * 0.38;
+  const figX = send * 120;
+  const figY = send * 120;
+  const ow = outline * 9;
+  const shadow = `0 0 0 ${ow}px #FFFFFF`;
+  return (
+    <div style={{position: 'relative', width: 600, height: 560, fontFamily: FONT_HEAD}}>
+      {/* chat WhatsApp generik */}
+      <div style={{position: 'absolute', left: 40, top: 40, width: 520, height: 470, borderRadius: 28, background: '#E8DFD3', boxShadow: SHADOW, opacity: send, transform: `translateY(${(1 - send) * 40}px)`}}>
+        <div style={{height: 64, borderRadius: '28px 28px 0 0', background: K.good, display: 'flex', alignItems: 'center', padding: '0 22px', gap: 12}}>
+          <div style={{width: 38, height: 38, borderRadius: 19, background: K.goodSoft}} />
+          <span style={{fontFamily: FONT_BODY, fontSize: 26, fontWeight: 800, color: '#FFFFFF'}}>Grup keluarga</span>
+        </div>
+        <div style={{position: 'absolute', left: 22, top: 90, padding: '12px 18px', borderRadius: 16, background: '#FFFFFF', fontFamily: FONT_BODY, fontSize: 24, color: K.ink}}>Ada yang lihat kucingku?</div>
+      </div>
+      {/* kartu foto */}
+      <div style={{position: 'absolute', left: 120 + figX, top: 60 + figY, width: 360, height: 430, opacity: Math.min(1, enter * 1.6), transform: `translateY(${(1 - enter) * 60}px) rotate(${(1 - enter) * -5 + outline * -4}deg) scale(${figScale})`, transformOrigin: '100% 100%'}}>
+        {/* latar transparan (kotak-kotak) */}
+        <div style={{position: 'absolute', inset: 0, borderRadius: 20, background: chk, opacity: peel * (1 - outline)}} />
+        {/* latar foto ramai, terkelupas dari kanan atas */}
+        <div style={{position: 'absolute', inset: 0, borderRadius: 20, overflow: 'hidden', boxShadow: SHADOW, opacity: 1 - peel, transform: `translate(${peel * 120}px, ${-peel * 80}px) rotate(${peel * 18}deg)`, transformOrigin: '0% 100%'}}>
+          <div style={{position: 'absolute', inset: 0, background: `linear-gradient(180deg, #9CC9D3 0%, #CFE3E2 55%, #8DB37A 55%, #6F9A5E 100%)`}} />
+          <div style={{position: 'absolute', right: 40, top: 40, width: 60, height: 60, borderRadius: 30, background: K.sun}} />
+          <div style={{position: 'absolute', left: 20, top: 150, width: 90, height: 90, borderRadius: 45, background: '#5E8F52'}} />
+          <div style={{position: 'absolute', right: 10, top: 170, width: 70, height: 110, borderRadius: 12, background: '#B08B63'}} />
+        </div>
+        {/* objek: kucing sederhana */}
+        <div style={{position: 'absolute', left: 90, top: 140, width: 180, height: 250}}>
+          <div style={{position: 'absolute', left: 20, top: 90, width: 140, height: 150, borderRadius: '70px 70px 40px 40px', background: K.warn, boxShadow: shadow}} />
+          <div style={{position: 'absolute', left: 30, top: 10, width: 120, height: 105, borderRadius: 55, background: K.warn, boxShadow: shadow}} />
+          <div style={{position: 'absolute', left: 34, top: -8, width: 0, height: 0, borderLeft: '22px solid transparent', borderRight: '22px solid transparent', borderBottom: `38px solid ${K.warn}`}} />
+          <div style={{position: 'absolute', left: 102, top: -8, width: 0, height: 0, borderLeft: '22px solid transparent', borderRight: '22px solid transparent', borderBottom: `38px solid ${K.warn}`}} />
+          <div style={{position: 'absolute', left: 58, top: 50, width: 14, height: 18, borderRadius: 7, background: K.ink}} />
+          <div style={{position: 'absolute', left: 108, top: 50, width: 14, height: 18, borderRadius: 7, background: K.ink}} />
+          <div style={{position: 'absolute', left: 82, top: 76, width: 16, height: 10, borderRadius: 5, background: K.bad}} />
+        </div>
+      </div>
+      {/* label tahap */}
+      <div style={{position: 'absolute', left: 0, right: 0, top: 512, textAlign: 'center'}}>
+        <span style={{display: 'inline-block', padding: '8px 22px', borderRadius: 999, background: K.card, boxShadow: SHADOW, fontSize: 30, fontWeight: 800, color: K.ink}}>{label}</span>
+      </div>
+    </div>
+  );
+};
+
 const useSpringAtToc = (start: number) => useSpringAt(start);
 
-export const ILLUS_W: Record<IllusName, number> = {flipbook: 600, 'recipe-code': 620, render: 640, 'skill-folder': 600, tiers: 940, screenrec: 340, doors: 940, 'recipe-kitchen': 600, mold: 600, snap: 600, 'effort-dial': 600, toc: 600, 'label-gate': 600};
+export const ILLUS_W: Record<IllusName, number> = {flipbook: 600, 'recipe-code': 620, render: 640, 'skill-folder': 600, tiers: 940, screenrec: 340, doors: 940, 'recipe-kitchen': 600, mold: 600, snap: 600, 'effort-dial': 600, toc: 600, 'label-gate': 600, 'sticker-peel': 600};
 
 export const Illus: React.FC<{name: IllusName; steps?: number[]; start: number; labels?: string[]}> = ({name, steps, start, labels}) => {
   switch (name) {
@@ -701,6 +759,8 @@ export const Illus: React.FC<{name: IllusName; steps?: number[]; start: number; 
       return <Snap steps={steps} start={start} labels={labels} />;
     case 'label-gate':
       return <LabelGate steps={steps} start={start} labels={labels} />;
+    case 'sticker-peel':
+      return <StickerPeel steps={steps} start={start} labels={labels} />;
   }
 };
 
