@@ -683,8 +683,8 @@ const StickerPeel: React.FC<{steps?: number[]; start: number; labels?: string[]}
   const chk = 'repeating-conic-gradient(#D9D2C3 0% 25%, #FBF6EA 0% 50%) 0 0 / 36px 36px';
   const label = send > 0.05 ? (L[3] ?? 'stiker WA') : outline > 0.05 ? (L[2] ?? 'tepi putih') : peel > 0.05 ? (L[1] ?? 'latar transparan') : (L[0] ?? 'foto biasa');
   const figScale = 1 - send * 0.38;
-  const figX = send * 120;
-  const figY = send * 120;
+  const figX = send * 40;
+  const figY = send * -30;
   const ow = outline * 9;
   const shadow = `0 0 0 ${ow}px #FFFFFF`;
   return (
