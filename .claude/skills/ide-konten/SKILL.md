@@ -17,6 +17,7 @@ Bila tab `Pelajaran` ada, baca baris berstatus `indikasi`/`terbukti` yang Dipaka
 Pola yang sudah terlihat di akun ini (per 14 Des 2026, indikasi; cek `Pelajaran` untuk versi terbaru):
 - Topik cara hemat atau bikin sendiri yang bisa langsung dicoba menghasilkan simpan 12 sampai 47 per 1.000 views di Instagram dan jadi post TikTok terbaik. Berita AI murni (fitur baru, ketentuan platform, insiden) hanya di sekitar median atau di bawahnya.
 - Karena itu, ide berita tetap boleh, tetapi tulis di Sudut Aul **satu langkah praktik yang bisa disimpan** (aturan, prompt, atau pengaturan), bukan hanya penjelasan apa yang berubah.
+- Per 16 Des 2026: video AI Indonesia 100 rb+ yang diukur semuanya memakai alat yang sudah dipegang banyak orang (ChatGPT, Claude gratis, Gmail, HP) dan memperlihatkan langkah atau hasil di sekitar detik 10. Ide yang hanya berlaku untuk pelanggan paket tertentu (Pro, Team, Max) atau butuh istilah teknis (API, token) harus menulis segmennya di Hook, dan biasanya kalah. Ide berita hanya lolos bila langkah praktiknya bisa diucapkan sebelum detik 10; tulis kalimat langkah itu di Sudut Aul. Dalam satu batch, minimal 4 dari 5 ide teratas berupa cara bikin atau cara pakai. Dasar: `dates/2026-12-15/riset-retensi-10-detik.md`.
 - Instagram dan TikTok bisa menilai topik yang sama berlawanan. Catat platform tujuan di Kenapa bisa viral bila ide dibuat untuk salah satunya.
 
 **Jenis isi menentukan views (riset 15 Des 2026, `dates/2026-12-15/riset-hisvill-semua-reels.md`, 69 reels @hisvill + 26 reels Aulia).** Arah yang sama di dua akun:

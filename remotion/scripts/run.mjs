@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Pakai (dari folder remotion/):
 //   pnpm studio <folder-video>                    buka Remotion Studio untuk video itu
-//   pnpm render <folder-video> [--draft] [nama]   render ke <folder-video>/out/<nama|video>.mp4
+//   pnpm render <folder-video> [--draft] [--paksa] [nama]   render ke <folder-video>/out/<nama|video>.mp4 (berhenti bila cek-awal gagal, kecuali --paksa)
 //   pnpm still  <folder-video> <detik|f<frame>>... PNG per titik waktu ke <folder-video>/out/stills/
 // <folder-video> = dates/<YYYY-MM-DD>/<slug> (relatif ke root repo atau absolut), berisi storyboard.json.
 import {spawnSync} from 'node:child_process';
@@ -38,6 +38,16 @@ if (missing.size) {
   if (cmd !== 'studio') process.exit(1);
 }
 
+// gerbang sepuluh detik pertama (dates/2026-12-15/riset-retensi-10-detik.md). render berhenti bila gagal;
+// still dan studio hanya memperingatkan supaya draf tetap bisa dilihat. Lewati dengan --paksa (catat alasannya).
+if (cmd !== 'studio') {
+  const cek = spawnSync(process.execPath, [path.join(here, 'scripts', 'cek-awal.mjs'), dir], {stdio: 'inherit'});
+  if (cek.status !== 0 && cmd === 'render' && !rest.includes('--paksa')) {
+    console.error('\nRender dihentikan: sepuluh detik pertama belum lolos (lihat di atas). Perbaiki naskah/storyboard, atau tambah --paksa bila sengaja menguji versi lama.');
+    process.exit(1);
+  }
+}
+
 // public/video -> folder video aktif
 const link = path.join(here, 'public', 'video');
 fs.rmSync(link, {force: true, recursive: false});
@@ -63,7 +73,7 @@ else if (cmd === 'render') {
   const draft = rest.includes('--draft');
   const name = rest.find((a) => !a.startsWith('--')) ?? (draft ? 'draft' : 'video');
   const quality = draft ? ['--scale=0.5', '--crf=28'] : ['--crf=16'];
-  run(['render', 'src/index.ts', 'Video', path.join(outDir, `${name}.mp4`), ...quality, ...browserArgs, ...rest.filter((a) => a.startsWith('--') && a !== '--draft')]);
+  run(['render', 'src/index.ts', 'Video', path.join(outDir, `${name}.mp4`), ...quality, ...browserArgs, ...rest.filter((a) => a.startsWith('--') && a !== '--draft' && a !== '--paksa')]);
 } else if (cmd === 'still') {
   const times = rest.length ? rest : ['0'];
   fs.mkdirSync(path.join(outDir, 'stills'), {recursive: true});

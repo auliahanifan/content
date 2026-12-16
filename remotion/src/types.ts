@@ -200,7 +200,8 @@ export type KLine = {from: number; to?: number; split?: number; key?: number[]; 
 export type Storyboard = {
   style?: 'kanvas' | 'game'; // default: kanvas bila ada `panels`, game bila ada `scenes`
   character?: 'paper' | 'bold' | 'pixel'; // kanvas: paket karakter, default paper (Paper Cutout Aulia)
-  hook?: {until: number; items?: KEl[]; reveal?: 'full' | 'words'}; // kanvas: hook teks raksasa sampai kata `until`, dengan benda kunci. reveal 'full' (default sejak 15 Des 2026): kalimat hook utuh terbaca sejak frame 0; 'words': jatuh per kata mengikuti suara
+  hook?: {until: number; items?: KEl[]; reveal?: 'full' | 'words'}; // kanvas: hook teks raksasa sampai kata `until`, dengan benda kunci. reveal 'full' (default sejak 15 Des 2026): kalimat hook utuh terbaca sejak frame 0, benda kunci awal juga sudah ada di frame 0; 'words': jatuh per kata mengikuti suara
+  payoff?: number; // indeks kata langkah/hasil pertama; remotion/scripts/cek-awal.mjs menggagalkan render bila > 10 dtk (sejak 16 Des 2026)
   topic?: string; // chip header kanvas, mis. "Bukan Sulap · dasar agent"
   lines?: KLine[]; // kanvas: headline (pengganti caption kata per kata)
   panels?: KPanel[]; // kanvas: isi panggung

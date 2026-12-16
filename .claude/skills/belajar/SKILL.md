@@ -86,6 +86,7 @@ Hasil tahap ini per perbandingan: kelompok A vs B, n masing-masing, selisih medi
 Untuk satu post tembus atau gagal, tulis:
 - **Corong:** jangkauan → tahan 3 detik → durasi tonton → selesai → aksi (share/simpan/follow/komentar). Tunjuk satu titik patah terbesar dibanding median akun.
 - **Penyebab paling mungkin**, urut peluang, dengan bukti dari naskah/video (hook yang tayang, kalimat tempat orang berhenti bila grafik retensi tersedia, panjang, tempo, tutup).
+- **Kalimat di titik pergi (otomatis, tanpa screenshot):** bila video punya `dates/<tgl>/<slug>/tts/words.json`, jalankan dari root repo `node remotion/scripts/cek-awal.mjs dates/<tgl>/<slug> --avg <averageTimeWatched Buffer>`. Keluarannya kalimat yang sedang terucap di detik rata-rata tonton, plus kata penarik janji dan waktu langkah pertama. Tulis kalimat itu di Catatan tab Performa (`pergi di: "..."`). Bila kalimatnya syarat, batasan, bantahan hook, atau rujukan sumber, titik patahnya `hook` (janji ditarik kembali), bukan `tubuh`. Dasar: `dates/2026-12-15/riset-retensi-10-detik.md`.
 - **Apa yang diuji ulang**: satu perubahan tunggal (hook lain, topik sama; potong 15 detik; gaya visual lain) dan di naskah mana. Naskah yang tembus diproduksi ulang dalam 1-2 minggu dengan visual berbeda (aturan di `naskah`).
 
 ## 6. Tulis ke sheet

@@ -7,7 +7,7 @@ description: Tulis dan uji hook (3 detik pertama) Reels/TikTok Aulia Rahman dari
 
 Hook menentukan apakah orang berhenti scroll. Skill ini menggantikan tahap "asah hook" yang dulu tersebar di `naskah`. `naskah` dan `auto-post` memanggil skill ini; jalankan juga sendiri bila hook terasa lemah.
 
-Baca dulu [data-hisvill.md](references/data-hisvill.md): hook yang menang, yang sepi, dan set kalibrasi. Bila tab `Pelajaran` dan `Performa` di sheet (link di `CLAUDE.md`) ada, baca barisnya yang menyebut hook; angka akun Aulia sendiri mengalahkan data akun pembanding.
+Baca dulu [data-hisvill.md](references/data-hisvill.md): hook yang menang, yang sepi, dan set kalibrasi. Lalu `dates/2026-12-15/riset-retensi-10-detik.md`: di akun Aulia sendiri penonton TikTok pergi di detik 7-17, tepat saat kalimat 2-4 menarik kembali janji hook. Bila tab `Pelajaran` dan `Performa` di sheet (link di `CLAUDE.md`) ada, baca barisnya yang menyebut hook; angka akun Aulia sendiri mengalahkan data akun pembanding.
 
 Input: topik, ID `TH-xxx`, atau naskah. Perlu juga lembar fakta (tab `Fakta`) bila hook memuat klaim. Tanpa lembar fakta, hook tidak boleh memuat angka, tanggal, atau klaim fitur.
 
@@ -36,7 +36,7 @@ Median akun 9.726. Empat pola pertama jauh di atasnya; semuanya **menyambung ke 
 8. **Tenggat + tindakan.** "Sebelum 17 Desember, cek satu pengaturan ini di akun Team Anda." Untuk berita bertanggal. Pola rugi hanya bila bersumber (`aulia-brand` aturan 5: bukan rasa takut sebagai pengganti alasan). Belum teruji di data; perlakukan sebagai hipotesis dan kirim ke uji A/B.
 9. **Perintah fisik atau kontras pendek**, bila punya gambar kuat: "Matikan wifi. Notulen AI ini tetap jalan." Belum teruji di data.
 
-Hook yang **dilarang** karena terbukti di bawah median akun: pertanyaan tentang kebingungan atau kebiasaan tanpa hadiah ("Berapa jam kamu habis...?", "Sering lihat 7B dan bingung artinya?"), pengumuman fitur ("X sekarang bisa Y", median 9,7 rb), peringatan risiko tanpa tindakan ("Kamu kasih AI akses... lalu dia ambil kode OTP"), skenario simulasi di luar niche, adegan atau suasana tanpa taruhan ("Jumat jam tiga, ...bekerja sendiri"), nama produk asing sebagai kata pertama tanpa penjelasan, kalimat kabur ("Jutaan program gratis ada di satu tempat"), dan hook berita bertanggal tanpa hadiah ("Sejak 7 Oktober, paket X menyertakan Y", 200-900 views di akun Aulia).
+Hook yang **dilarang** karena terbukti di bawah median akun: pertanyaan tentang kebingungan atau kebiasaan tanpa hadiah ("Berapa jam kamu habis...?", "Sering lihat 7B dan bingung artinya?"), pengumuman fitur ("X sekarang bisa Y", median 9,7 rb), peringatan risiko tanpa tindakan ("Kamu kasih AI akses... lalu dia ambil kode OTP"), skenario simulasi di luar niche, adegan atau suasana tanpa taruhan ("Jumat jam tiga, ...bekerja sendiri"), nama produk asing sebagai kata pertama tanpa penjelasan, kalimat kabur ("Jutaan program gratis ada di satu tempat"), dan hook berita bertanggal tanpa hadiah ("Sejak 7 Oktober, paket X menyertakan Y", 200-900 views di akun Aulia). Juga hook yang dibantah kalimat sesudahnya ("Beli AI pakai pulsa Telkomsel. Tapi ini bukan aplikasi chat.": 132 views, rata-rata tonton 7,3 dtk).
 
 ## 3. Tulis 12 kandidat
 
@@ -53,10 +53,11 @@ Dari minimal 5 pola, maksimal 3 per pola. Minimal 5 kandidat dari pola 1-6. Sert
 5. **Tidak ada pemanasan**: "Coba tebak", "Pernah nggak", "Jadi gini", "Halo", "Di video ini", "Tahukah Anda".
 6. **Tidak tergolong yang dilarang** di tahap 2.
 7. **Benar.** Setiap klaim ada di lembar fakta; "bisa" untuk kemungkinan. Hook tidak boleh menjanjikan lebih dari isi (aset yang dijanjikan harus tertulis lengkap di caption atau naskah). Janji "gratis" harus berlaku tanpa tanda bintang.
-8. **Dibayar cepat.** Janji hook terbayar dalam sekitar 40 kata pertama.
+8. **Dibayar sebelum detik 10.** Langkah pertama, hasil, atau barang bawa pulang mulai terucap sebelum detik 10 (±25 kata pada suara standar ±2,5 kata/dtk, termasuk kalimat persona "Saya Aulia."). Aturan lama "±40 kata" setara ±16 detik, lebih lama dari rata-rata tonton TikTok Aulia (4-17 dtk). Video AI Indonesia 100 rb+ masuk langkah pertama di sekitar detik 10 (median, n=9); video Aulia sekitar detik 40. Konteks, konsep, dan mekanisme datang setelah langkah pertama.
 9. **Bisa digambar** di detik 0-3 (sketsa tahap 3), dan **terbaca utuh di frame 0**: kalimat pertama tampil lengkap sebagai teks di layar sejak detik pertama (feed sering bisu), ditambah satu benda nyata (layar asli, kartu harga, postingan yang dikenal). Video 187 rb @hisvill dibuka dengan tangkapan layar postingan yang sudah dilihat penonton ("Pernah lihat ini?").
 10. **Uji salah paham.** Tulis satu kalimat tebakan isi video dari hook saja. Bila beda dari isi naskah, gugur.
 11. **Kalimat 2 tidak boleh mengulang kalimat 1**, dan tidak boleh berupa pemanasan.
+12. **Kalimat 2 dan seterusnya tidak menarik kembali janji** sebelum langkah pertama: tidak mengecilkan taruhan ("nggak kerasa bedanya", "sama aja"), tidak menyaring penonton ("syaratnya minimal Pro", "paket individu nggak dapat", "cuma paket Team"), tidak membantah hook sendiri ("Tapi ini bukan aplikasi chat"), tanpa rujukan sumber lisan ("menurut halaman bantuan", "contoh resmi Anthropic", "dari dokumentasinya"). Di setiap video Aulia yang diukur, salah satu kalimat ini sedang terucap tepat di detik rata-rata tonton. Syarat dan batasan tetap disebut, satu kalimat setelah langkah pertama; sumber pindah ke kartu bukti di layar dan caption. Bila syaratnya begitu sempit sampai hook menyesatkan tanpanya, sebut segmen itu **di kalimat pertama** ("Pakai Claude Pro?"); kalimat pertama dikecualikan dari gerbang ini dan dari cek otomatis.
 
 ## 5. Uji buta yang dikalibrasi
 
@@ -77,7 +78,7 @@ Hook yang dipilih harus masuk 3 teratas di persona sasarannya, dan tebakan isiny
 ## 6. Keluaran
 
 Laporkan ringkas:
-- **Utama**, **Cadangan A**, **Cadangan B** dari pola berbeda. Tiap hook: Ucap (2 kalimat), Layar (detik 0-3), pola, barang bawa pulang.
+- **Utama**, **Cadangan A**, **Cadangan B** dari pola berbeda. Tiap hook: Ucap (2 kalimat), Layar (detik 0-3), pola, barang bawa pulang, dan **Langkah pertama** (kalimat langkah/hasil pertama yang terucap sebelum detik 10, gerbang 8).
 - Hasil gerbang dan uji (sah atau tidak sah). Jangan menulis "pasti viral"; yang membuktikan hanya retensi 3 detik setelah posting.
 - Hook lama yang diganti dan alasannya dalam satu kalimat.
 - Bila ide tidak punya barang bawa pulang: sebut itu, dan usulkan aset yang harus ditambahkan ke naskah/caption.

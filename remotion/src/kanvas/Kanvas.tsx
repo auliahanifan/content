@@ -310,9 +310,13 @@ const HookLayer: React.FC = () => {
         })}
       </div>
       <div style={{position: 'absolute', left: 60, right: 60, top: 1010, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26}}>
-        {(sb.hook.items ?? []).map((el: KEl, i: number) => (
-          <Element key={i} el={el} panelStart={0} stageW={960} />
-        ))}
+        {(sb.hook.items ?? []).map((el: KEl, i: number) => {
+          // reveal 'full': benda kunci awal (tanpa `at`, atau `at` <= 3) sudah ada di frame 0, bukan masuk di frame 4-10.
+          // Frame 0 adalah thumbnail feed; sebelumnya frame 0 hanya berisi kartu krem dengan satu kata
+          // (dates/2026-12-15/riset-retensi-10-detik.md).
+          const early = sb.hook!.reveal !== 'words' && (el.at === undefined || el.at <= 3);
+          return <Element key={i} el={early ? {...el, at: undefined} : el} panelStart={early ? -18 : 0} stageW={960} />;
+        })}
       </div>
     </AbsoluteFill>
   );

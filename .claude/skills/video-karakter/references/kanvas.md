@@ -24,6 +24,7 @@ Palet kertas: kraft, krem, navy kertas, koral, teal, mustard, hijau daun; judul 
   "style": "kanvas",                       // default bila ada `panels`
   "character": "paper",                    // paper (default, Paper Cutout) | bold | pixel
   "hook": {"until": 9, "items": [ /* elemen benda kunci */ ]},  // teks raksasa kata 0..until (utuh sejak frame 0; "reveal": "words" untuk jatuh per kata), lalu mengecil
+  "payoff": 24,                            // WAJIB: indeks kata kalimat `Langkah pertama` naskah; render gagal bila > 10 dtk (remotion/scripts/cek-awal.mjs)
   "punch": [27, 58],                       // kamera menendang sedikit pada kata ini (3-6 per video)
   "series": "bukan-sulap",
   "topic": "Bukan Sulap · dasar agent",     // chip header: seri · topik (maks ±32 karakter)
@@ -108,7 +109,7 @@ Tambah ilustrasi baru di `remotion/src/kanvas/Illus.tsx` (+ `ILLUS_W` lebar asli
 - **Bukti asli untuk klaim faktual.** Klaim yang diluruskan (seri Bukan Sulap) memakai `evidence` dari halaman resmi, frasa kuncinya distabilo tepat saat diucapkan.
 - **Peraga, bukan label.** Elemen memperlihatkan proses atau perubahan (dicentang, dicoret, diganti, bertambah), bukan sekadar menamai isi kalimat. Tanya: "kalau suara dimatikan, apakah layar masih menjelaskan?"
 - **Satu analogi dibangun bertahap** di satu panel (flow/icon yang tumbuh), dan dipanggil lagi di penutup.
-- **Hook**: kalimat pertama (sampai kata `hook.until`, selalu di akhir kalimat) tampil utuh sejak frame 0 di atas lembar kertas besar (`hook.reveal` bawaan `full`; `"reveal": "words"` mengembalikan gaya lama yang jatuh kata per kata mengikuti suara), kata kunci (`keywords`) dari huruf potongan kertas; satu benda kunci di `hook.items` tanpa `at` supaya tampil sejak frame 0. Panel pertama mulai sesudah hook, dan karakter masuk dari bawah.
+- **Hook**: kalimat pertama (sampai kata `hook.until`, selalu di akhir kalimat) tampil utuh sejak frame 0 di atas lembar kertas besar (`hook.reveal` bawaan `full`; `"reveal": "words"` mengembalikan gaya lama yang jatuh kata per kata mengikuti suara), kata kunci (`keywords`) dari huruf potongan kertas; satu benda kunci di `hook.items` tanpa `at` (atau `at` ≤ 3) supaya sudah tampil di frame 0 (bukan masuk di frame 4-10; diperbaiki 16 Des 2026). Panel pertama mulai sesudah hook, dan karakter masuk dari bawah.
 - **Karakter**: Paper Cutout setinggi 800 px, kiri/kanan; `corner` untuk tutorial; `none` bila ilustrasi butuh lebar penuh (mis. `tiers`). Pose = 13 pose presenter; reaksi (24) hanya lewat `epic`, maks 1.
 - **Suara**: SFX otomatis hanya tiga: `pop` lembut saat kartu/elemen baru, `tick` tiap butir checklist/chat/langkah/coretan, `soft-hit` satu kali di awal hook. Tanpa whoosh, balik kertas, hantaman, atau ketikan; tanpa musik.
 - **Dekorasi**: epik maks 1, stempel maks 2, tanpa stiker/pop/fx/map/mood/aura (diabaikan di kanvas). `pnpm density` menolak bila lewat batas.

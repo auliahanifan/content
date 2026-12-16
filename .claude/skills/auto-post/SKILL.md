@@ -53,13 +53,13 @@ Jalankan `naskah` mode naskah penuh untuk ID itu: lembar fakta, asah hook (lewat
 Ikuti `video-karakter` gaya `kanvas`, dalam mode otomatis. Isi dan klaim naskah tidak boleh berubah. Yang diganti dari alur interaktifnya:
 - Wawancara dan semua checkpoint persetujuan dilewati. Seri dari kolom Seri baris; logo seri di `assets/<seri>.svg` harus ada, bila tidak berhenti dan lapor.
 - Suara (langkah TTS) dibuat dengan `scripts/tts.sh tts/final.txt tts/final` lalu `python3 scripts/words.py tts/final.align.json tts/words.json` (lihat `video-faceless/references/suara.md`, bagian ElevenLabs), bukan `tts-omni.sh`. Tes suara (checkpoint 1) diganti pemeriksaan otomatis: `tts/final.mp3` ada, durasi 45 sampai 150 detik, jumlah kata di `tts/words.json` sama dengan naskah.
-- Draf (checkpoint 2) dilewati; langsung render final. Tetap wajib: `pnpm density` exit 0, dan lihat stills (langkah 10 di skill itu) sebelum render.
+- Draf (checkpoint 2) dilewati; langsung render final. Tetap wajib: `pnpm density` exit 0, `pnpm cek ../dates/<tgl>/<slug>` exit 0 (sepuluh detik pertama; `pnpm render` juga berhenti bila gagal, dan `--paksa` **dilarang** di auto-post karena tidak ada manusia yang memeriksa), dan lihat stills (langkah 10 di skill itu) sebelum render.
 - Bukti layar (langkah 7) tetap dipakai untuk klaim faktual bila sumbernya bisa dibuka.
 
 Cek akhir `out/video.mp4` (semua harus lolos, bila tidak berhenti dan lapor):
 - `ffprobe`: 1080x1920 (9:16), durasi 45 sampai 120 detik, ada trek audio, ukuran ≤ 100 MB (bila lebih, enkode ulang dengan `ffmpeg` bitrate lebih rendah dan cek ulang).
 - Volume tidak senyap: `ffmpeg -af volumedetect` mean lebih tinggi dari -40 dB.
-- Satu frame di detik 0,5 dan satu di tengah dilihat: kalimat hook terbaca utuh di detik 0,5, tidak terpotong, panggung tengah tidak kosong.
+- Frame 0 (thumbnail feed), satu frame di detik 0,5, dan satu di tengah dilihat: di frame 0 benda kunci sudah terlihat, kalimat hook terbaca utuh di detik 0,5, tidak terpotong, panggung tengah tidak kosong.
 
 ## 4. Caption
 Ambil dari tab Naskah (kolom Caption dan Hook cadangan), bukan menulis ulang.
