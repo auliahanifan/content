@@ -1,0 +1,26 @@
+Animasi di Claude dari satu prompt, tanpa pasang skill. Prompt siap salin di bawah.
+
+Prompt (salin, ganti topiknya):
+"Buatkan animasi penjelasan dalam satu file HTML, ukuran 9:16, sekitar 20 detik, jalan otomatis dan berulang. Topiknya: [topik Anda]. Lima adegan, tiap adegan satu kalimat besar dan satu ikon sederhana dari bentuk dasar. Latar krem, teks hitam tebal, transisi halus antaradegan."
+
+Langkah:
+1. Buka chat Claude (web atau desktop), tempel prompt di atas, lalu ganti topiknya.
+2. Tunggu hasilnya muncul sebagai artifact di samping chat.
+3. Putar layar penuh dan biarkan halamannya tetap terlihat, lalu rekam layarnya. Paling aman di web atau desktop; di aplikasi Claude HP belum saya uji. Android: Perekam layar di Setelan Cepat. iPhone: tombol Rekam di Pusat Kontrol.
+4. Mau revisi? Tulis satu kalimat, misalnya "warnanya biru" atau "adegan 3 lebih pelan".
+
+Kenapa bisa: Claude tidak membuat file video. Claude menulis kode halaman web, lalu browser menggambar ulang layar umumnya 60 kali per detik, jadi terlihat bergerak.
+
+Yang perlu diketahui:
+- Artifact tidak muncul? Nyalakan Settings > Capabilities > Create and edit files (di tampilan lama: Cloud code execution and file creation).
+- Menurut halaman bantuan Claude, membuat artifact tersedia di semua paket, termasuk Free. Jatah pemakaian tetap berlaku.
+- Animasinya tanpa suara karena prompt-nya tidak meminta suara. Isi suara saat mengedit videonya.
+- Hasil tiap orang bisa sedikit beda. Kalau kurang pas, minta revisi.
+- Contoh es kopi susu di video dibuat Claude dari prompt di atas dengan topik es kopi susu (17 Des 2026). Video ini sendiri dibuat dengan Claude Code dan Remotion.
+
+Sumber: support.claude.com (What are artifacts and how do I use them?, diperbarui 16 Des 2026), claude.com/pricing, web.dev (Rendering performance). Dicek 17 Des 2026.
+Suara pada video ini dibuat dengan AI.
+
+Besok mau yang mana: A) animasi ini ditambah suara, atau B) grafik bergerak dari data jualan? Tulis A atau B di komentar.
+
+#RumitJadiJelas #BukanSulap #Claude #AnimasiAI

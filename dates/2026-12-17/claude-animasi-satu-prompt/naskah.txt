@@ -1,0 +1,25 @@
+[HOOK 0–3 dtk]
+Ucap: Animasi ini dibuat Claude dari satu prompt.
+Layar: Animasi ini dari 1 prompt Claude
+Visual: rekaman animasi es kopi susu buatan Claude di bingkai HP, kalimat hook utuh di atasnya
+Janji: prompt
+Langkah pertama: Satu, buka chat Claude, tempel prompt ini, lalu ganti topiknya.
+Syarat: Chat Claude di web atau desktop · artifact (tersedia di semua paket menurut halaman bantuan Claude) + setelan Create and edit files menyala · perekam layar bawaan · jatah pemakaian Claude berlaku · di aplikasi Claude HP belum diuji
+Istilah: "artifact" (jendela hasil di samping chat) · "prompt" · "rekam layar" · "naskah panggung" dan "aktor" (analogi kode dan browser)
+
+Prompt-nya saya kasih, tinggal Anda salin.
+Satu, buka chat Claude, tempel prompt ini, lalu ganti topiknya.
+Intinya begini. Buatkan animasi penjelasan dalam satu file HTML, ukuran sembilan banding enam belas, sekitar dua puluh detik, jalan otomatis dan berulang. Lima adegan, tiap adegan satu kalimat besar dan satu ikon sederhana. Versi lengkapnya ada di caption.
+Dua, tunggu Claude selesai menulis. Hasilnya muncul sebagai artifact, jendela hasil di samping chat.
+Tiga, putar layar penuh, lalu rekam layarnya. Rekaman itulah video Anda.
+Nah, ada tutorial animasi Claude yang pakai skill, alias resep tambahan. Kenapa di sini nggak perlu? Bukan sulap. Begini cara kerjanya.
+Claude nggak menggambar video. Claude menulis kode, mirip naskah panggung. Adegan satu muncul di detik nol, teksnya naik, ikonnya membesar.
+Browser itu aktornya. Ia membaca naskah itu, lalu memainkannya dengan menggambar ulang layar, umumnya enam puluh kali per detik.
+Animasi sederhana cukup kode web biasa, dan artifact sudah bawaan chat Claude. Jadi nggak ada skill atau file zip yang perlu dipasang. Cuma satu setelan, nanti saya tunjukkan.
+Dan di sinilah revisinya gampang. Mau warnanya biru? Mau adegan tiga lebih pelan? Tulis satu kalimat, Claude mengubah naskahnya.
+Nah, ada satu hal yang sering bikin orang mengira gagal. Artifact-nya nggak muncul? Nyalakan dulu Create and edit files di Settings, bagian Capabilities.
+Satu lagi. Animasinya tanpa suara, karena prompt-nya memang nggak minta suara. Kalau mau suara, isi sendiri saat mengedit videonya.
+Menurut halaman bantuan Claude, artifact ada di semua paket, termasuk Free, dengan jatah pemakaian yang terbatas, jadi mulai dari yang pendek.
+Contoh es kopi susu tadi dibuat Claude dari prompt di caption, dengan topik es kopi susu. Video yang Anda tonton ini lewat jalur lain, Claude Code dan Remotion. Untuk cara tadi, Anda nggak perlu keduanya.
+Jadi, animasi tadi sebenarnya naskah panggung, dan browser aktornya.
+Prompt lengkapnya ada di caption. Simpan dulu biar nggak lupa. Besok mau yang mana? A, animasi ini ditambah suara. B, grafik bergerak dari data jualan. Tulis A atau B.
