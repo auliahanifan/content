@@ -1,0 +1,507 @@
+{
+ "style": "kanvas",
+ "character": "paper",
+ "series": "bukan-sulap",
+ "topic": "Bukan Sulap · privasi chat AI",
+ "tail": 1.5,
+ "keywords": [
+  7,
+  58,
+  135
+ ],
+ "payoff": 16,
+ "langkahPertama": "Satu, ChatGPT: Settings, Data controls, matikan Improve the model for everyone.",
+ "hook": {
+  "until": 15,
+  "items": [
+   {
+    "kind": "evidence",
+    "src": "assets/img/bukti-claude-pakai.png",
+    "source": "privacy.claude.com · Is my data used for model training?",
+    "w": 640,
+    "mark": {
+     "at": 5,
+     "rects": [
+      {
+       "x": 37.14,
+       "y": 83.43,
+       "w": 44.62,
+       "h": 3.55
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "punch": [
+  16,
+  57,
+  74,
+  103,
+  133
+ ],
+ "seriesLine": {
+  "from": 59,
+  "to": 63
+ },
+ "loop": {
+  "text": "Aturan jempol di akhir",
+  "from": 16,
+  "until": 125,
+  "done": "Ini aturannya 👇"
+ },
+ "lines": [
+  {
+   "from": 0,
+   "split": 0,
+   "to": 8,
+   "key": [
+    7
+   ]
+  },
+  {
+   "from": 9,
+   "split": 12,
+   "to": 15,
+   "key": [
+    12
+   ]
+  },
+  {
+   "from": 16,
+   "split": 18,
+   "to": 21,
+   "key": [
+    17
+   ]
+  },
+  {
+   "from": 22,
+   "split": 22,
+   "to": 26,
+   "key": [
+    22
+   ]
+  },
+  {
+   "from": 27,
+   "split": 29,
+   "to": 31,
+   "key": [
+    28
+   ]
+  },
+  {
+   "from": 32,
+   "split": 32,
+   "to": 36,
+   "key": [
+    32
+   ]
+  },
+  {
+   "from": 37,
+   "split": 39,
+   "to": 43,
+   "key": [
+    38
+   ]
+  },
+  {
+   "from": 44,
+   "split": 44,
+   "to": 48,
+   "key": [
+    44
+   ]
+  },
+  {
+   "from": 49,
+   "split": 52,
+   "to": 56,
+   "key": [
+    55
+   ]
+  },
+  {
+   "from": 57,
+   "split": 57,
+   "to": 58,
+   "key": [
+    58
+   ]
+  },
+  {
+   "from": 59,
+   "split": 59,
+   "to": 63
+  },
+  {
+   "from": 64,
+   "split": 66,
+   "to": 70,
+   "key": [
+    67
+   ]
+  },
+  {
+   "from": 71,
+   "split": 74,
+   "to": 78,
+   "key": [
+    75
+   ]
+  },
+  {
+   "from": 79,
+   "split": 81,
+   "to": 88,
+   "key": [
+    87
+   ]
+  },
+  {
+   "from": 89,
+   "split": 89,
+   "to": 93,
+   "key": [
+    93
+   ]
+  },
+  {
+   "from": 94,
+   "split": 94,
+   "to": 98,
+   "key": [
+    97
+   ]
+  },
+  {
+   "from": 99,
+   "split": 101,
+   "to": 106,
+   "key": [
+    104
+   ]
+  },
+  {
+   "from": 107,
+   "split": 108,
+   "to": 112,
+   "key": [
+    110
+   ]
+  },
+  {
+   "from": 113,
+   "split": 115,
+   "to": 117,
+   "key": [
+    116
+   ]
+  },
+  {
+   "from": 118,
+   "split": 122,
+   "to": 124,
+   "key": [
+    122
+   ]
+  },
+  {
+   "from": 125,
+   "split": 127,
+   "to": 132,
+   "key": [
+    129
+   ]
+  },
+  {
+   "from": 133,
+   "split": 133,
+   "to": 135,
+   "key": [
+    135
+   ]
+  },
+  {
+   "from": 136,
+   "split": 138,
+   "to": 141,
+   "key": [
+    139
+   ]
+  },
+  {
+   "from": 142,
+   "split": 142,
+   "to": 145,
+   "key": [
+    145
+   ]
+  },
+  {
+   "from": 146,
+   "split": 146,
+   "to": 150,
+   "key": [
+    146
+   ]
+  },
+  {
+   "from": 151,
+   "split": 152,
+   "to": 156,
+   "key": [
+    152
+   ]
+  },
+  {
+   "from": 157,
+   "split": 157,
+   "to": 160
+  }
+ ],
+ "panels": [
+  {
+   "at": 16,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "3 tombol training",
+     "w": 760,
+     "items": [
+      {
+       "at": 16,
+       "text": "ChatGPT · Settings › Data controls › Improve the model for everyone: OFF",
+       "doneAt": 22
+      },
+      {
+       "at": 27,
+       "text": "Claude · Settings › Privacy › Help improve our AI models: OFF",
+       "doneAt": 32
+      },
+      {
+       "at": 37,
+       "text": "Gemini · Settings › Gemini History › centang Chat content dihapus › Turn off",
+       "doneAt": 47
+      }
+     ]
+    }
+   ],
+   "zoom": 1.35
+  },
+  {
+   "at": 49,
+   "char": "right",
+   "pose": "stop",
+   "items": [
+    {
+     "kind": "icon",
+     "icon": {
+      "emoji": "👍"
+     },
+     "size": 420,
+     "label": "tombol jempol",
+     "labelAt": 57,
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "at": 64,
+   "char": "none",
+   "pose": "menjelaskan",
+   "zoom": 1.35,
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Saat Anda kasih 👍",
+     "w": 760,
+     "items": [
+      {
+       "at": 64,
+       "text": "Izin terpisah dari tombol training",
+       "doneAt": 67,
+       "tone": "warn"
+      },
+      {
+       "at": 73,
+       "text": "Terkirim seluruh percakapan, bukan cuma jempolnya",
+       "doneAt": 75,
+       "tone": "warn"
+      },
+      {
+       "at": 85,
+       "text": "Bisa dipakai melatih model",
+       "doneAt": 87,
+       "tone": "bad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 79,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "KATA OPENAI",
+     "title": "Chat yang diberi jempol",
+     "text": "bisa dipakai melatih model, walau tombol training mati",
+     "tone": "warn",
+     "w": 580,
+     "stamp": {
+      "at": 90,
+      "text": "tetap bisa",
+      "tone": "bad"
+     }
+    }
+   ]
+  },
+  {
+   "at": 94,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "assets/img/bukti-claude-jempol.png",
+     "source": "privacy.claude.com · Is my data used for model training?",
+     "w": 760,
+     "mark": {
+      "at": 101,
+      "rects": [
+       {
+        "x": 46.45,
+        "y": 51.21,
+        "w": 39.85,
+        "h": 4.52
+       },
+       {
+        "x": 4.55,
+        "y": 56.75,
+        "w": 22.18,
+        "h": 4.52
+       }
+      ]
+     },
+     "note": {
+      "at": 103,
+      "text": "sampai 5 tahun",
+      "x": 58,
+      "y": 30
+     }
+    }
+   ]
+  },
+  {
+   "at": 107,
+   "char": "right",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "GEMINI",
+     "title": "Chat yang diberi feedback",
+     "value": "sampai 3 tahun",
+     "tone": "sky",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 113,
+   "char": "none",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "row",
+     "op": "+",
+     "items": [
+      {
+       "kind": "card",
+       "at": 115,
+       "icon": {
+        "emoji": "📝"
+       },
+       "tag": "KARTU SARAN",
+       "title": "Saran Anda",
+       "tone": "accent",
+       "w": 460
+      },
+      {
+       "kind": "card",
+       "at": 121,
+       "icon": {
+        "emoji": "🧾"
+       },
+       "tag": "IKUT TERKIRIM",
+       "title": "Struk belanja lengkap",
+       "tone": "bad",
+       "w": 460
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 125,
+   "char": "left",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "ATURAN JEMPOL",
+     "title": "Chat berisi data kantor atau pelanggan",
+     "value": "Jangan 👍",
+     "tone": "accent",
+     "w": 580,
+     "stamp": {
+      "at": 138,
+      "text": "lebih baik jangan ditempel",
+      "tone": "warn"
+     }
+    }
+   ]
+  },
+  {
+   "at": 142,
+   "char": "right",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "download",
+      "color": "accent"
+     },
+     "tag": "SIMPAN",
+     "title": "3 tombol + aturan jempol",
+     "text": "lengkap di caption",
+     "tone": "accent",
+     "w": 580
+    }
+   ]
+  },
+  {
+   "at": 151,
+   "char": "none",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "ui",
+     "ui": "comments",
+     "meta": "Komentar",
+     "button": "A: memori ChatGPT · B: Temporary chat",
+     "buttonAt": 157,
+     "zoom": 1.3
+    }
+   ]
+  }
+ ]
+}

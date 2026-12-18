@@ -1,0 +1,25 @@
+Chat ChatGPT, Claude, Gemini Anda bisa dipakai melatih AI. Tiga tombol ini mematikannya untuk chat baru.
+
+Satu, ChatGPT: Settings, Data controls, matikan Improve the model for everyone.
+
+Dua, Claude: Settings, Privacy, matikan Help improve our AI models.
+
+Tiga, Gemini: Settings, Gemini History, hilangkan centang Chat content, lalu Turn off.
+
+Nah, satu kebiasaan bikin chat Anda terpakai lagi. Tombol jempol.
+
+Bukan sulap. Begini cara kerjanya.
+
+Jempol itu izin terpisah dari tombol training. Yang ikut terkirim seluruh percakapannya, bukan cuma jempolnya.
+
+Kata OpenAI, percakapan yang diberi jempol bisa dipakai melatih model, walau tombol training sudah mati.
+
+Claude dan Gemini juga begitu. Chat berjempol disimpan sampai lima tahun di Claude, dan sampai tiga tahun di Gemini.
+
+Ibaratnya Anda mengisi kartu saran, tapi yang ikut terkirim struk belanja lengkapnya.
+
+Jadi aturannya: chat berisi data kantor atau pelanggan jangan diberi jempol, lebih baik jangan ditempel sama sekali.
+
+Langkahnya ada di caption. Simpan dulu biar nggak lupa.
+
+Besok: memori ChatGPT atau Temporary chat? Tulis A atau B.
