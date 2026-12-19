@@ -1,0 +1,414 @@
+{
+ "style": "kanvas",
+ "character": "paper",
+ "series": "bukan-sulap",
+ "topic": "Bukan Sulap · website AI",
+ "tail": 1.5,
+ "keywords": [
+  6,
+  24,
+  31,
+  41,
+  53,
+  94
+ ],
+ "captionFix": {
+  "24": "GSAP,",
+  "54": "GSAP"
+ },
+ "payoff": 19,
+ "langkahPertama": "Satu, tulis di prompt: pakai Jisap, judul muncul per kata.",
+ "hook": {
+  "until": 9,
+  "items": [
+   {
+    "kind": "row",
+    "gap": 30,
+    "items": [
+     {
+      "kind": "phone",
+      "src": "rekam/polos.mp4",
+      "w": 330,
+      "label": "Prompt dasar",
+      "labelTone": "ink"
+     },
+     {
+      "kind": "phone",
+      "src": "rekam/library.mp4",
+      "w": 330,
+      "label": "+ 3 nama",
+      "labelTone": "accent"
+     }
+    ]
+   }
+  ]
+ },
+ "punch": [
+  19,
+  45,
+  71,
+  95,
+  134
+ ],
+ "loop": {
+  "from": 10,
+  "until": 134,
+  "text": "Prompt di caption",
+  "done": "Ini dia 👇"
+ },
+ "seriesLine": {
+  "from": 71,
+  "to": 75
+ },
+ "lines": [
+  {
+   "from": 0,
+   "split": 4,
+   "key": [
+    6
+   ]
+  },
+  {
+   "from": 10,
+   "split": 14
+  },
+  {
+   "from": 19,
+   "split": 23,
+   "key": [
+    24
+   ]
+  },
+  {
+   "from": 29,
+   "split": 30,
+   "key": [
+    31
+   ]
+  },
+  {
+   "from": 39,
+   "split": 40,
+   "key": [
+    41
+   ]
+  },
+  {
+   "from": 45,
+   "split": 47
+  },
+  {
+   "from": 52,
+   "split": 52,
+   "key": [
+    53
+   ]
+  },
+  {
+   "from": 54,
+   "split": 55
+  },
+  {
+   "from": 60,
+   "split": 60
+  },
+  {
+   "from": 66,
+   "split": 69
+  },
+  {
+   "from": 71,
+   "split": 71
+  },
+  {
+   "from": 76,
+   "split": 82
+  },
+  {
+   "from": 90,
+   "split": 92,
+   "key": [
+    94
+   ]
+  },
+  {
+   "from": 95,
+   "split": 99
+  },
+  {
+   "from": 107,
+   "split": 107
+  },
+  {
+   "from": 110,
+   "split": 112
+  },
+  {
+   "from": 114,
+   "split": 116
+  },
+  {
+   "from": 122,
+   "split": 125
+  },
+  {
+   "from": 131,
+   "split": 131
+  },
+  {
+   "from": 134,
+   "split": 134
+  },
+  {
+   "from": 139,
+   "split": 139
+  },
+  {
+   "from": 144,
+   "split": 148
+  },
+  {
+   "from": 154,
+   "split": 154
+  },
+  {
+   "from": 158,
+   "split": 158
+  }
+ ],
+ "panels": [
+  {
+   "at": 10,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "phone",
+     "src": "rekam/library.mp4",
+     "w": 430,
+     "label": "Prompt + 3 nama",
+     "labelTone": "accent",
+     "steps": [
+      {
+       "at": 19,
+       "text": "GSAP · judul muncul per kata"
+      },
+      {
+       "at": 29,
+       "text": "Motion · kartu disorot & ditekan"
+      },
+      {
+       "at": 39,
+       "text": "Lenis · scroll halus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 45,
+   "char": "left",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Library = alat animasi jadi",
+     "items": [
+      {
+       "at": 46,
+       "text": "GSAP",
+       "doneAt": 53,
+       "tone": "good"
+      },
+      {
+       "at": 47,
+       "text": "Motion",
+       "doneAt": 53,
+       "tone": "good"
+      },
+      {
+       "at": 48,
+       "text": "Lenis",
+       "doneAt": 53,
+       "tone": "good"
+      },
+      {
+       "at": 53,
+       "text": "Semua Rp0",
+       "tone": "accent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 54,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "assets/img/bukti-gsap.png",
+     "source": "gsap.com/pricing · dibuka 19 Des 2026",
+     "w": 900,
+     "mark": {
+      "at": 56,
+      "rects": [
+       {
+        "x": 61.87,
+        "y": 52.38,
+        "w": 24.1,
+        "h": 14.88
+       },
+       {
+        "x": 23.69,
+        "y": 66.68,
+        "w": 7.9,
+        "h": 14.88
+       }
+      ]
+     },
+     "note": {
+      "at": 60,
+      "text": "termasuk plugin yang dulu berbayar",
+      "x": 50,
+      "y": 92
+     }
+    }
+   ]
+  },
+  {
+   "at": 66,
+   "char": "right",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "CONTOH DI VIDEO",
+     "title": "Dibuat dengan Claude",
+     "text": "dari prompt di caption",
+     "icon": {
+      "name": "code"
+     }
+    }
+   ]
+  },
+  {
+   "at": 76,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "PROMPT: \"bikinin website\"",
+     "title": "AI pilih yang aman & umum",
+     "value": "Template",
+     "tone": "warn",
+     "stamp": {
+      "at": 93,
+      "text": "diam",
+      "tone": "bad"
+     }
+    }
+   ]
+  },
+  {
+   "at": 95,
+   "char": "none",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "row",
+     "gap": 30,
+     "op": "vs",
+     "items": [
+      {
+       "kind": "card",
+       "at": 99,
+       "tag": "PESAN",
+       "title": "\"Kopi\"",
+       "icon": {
+        "name": "chat"
+       },
+       "w": 400
+      },
+      {
+       "kind": "card",
+       "at": 100,
+       "tag": "PESAN",
+       "title": "\"Es kopi susu gula aren\"",
+       "icon": {
+        "name": "check"
+       },
+       "tone": "good",
+       "stamp": {
+        "at": 110,
+        "text": "Barista sama",
+        "tone": "accent"
+       },
+       "w": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 114,
+   "char": "right",
+   "pose": "stop",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "SATU CATATAN",
+     "title": "Animasi berlebihan bikin pusing",
+     "text": "Tulis di prompt: hormati pengaturan kurangi gerakan di HP",
+     "icon": {
+      "name": "warning"
+     },
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "at": 134,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "tag": "BAWA PULANG",
+     "title": "Prompt lengkap di caption",
+     "text": "GSAP · Motion · Lenis",
+     "icon": {
+      "name": "file"
+     }
+    }
+   ]
+  },
+  {
+   "at": 144,
+   "char": "right",
+   "pose": "menyapa",
+   "items": [
+    {
+     "kind": "ui",
+     "ui": "comments",
+     "meta": "Besok mau yang mana?",
+     "items": [
+      {
+       "at": 148,
+       "label": "A",
+       "text": "Cara menaruh website ini online"
+      },
+      {
+       "at": 154,
+       "label": "B",
+       "text": "Versi toko online"
+      }
+     ],
+     "zoom": 0.95
+    }
+   ]
+  }
+ ]
+}

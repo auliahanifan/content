@@ -1,0 +1,25 @@
+Minta website ke AI? Sebut tiga nama ini, hasilnya beda.
+
+Kanan: prompt yang sama, plus tiga nama dan efeknya.
+
+Satu, tulis di prompt: pakai Jisap, judul muncul per kata.
+
+Dua, pakai Motion untuk efek saat kartu disorot dan ditekan.
+
+Tiga, pakai Lenis supaya scroll-nya halus.
+
+Ketiganya library, alat animasi yang sudah jadi, dan gratis. Jisap sekarang gratis untuk semua orang, termasuk fitur tambahan yang dulu berbayar.
+
+Contoh ini dibuat dengan Claude.
+
+Bukan sulap. Begini cara kerjanya.
+
+Kalau Anda cuma bilang "bikinin website", AI cenderung memilih desain yang aman dan umum. Makanya hasilnya sering terasa template.
+
+Nama library itu kayak pesan es kopi susu gula aren ke barista, bukan cuma "kopi". Baristanya sama, hasilnya beda.
+
+Satu catatan: animasi berlebihan bikin sebagian orang pusing. Tambahkan di prompt: hormati pengaturan kurangi gerakan di HP, lalu cek hasilnya.
+
+Prompt lengkapnya ada di caption. Simpan dulu biar nggak lupa.
+
+Besok mau yang mana? A, cara menaruh website ini online. B, versi toko online. Tulis A atau B.

@@ -1,0 +1,26 @@
+Cara bikin website pakai AI agar tidak kaku: sebut 3 nama library gratis di prompt
+
+Website dari AI sering terasa diam dan template. Ini prompt yang dipakai di video (prompt dasar ditambah tiga nama library dan efek yang diminta), tinggal salin dan ganti nama usahanya:
+
+"Buatkan landing page satu file HTML untuk kedai kopi "Kopi Senja": hero dengan judul besar, tiga kartu menu, bagian testimoni, dan tombol pesan lewat WhatsApp. Tampilan rapi di HP.
+Pakai GSAP dengan ScrollTrigger dan SplitText: judul muncul per kata, elemen masuk satu per satu saat di-scroll.
+Pakai Motion untuk efek hover dan tap di kartu menu.
+Pakai Lenis supaya scroll-nya halus.
+Ambil semua library dari CDN."
+
+Tiga nama itu:
+1. GSAP (dengan ScrollTrigger dan SplitText): animasi saat di-scroll, judul muncul per kata. Gratis untuk semua orang sejak 30 April 2025, termasuk plugin yang dulu berbayar, dan boleh untuk proyek komersial (lisensi standar tanpa biaya, bukan open source).
+2. Motion (dulu Framer Motion): efek saat kartu disorot atau ditekan. Open source, lisensi MIT, bisa dipakai di halaman HTML biasa.
+3. Lenis: scroll terasa halus. Lisensi MIT.
+
+Tambahan yang saya sarankan: tulis juga "hormati pengaturan kurangi gerakan (prefers-reduced-motion)", karena animasi berlebihan bisa membuat sebagian orang pusing.
+
+Catatan: contoh di video dibuat dengan Claude dari prompt di atas dan dicek di tampilan HP (emulasi lebar 390 px) pada 19 Des 2026. Hasil AI bisa berbeda tiap kali, dan AI kadang memakai versi library lama, jadi buka halamannya dan pastikan semuanya jalan. Library diambil dari internet (CDN).
+
+Sumber: gsap.com/pricing dan gsap.com/standard-license, Webflow Blog "Webflow makes GSAP 100% free" (30 Apr 2025), motion.dev, github.com/darkroomengineering/lenis, Anthropic "Prompting for frontend aesthetics". Dicek 19 Des 2026.
+
+Suara pada video ini dibuat dengan AI.
+
+Besok mau yang mana? A) cara menaruh website ini online, B) versi toko online. Tulis A atau B di komentar.
+
+#RumitJadiJelas #BukanSulap #website #AI

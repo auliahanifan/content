@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopi Senja - Kedai Kopi</title>
+<style>
+  :root {
+    --bg: #fbf5ec;
+    --ink: #2b1a10;
+    --muted: #6f5848;
+    --accent: #c4622d;
+    --accent-dark: #9e4a1d;
+    --card: #ffffff;
+    --dark: #2b1a10;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+  header.hero {
+    background: linear-gradient(160deg, #3b2314 0%, #7a3e1d 55%, #c4622d 100%);
+    color: #fff7ee;
+    padding: 72px 0 80px;
+    text-align: center;
+  }
+  .hero .tag {
+    display: inline-block;
+    font-size: .8rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    background: rgba(255,255,255,.14);
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.6rem, 10vw, 5rem);
+    line-height: 1.05;
+    margin-bottom: 18px;
+  }
+  .hero p {
+    max-width: 520px;
+    margin: 0 auto 30px;
+    font-size: 1.1rem;
+    color: #f3dfcb;
+  }
+  .btn {
+    display: inline-block;
+    background: #25d366;
+    color: #06361a;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 15px 28px;
+    border-radius: 999px;
+    font-size: 1.05rem;
+    box-shadow: 0 6px 18px rgba(0,0,0,.25);
+  }
+  .btn:hover { background: #1ebe5a; }
+
+  section { padding: 56px 0; }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.7rem, 6vw, 2.4rem);
+    text-align: center;
+    margin-bottom: 8px;
+  }
+  .sub { text-align: center; color: var(--muted); margin-bottom: 32px; }
+
+  .menu { display: grid; gap: 18px; grid-template-columns: 1fr; }
+  .card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 26px 22px;
+    box-shadow: 0 4px 16px rgba(60,30,10,.08);
+  }
+  .card .emoji { font-size: 2.2rem; }
+  .card h3 { font-size: 1.25rem; margin: 8px 0 4px; }
+  .card p { color: var(--muted); font-size: .97rem; }
+  .price { margin-top: 12px; font-weight: 700; color: var(--accent-dark); font-size: 1.1rem; }
+
+  .testi-bg { background: #f1e3d0; }
+  .testi { display: grid; gap: 18px; grid-template-columns: 1fr; }
+  blockquote {
+    background: #fff;
+    border-left: 5px solid var(--accent);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  blockquote p { font-style: italic; margin-bottom: 10px; }
+  blockquote cite { font-style: normal; font-weight: 600; color: var(--muted); font-size: .92rem; }
+
+  .cta { text-align: center; background: var(--dark); color: #fff7ee; }
+  .cta h2 { color: #fff7ee; }
+  .cta p { color: #d9c4b0; margin-bottom: 26px; }
+
+  footer { text-align: center; padding: 22px 20px; font-size: .85rem; color: var(--muted); }
+
+  @media (min-width: 700px) {
+    .menu, .testi { grid-template-columns: repeat(3, 1fr); }
+    header.hero { padding: 110px 0 120px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Kedai Kopi Lokal</span>
+    <h1>Kopi Senja</h1>
+    <p>Secangkir hangat untuk menutup hari. Biji kopi pilihan nusantara, diseduh pelan dengan sepenuh hati.</p>
+    <a class="btn" href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Menu Andalan</h2>
+    <p class="sub">Tiga favorit pelanggan kami.</p>
+    <div class="menu">
+      <article class="card">
+        <div class="emoji" aria-hidden="true">☕</div>
+        <h3>Kopi Susu Senja</h3>
+        <p>Espresso, susu segar, dan gula aren. Manis legit, tidak bikin enek.</p>
+        <div class="price">Rp 22.000</div>
+      </article>
+      <article class="card">
+        <div class="emoji" aria-hidden="true">🫖</div>
+        <h3>V60 Single Origin</h3>
+        <p>Seduhan manual dari biji Gayo atau Toraja, aroma buah dan cokelat.</p>
+        <div class="price">Rp 28.000</div>
+      </article>
+      <article class="card">
+        <div class="emoji" aria-hidden="true">🥐</div>
+        <h3>Croissant Mentega</h3>
+        <p>Renyah di luar, lembut di dalam. Teman pas untuk kopi sore.</p>
+        <div class="price">Rp 18.000</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="testi-bg">
+  <div class="wrap">
+    <h2>Kata Mereka</h2>
+    <p class="sub">Cerita dari pelanggan setia.</p>
+    <div class="testi">
+      <blockquote>
+        <p>"Kopi susunya juara. Tempatnya adem, cocok buat kerja sampai sore."</p>
+        <cite>Rina, Freelancer</cite>
+      </blockquote>
+      <blockquote>
+        <p>"V60-nya bersih dan wangi. Baristanya ramah dan mau jelasin bijinya."</p>
+        <cite>Dimas, Mahasiswa</cite>
+      </blockquote>
+      <blockquote>
+        <p>"Langganan tiap pulang kantor. Pesan lewat WhatsApp praktis, tinggal ambil."</p>
+        <cite>Sari, Karyawan</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Lapar atau ngantuk?</h2>
+    <p>Pesan sekarang, kami siapkan sebelum kamu sampai.</p>
+    <a class="btn" href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+  </div>
+</section>
+
+<footer>&copy; 2026 Kopi Senja. Buka setiap hari 10.00 - 22.00.</footer>
+
+</body>
+</html>

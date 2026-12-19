@@ -1,0 +1,1 @@
+Buatkan landing page satu file HTML untuk kedai kopi "Kopi Senja": hero dengan judul besar, tiga kartu menu, bagian testimoni, dan tombol pesan lewat WhatsApp. Tampilan rapi di HP.

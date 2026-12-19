@@ -1,0 +1,5 @@
+Buatkan landing page satu file HTML untuk kedai kopi "Kopi Senja": hero dengan judul besar, tiga kartu menu, bagian testimoni, dan tombol pesan lewat WhatsApp. Tampilan rapi di HP.
+Pakai GSAP dengan ScrollTrigger dan SplitText: judul muncul per kata, elemen masuk satu per satu saat di-scroll.
+Pakai Motion untuk efek hover dan tap di kartu menu.
+Pakai Lenis supaya scroll-nya halus.
+Ambil semua library dari CDN.
