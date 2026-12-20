@@ -1,0 +1,25 @@
+[HOOK 0–3 dtk]
+Ucap: Claude gratis Anda bisa bikinin file PowerPoint beneran.
+Layar: Claude gratis bisa bikin .pptx
+Visual: kartu bukti halaman bantuan Anthropic (tersedia untuk Free) + tumpukan enam slide contoh berlabel "contoh: Claude paket berbayar". Detik 3-6: teks nama "Aulia Rahman" di layar.
+Janji: prompt
+Langkah pertama: Satu, buka Settings, lalu Capabilities, pastikan Create and edit files menyala.
+Syarat: Claude paket Free (web, desktop, aplikasi HP) · pengaturan Create and edit files menyala (bawaan menyala) · Rp0 · membuat file memakai jatah lebih banyak daripada chat biasa; paket Free punya batas pemakaian per 5 jam dan per minggu
+Istilah: Claude gratis (paket Free, disebut "paket gratis") · file PowerPoint berformat PPTX · pengaturan Create and edit files · prompt · akun berbayar (paket Pro ke atas)
+
+Satu, buka Settings, lalu Capabilities, pastikan Create and edit files menyala.
+Dua, tulis prompt empat bagian.
+Topik dan penontonnya.
+Jumlah slide dan isi tiap slide.
+Gaya, misalnya warna krem dan cokelat, judul besar.
+Terakhir, sebut jelas file PowerPoint berformat PPTX, plus catatan pembicara.
+Tiga, unduh filenya, atau simpan ke Google Drive, lalu cek dan rapikan di PowerPoint atau Google Slides.
+Enam slide kedai kopi ini dibuat Claude dari prompt itu, di akun berbayar, tapi fiturnya ada juga di paket gratis.
+Bukan sulap. Begini cara kerjanya.
+Claude nggak menggambar slide.
+Ia menulis kode, menjalankannya di komputer terisolasi miliknya, lalu menyerahkan filenya.
+Kayak tukang kayu: Anda kasih ukuran, dia yang potong dan rakit.
+Ukurannya, ya prompt tadi.
+Satu catatan: bikin file memakai jatah lebih banyak daripada chat biasa, dan paket gratis ada batasnya.
+Besok mau versi Excel atau versi dari materi PDF? Tulis A atau B.
+Prompt lengkapnya ada di caption. Simpan dulu biar nggak lupa.

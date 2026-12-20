@@ -1,0 +1,96 @@
+{
+ "style": "kanvas",
+ "series": "bukan-sulap",
+ "topic": "Aulia Rahman · Bukan Sulap",
+ "tail": 1.5,
+ "payoff": 8,
+ "langkahPertama": "Satu, buka Settings, lalu Capabilities, pastikan Create and edit files menyala.",
+ "keywords": ["PowerPoint", "prompt"],
+ "seriesLine": {"from": 88, "to": 92},
+ "loop": {"text": "Prompt di akhir", "from": 19, "until": 152},
+ "hook": {"until": 7, "items": [
+  {"kind": "evidence", "src": "bukti/hasil-grid.png", "source": "contoh: Claude paket berbayar · promosi-kedai-kopi.pptx", "w": 700}
+ ]},
+ "punch": [6, 21, 68, 88, 105, 152],
+ "lines": [
+  {"from": 0, "split": 0, "key": [6]},
+  {"from": 8, "split": 13, "key": [14]},
+  {"from": 19, "split": 20, "key": [21]},
+  {"from": 24, "split": 24, "key": [24]},
+  {"from": 27, "split": 27, "key": [30]},
+  {"from": 33, "split": 34, "key": [36]},
+  {"from": 41, "split": 42, "key": [47]},
+  {"from": 51, "split": 52, "key": [57]},
+  {"from": 59, "split": 60, "key": [62]},
+  {"from": 68, "split": 73, "key": [74]},
+  {"from": 78, "split": 81, "key": [86]},
+  {"from": 88, "split": 88, "key": [89]},
+  {"from": 93, "split": 94, "key": [95]},
+  {"from": 97, "split": 98, "key": [99]},
+  {"from": 105, "split": 105, "key": [106]},
+  {"from": 108, "split": 111, "key": [113]},
+  {"from": 119, "split": 119, "key": [121]},
+  {"from": 123, "split": 125, "key": [128]},
+  {"from": 134, "split": 134, "key": [138]},
+  {"from": 139, "split": 139, "key": [142]},
+  {"from": 148, "split": 148, "key": [149]},
+  {"from": 152, "split": 152, "key": [153]},
+  {"from": 157, "split": 157, "key": [157]}
+ ],
+ "panels": [
+  {"at": 8, "char": "none", "pose": "menunjuk", "items": [
+   {"kind": "evidence", "src": "bukti/pengaturan.png", "source": "support.claude.com · Create and edit files with Claude", "w": 760,
+    "mark": {"at": 10, "rects": [{"x": 3.64, "y": 71.51, "w": 37.75, "h": 6.03}]},
+    "note": {"at": 13, "text": "Free: bawaannya menyala", "x": 6, "y": 101}}
+  ]},
+  {"at": 19, "char": "right", "pose": "menjelaskan", "topic": "Bukan Sulap · Claude bikin PPT", "items": [
+   {"kind": "checklist", "title": "Prompt empat bagian", "items": [
+    {"at": 24, "text": "1. Topik + penonton", "doneAt": 27},
+    {"at": 27, "text": "2. Jumlah slide + isi", "doneAt": 33},
+    {"at": 33, "text": "3. Gaya: warna, judul", "doneAt": 41},
+    {"at": 41, "text": "4. File .pptx + catatan pembicara", "doneAt": 48, "tone": "good"}
+   ]}
+  ]},
+  {"at": 51, "char": "left", "pose": "menunjuk", "items": [
+   {"kind": "stepper", "items": [
+    {"at": 52, "text": "Unduh file .pptx"},
+    {"at": 55, "text": "atau simpan ke Google Drive"},
+    {"at": 60, "text": "Cek dan rapikan di PowerPoint / Google Slides"}
+   ]}
+  ]},
+  {"at": 68, "char": "none", "items": [
+   {"kind": "evidence", "src": "bukti/hasil-grid.png", "source": "contoh: Claude paket berbayar · dibuka dan dicek 20 Des 2026", "w": 760,
+    "note": {"at": 73, "text": "6 slide dari prompt tadi", "x": 6, "y": 101}}
+  ]},
+  {"at": 81, "char": "none", "items": [
+   {"kind": "evidence", "src": "bukti/tersedia.png", "source": "support.claude.com · Create and edit files with Claude", "w": 760,
+    "mark": {"at": 82, "rects": [{"x": 64.3, "y": 75.69, "w": 23.06, "h": 4.09}, {"x": 8.41, "y": 80.7, "w": 30.2, "h": 4.09}]},
+    "note": {"at": 85, "text": "termasuk Free", "x": 6, "y": 101}}
+  ]},
+  {"at": 93, "char": "right", "pose": "menjelaskan", "items": [
+   {"kind": "illus", "name": "recipe-kitchen", "steps": [97, 100], "labels": ["slide 1: judul besar", "slide 2-5: isi", "simpan jadi .pptx"]}
+  ]},
+  {"at": 105, "char": "right", "pose": "setuju", "items": [
+   {"kind": "card", "icon": {"name": "file", "color": "good"}, "tag": "FILE JADI", "title": "promosi-kedai-kopi.pptx", "text": "tinggal unduh", "tone": "good", "w": 560}
+  ]},
+  {"at": 108, "char": "left", "pose": "menjelaskan", "items": [
+   {"kind": "flow", "items": [
+    {"at": 111, "emoji": "📏", "label": "ukuran = prompt"},
+    {"at": 114, "emoji": "🪚", "label": "potong & rakit = kode"},
+    {"at": 118, "icon": {"name": "file", "color": "good"}, "label": "jadi = file"}
+   ]}
+  ]},
+  {"at": 123, "char": "left", "pose": "stop", "items": [
+   {"kind": "card", "icon": {"name": "clock", "color": "warn"}, "tag": "CATATAN", "title": "Bikin file makan jatah lebih banyak", "text": "paket Free: batas per 5 jam dan per minggu", "tone": "warn", "w": 560}
+  ]},
+  {"at": 139, "char": "none", "pose": "berpikir", "items": [
+   {"kind": "row", "gap": 30, "items": [
+    {"kind": "card", "at": 141, "icon": {"name": "file", "color": "good"}, "tag": "A", "title": "Versi Excel", "tone": "good", "w": 440},
+    {"kind": "card", "at": 144, "icon": {"name": "book", "color": "sky"}, "tag": "B", "title": "PPT dari materi PDF", "tone": "sky", "w": 440}
+   ]}
+  ]},
+  {"at": 152, "char": "left", "pose": "menunjuk", "items": [
+   {"kind": "card", "icon": {"name": "gift", "color": "good"}, "tag": "DI CAPTION", "title": "Prompt lengkap + rumus 4 bagian", "tone": "good", "stamp": {"at": 157, "text": "Simpan", "tone": "good"}, "w": 560}
+  ]}
+ ]
+}

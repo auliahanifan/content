@@ -1,0 +1,4 @@
+Buatkan file PowerPoint (.pptx) 6 slide untuk presentasi "Promosi Kedai Kopi di Instagram" bagi pemilik usaha kecil.
+Isi tiap slide: 1) judul, 2) masalah yang sering terjadi, 3) tiga langkah promosi, 4) contoh jadwal posting seminggu, 5) cara mengukur hasil, 6) penutup dan ajakan.
+Gaya: warna krem dan cokelat kopi, judul besar, maksimal lima baris per slide.
+Tambahkan catatan pembicara di setiap slide.

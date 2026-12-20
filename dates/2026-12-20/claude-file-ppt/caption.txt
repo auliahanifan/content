@@ -1,0 +1,30 @@
+Cara bikin file PowerPoint (.pptx) pakai Claude gratis: satu pengaturan + prompt empat bagian
+
+Claude paket Free bisa membuat file PowerPoint yang bisa diunduh, bukan cuma teks yang Anda salin satu per satu.
+
+Langkahnya:
+1. Buka Settings > Capabilities, pastikan "Create and edit files" menyala (di tampilan Settings lama namanya "Code execution and file creation"; di paket Free bawaannya sudah menyala). Di HP: buka menu samping, ketuk ikon gear atau foto profil, lalu Settings > Capabilities.
+2. Tempel prompt ini, ganti topik dan isinya:
+
+"Buatkan file PowerPoint (.pptx) 6 slide untuk presentasi "Promosi Kedai Kopi di Instagram" bagi pemilik usaha kecil.
+Isi tiap slide: 1) judul, 2) masalah yang sering terjadi, 3) tiga langkah promosi, 4) contoh jadwal posting seminggu, 5) cara mengukur hasil, 6) penutup dan ajakan.
+Gaya: warna krem dan cokelat kopi, judul besar, maksimal lima baris per slide.
+Tambahkan catatan pembicara di setiap slide."
+
+3. Unduh filenya atau simpan ke Google Drive, lalu buka dan rapikan di PowerPoint atau Google Slides.
+
+Rumus prompt empat bagian:
+1. Topik dan penontonnya
+2. Jumlah slide dan isi tiap slide
+3. Gaya: warna, ukuran judul, batas baris
+4. Sebut jelas "file .pptx" plus catatan pembicara (kalau format tidak disebut, Claude bisa membuat deck di dalam Claude, bukan file PowerPoint)
+
+Catatan: membuat file memakai jatah pemakaian lebih banyak daripada chat biasa. Contoh enam slide di video dibuat dengan Claude di sesi kerja kami (paket berbayar) dari prompt di atas, lalu dibuka dan dicek pada 20 Des 2026. Hasil AI bisa berbeda tiap kali, jadi periksa isinya sebelum dipresentasikan.
+
+Sumber: Anthropic, "Create and edit files with Claude" (support.claude.com) dan claude.com/pricing, dicek 20 Des 2026.
+
+Suara pada video ini dibuat dengan AI.
+
+Besok mau yang mana? A) versi Excel, B) PowerPoint dari materi PDF. Tulis A atau B di komentar.
+
+#RumitJadiJelas #BukanSulap #Claude #PowerPoint #AI
