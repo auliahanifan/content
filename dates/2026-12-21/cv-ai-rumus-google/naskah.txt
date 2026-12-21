@@ -1,0 +1,23 @@
+[HOOK 0–3 dtk]
+Ucap: Rumus CV ini dari Google sendiri. Yang ngerjain, suruh AI Anda.
+Layar: Rumus CV dari Google sendiri
+Visual: kliping postingan resmi Google (LinkedIn, Feb 2025) dengan rumus "Accomplished [X] as measured by [Y] by doing [Z]" distabilo + kartu hasil sebelum/sesudah. Detik 3-6: teks nama "Aulia Rahman" di layar.
+Janji: prompt
+Langkah pertama: Satu, tempel teks lowongan yang mau Anda lamar ke ChatGPT, Gemini, atau Claude.
+Syarat: ChatGPT, Gemini, atau Claude paket gratis · chat teks · Rp0 · hasil bisa beda antar alat, tetap dicek; hapus data pribadi sebelum ditempel
+Istilah: lowongan (teks iklan kerja) · pengalaman mentah · rumus (hasil, angka, cara) · AI (ChatGPT, Gemini, atau Claude)
+
+Satu, tempel teks lowongan yang mau Anda lamar ke ChatGPT, Gemini, atau Claude.
+Dua, tempel pengalaman Anda apa adanya, tanpa NIK, alamat, dan nomor HP.
+Tiga, minta pakai rumus ini: hasil apa, diukur angka apa, dengan cara apa.
+Empat, tambahkan: jangan mengarang angka, tanyakan kalau datanya kurang.
+Bukan sulap. Begini cara kerjanya.
+AI nggak kenal Anda. Ia menebak kata berikutnya yang paling mungkin.
+Tanpa angka dari Anda, ia bisa ngisi angka yang terdengar meyakinkan.
+Kayak penulis CV yang belum kenal Anda: tanpa bahan, ya ngisi yang kelihatan pantas.
+Lowongan memberi AI kata kunci, dan prompt tadi membatasinya ke yang Anda kerjakan.
+Contoh dari Claude, data fiktif: follower delapan ratus jadi dua ribu tiga ratus dalam enam bulan.
+Angka promo kosong, AI tanyakan dulu.
+Tetap baca ulang tiap angkanya.
+Besok mau surat lamaran atau latihan wawancara? Tulis A atau B.
+Prompt-nya di caption. Simpan dulu biar nggak lupa. Follow, besok kita bikin sesuai pilihan Anda.

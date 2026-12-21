@@ -1,0 +1,11 @@
+Saya mau melamar lowongan di bawah. Tulis ulang pengalaman saya jadi poin CV.
+Aturan:
+1. Tiap poin pakai rumus: hasil apa, diukur dengan angka apa, dengan cara apa.
+2. Pakai kata kunci dari lowongan, hanya yang memang sesuai dengan pengalaman saya.
+3. Jangan mengarang angka atau pencapaian yang tidak saya tulis. Kalau datanya kurang, tanyakan dulu ke saya.
+
+LOWONGAN:
+[tempel teks lowongan]
+
+PENGALAMAN SAYA:
+[tempel pengalaman Anda apa adanya]

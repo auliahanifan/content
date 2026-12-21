@@ -1,0 +1,36 @@
+Cara bikin CV pakai AI gratis (ChatGPT, Gemini, Claude) dengan rumus CV dari Google, dan prompt yang melarang AI mengarang angka
+
+Akun resmi Google di LinkedIn dan video rekrutmen Life at Google menyarankan rumus: Accomplished [X] as measured by [Y] by doing [Z] (hasil apa, diukur angka apa, dengan cara apa), dan CV disesuaikan dengan lowongan.
+
+Langkahnya:
+1. Tempel teks lowongan ke ChatGPT, Gemini, atau Claude (paket gratis cukup, ini chat teks biasa).
+2. Tempel pengalaman Anda apa adanya, boleh berantakan, tanpa NIK, alamat, dan nomor HP.
+3. Tempel prompt ini:
+
+"Saya mau melamar lowongan di bawah. Tulis ulang pengalaman saya jadi poin CV.
+Aturan:
+1. Tiap poin pakai rumus: hasil apa, diukur dengan angka apa, dengan cara apa.
+2. Pakai kata kunci dari lowongan, hanya yang memang sesuai dengan pengalaman saya.
+3. Jangan mengarang angka atau pencapaian yang tidak saya tulis. Kalau datanya kurang, tanyakan dulu ke saya.
+
+LOWONGAN:
+[tempel teks lowongan]
+
+PENGALAMAN SAYA:
+[tempel pengalaman Anda apa adanya]"
+
+4. Jawab pertanyaan AI, lalu baca ulang tiap angka dan sebab-akibatnya sebelum dipakai.
+
+Kenapa dilarang mengarang? AI menebak kata berikutnya yang paling mungkin. Tanpa angka dari Anda, ia bisa mengisi angka yang terdengar meyakinkan padahal salah. Larangan itu mengurangi karangan, tidak menghapusnya.
+
+Catatan:
+1. Hapus NIK, alamat, dan nomor HP sebelum menempel CV ke AI. Di ChatGPT dan Claude paket konsumen, isi chat bisa dipakai melatih model kecuali Anda mematikannya. Gemini meminta Anda tidak memasukkan info rahasia.
+2. Contoh di video memakai data fiktif dan dibuat dengan Claude (paket berbayar) pada 21 Des 2026. Hasil di ChatGPT atau Gemini bisa berbeda.
+
+Sumber (dicek 21 Des 2026): Google di LinkedIn (Feb 2025) dan YouTube Life at Google (10 Feb 2025); Anthropic, "Reduce hallucinations"; OpenAI, "Why language models hallucinate"; halaman harga ChatGPT dan Claude; bantuan privasi Gemini.
+
+Suara pada video ini dibuat dengan AI.
+
+Besok mau yang mana? A) surat lamaran, B) latihan wawancara. Tulis A atau B di komentar.
+
+#RumitJadiJelas #BukanSulap #CV #CariKerja #AI

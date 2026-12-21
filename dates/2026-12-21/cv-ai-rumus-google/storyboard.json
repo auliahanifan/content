@@ -1,0 +1,469 @@
+{
+ "style": "kanvas",
+ "series": "bukan-sulap",
+ "topic": "Aulia Rahman · Bukan Sulap",
+ "tail": 1.5,
+ "payoff": 11,
+ "langkahPertama": "Satu, tempel teks lowongan yang mau Anda lamar ke ChatGPT, Gemini, atau Claude.",
+ "keywords": [
+  "CV",
+  "angka"
+ ],
+ "seriesLine": {
+  "from": 58,
+  "to": 62
+ },
+ "loop": {
+  "text": "Prompt di akhir",
+  "from": 11,
+  "until": 150
+ },
+ "hook": {
+  "until": 10,
+  "items": [
+   {
+    "kind": "evidence",
+    "src": "bukti/google-rumus.png",
+    "source": "Google · LinkedIn resmi, Feb 2025",
+    "w": 700,
+    "mark": {
+     "at": 1,
+     "rects": [
+      {
+       "x": 22.68,
+       "y": 66.8,
+       "w": 62.4,
+       "h": 7.52
+      },
+      {
+       "x": 9.32,
+       "y": 76.09,
+       "w": 13.68,
+       "h": 7.52
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "punch": [
+  4,
+  39,
+  59,
+  84,
+  131,
+  153
+ ],
+ "lines": [
+  {
+   "from": 0,
+   "split": 0,
+   "key": [
+    4
+   ]
+  },
+  {
+   "from": 11,
+   "split": 12,
+   "key": [
+    14
+   ]
+  },
+  {
+   "from": 20,
+   "split": 20,
+   "key": [
+    20
+   ]
+  },
+  {
+   "from": 24,
+   "split": 25,
+   "key": [
+    26
+   ]
+  },
+  {
+   "from": 36,
+   "split": 39,
+   "key": [
+    39
+   ]
+  },
+  {
+   "from": 41,
+   "split": 41,
+   "key": [
+    44
+   ]
+  },
+  {
+   "from": 49,
+   "split": 51,
+   "key": [
+    52
+   ]
+  },
+  {
+   "from": 58,
+   "split": 58,
+   "key": [
+    59
+   ]
+  },
+  {
+   "from": 63,
+   "split": 67,
+   "key": [
+    68
+   ]
+  },
+  {
+   "from": 74,
+   "split": 78,
+   "key": [
+    84
+   ]
+  },
+  {
+   "from": 85,
+   "split": 86,
+   "key": [
+    86
+   ]
+  },
+  {
+   "from": 92,
+   "split": 94,
+   "key": [
+    98
+   ]
+  },
+  {
+   "from": 99,
+   "split": 100,
+   "key": [
+    102
+   ]
+  },
+  {
+   "from": 104,
+   "split": 105,
+   "key": [
+    107
+   ]
+  },
+  {
+   "from": 112,
+   "split": 115,
+   "key": [
+    116
+   ]
+  },
+  {
+   "from": 117,
+   "split": 118,
+   "key": [
+    121
+   ]
+  },
+  {
+   "from": 128,
+   "split": 131,
+   "key": [
+    132
+   ]
+  },
+  {
+   "from": 134,
+   "split": 134,
+   "key": [
+    138
+   ]
+  },
+  {
+   "from": 139,
+   "split": 141,
+   "key": [
+    141
+   ]
+  },
+  {
+   "from": 146,
+   "split": 146,
+   "key": [
+    147
+   ]
+  },
+  {
+   "from": 150,
+   "split": 150,
+   "key": [
+    150
+   ]
+  },
+  {
+   "from": 158,
+   "split": 158,
+   "key": [
+    158
+   ]
+  }
+ ],
+ "panels": [
+  {
+   "at": 11,
+   "char": "right",
+   "pose": "menunjuk",
+   "topic": "Bukan Sulap · CV pakai AI",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Langkahnya",
+     "items": [
+      {
+       "at": 12,
+       "text": "1. Tempel teks lowongan",
+       "doneAt": 24
+      },
+      {
+       "at": 25,
+       "text": "2. Tempel pengalaman apa adanya",
+       "doneAt": 36
+      },
+      {
+       "at": 30,
+       "text": "tanpa NIK, alamat, nomor HP",
+       "tone": "warn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 36,
+   "char": "none",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "bukti/google-rumus.png",
+     "source": "Google · LinkedIn resmi, Feb 2025",
+     "w": 760,
+     "mark": {
+      "at": 39,
+      "rects": [
+       {
+        "x": 22.68,
+        "y": 66.8,
+        "w": 62.4,
+        "h": 7.52
+       },
+       {
+        "x": 9.32,
+        "y": 76.09,
+        "w": 13.68,
+        "h": 7.52
+       }
+      ]
+     },
+     "note": {
+      "at": 41,
+      "text": "hasil · angka · cara",
+      "x": 6,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 49,
+   "char": "left",
+   "pose": "stop",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "warning",
+      "color": "warn"
+     },
+     "tag": "4. TAMBAHKAN",
+     "title": "Jangan mengarang angka",
+     "text": "tanyakan kalau datanya kurang",
+     "tone": "warn",
+     "w": 560
+    }
+   ]
+  },
+  {
+   "at": 63,
+   "char": "none",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "flow",
+     "items": [
+      {
+       "at": 68,
+       "label": "tebak kata",
+       "name": "chat",
+       "color": "sky"
+      },
+      {
+       "at": 74,
+       "label": "tanpa angka Anda",
+       "name": "cross",
+       "color": "bad"
+      },
+      {
+       "at": 81,
+       "label": "angka karangan",
+       "name": "warning",
+       "color": "warn"
+      }
+     ],
+     "size": 120
+    }
+   ],
+   "zoom": 0.85
+  },
+  {
+   "at": 85,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "user",
+      "color": "accent"
+     },
+     "tag": "ANALOGI",
+     "title": "Penulis CV yang belum kenal Anda",
+     "text": "tanpa bahan, ya ngisi yang kelihatan pantas",
+     "w": 560
+    }
+   ]
+  },
+  {
+   "at": 99,
+   "char": "none",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "flow",
+     "op": "+",
+     "items": [
+      {
+       "at": 99,
+       "label": "lowongan: kata kunci",
+       "name": "file",
+       "color": "sky"
+      },
+      {
+       "at": 105,
+       "label": "prompt: batasnya",
+       "name": "lock",
+       "color": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 112,
+   "char": "none",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "bukti/hasil-cv.png",
+     "source": "contoh: data fiktif · dibuat dengan Claude",
+     "w": 760,
+     "note": {
+      "at": 131,
+      "text": "AI bertanya dulu",
+      "x": 58,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 134,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "check",
+      "color": "good"
+     },
+     "tag": "SEBELUM DIKIRIM",
+     "title": "Baca ulang tiap angka",
+     "tone": "good",
+     "w": 560
+    }
+   ]
+  },
+  {
+   "at": 139,
+   "char": "none",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "row",
+     "gap": 30,
+     "items": [
+      {
+       "kind": "card",
+       "at": 141,
+       "icon": {
+        "name": "file",
+        "color": "good"
+       },
+       "tag": "A",
+       "title": "Surat lamaran",
+       "tone": "good",
+       "w": 440
+      },
+      {
+       "kind": "card",
+       "at": 144,
+       "icon": {
+        "name": "chat",
+        "color": "sky"
+       },
+       "tag": "B",
+       "title": "Latihan wawancara",
+       "tone": "sky",
+       "w": 440
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 150,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "icon": {
+      "name": "gift",
+      "color": "good"
+     },
+     "tag": "DI CAPTION",
+     "title": "Prompt lengkap, tinggal salin",
+     "tone": "good",
+     "stamp": {
+      "at": 153,
+      "text": "Simpan",
+      "tone": "good"
+     },
+     "w": 560
+    }
+   ]
+  }
+ ]
+}

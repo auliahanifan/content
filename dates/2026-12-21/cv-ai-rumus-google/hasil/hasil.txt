@@ -1,0 +1,4 @@
+Hasil (dibuat Claude di sesi kerja ini, paket berbayar, 21 Des 2026, dari prompt.txt + lowongan-fiktif.txt + pengalaman-mentah.txt):
+- Menaikkan pengikut Instagram toko kue dari 800 menjadi 2.300 dalam 6 bulan dengan menyusun kalender konten dan posting 3 kali seminggu.
+- Menyusun kalender konten mingguan di Google Sheets agar jadwal posting tetap konsisten.
+Pertanyaan dari AI: Promo Lebaran: berapa kenaikan pesanannya? Saya tidak menulis angka sebelum Anda mengisinya.
