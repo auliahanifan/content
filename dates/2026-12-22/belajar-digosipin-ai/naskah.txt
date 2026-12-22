@@ -1,0 +1,21 @@
+[HOOK 0–3 dtk]
+Ucap: Materi susah? Jangan cuma minta rangkuman. Suruh AI ngegosip.
+Layar: Suruh AI ngegosip
+Visual: kartu chat berisi balasan asli Claude tentang inflasi dengan gaya gosip, frasa "Tuh, inflasi!" distabilo. Detik 3-6: teks nama "Aulia Rahman" di layar.
+Janji: prompt
+Langkah pertama: Satu, tempel materi Anda, lalu ketik: jelaskan seperti teman yang lagi ngegosip.
+Syarat: ChatGPT, Claude, atau Gemini paket gratis · chat teks biasa · Rp0 · selama batas pemakaian cukup; hasil bisa beda antar alat dan tetap dicek ke materi
+Istilah: materi (catatan atau teks yang ditempel) · AI (ChatGPT, Claude, atau Gemini)
+
+Satu, tempel materi Anda, lalu ketik: jelaskan seperti teman yang lagi ngegosip.
+Contoh dari Claude, materinya inflasi: "Cabai naik dikit, langsung pada teriak, tuh, inflasi! Padahal belum tentu, say."
+Dua, minta satu soal, suruh AI tunggu, lalu jawab tanpa lihat materi.
+Tiga, kalau Anda salah, minta petunjuk dulu, bukan jawabannya.
+Bukan sulap. Begini cara kerjanya.
+Penjelasan AI yang enak dibaca bisa bikin kita merasa paham. Tapi di satu riset ke mahasiswa, nilai tesnya nggak terbukti lebih tinggi daripada baca teks biasa.
+Kayak nonton orang berenang. Kelihatannya gampang, sampai Anda nyemplung sendiri.
+Nah, soal tadi itu nyemplungnya. Gosipnya cuma pintu masuk.
+Bisa di paket gratis ChatGPT, Claude, atau Gemini.
+AI bisa salah, jadi cocokkan lagi sama materinya.
+Berikutnya mau A, kartu hafalan, atau B, jadwal belajar? Tulis A atau B.
+Prompt lengkapnya di caption. Simpan dulu biar nggak lupa. Follow, biar nggak ketinggalan lanjutannya.

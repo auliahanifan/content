@@ -1,0 +1,32 @@
+Cara belajar pakai AI gratis (ChatGPT, Claude, Gemini): satu prompt yang menjelaskan materi Anda seperti gosip, lalu menguji Anda satu soal demi satu soal
+
+Langkahnya:
+1. Salin prompt di bawah ke ChatGPT, Claude, atau Gemini. Paket gratis bisa, selama batas pemakaiannya cukup.
+2. Tempel materi atau catatan Anda di bagian bawah.
+3. Jawab soalnya tanpa melihat materi. Kalau salah, minta petunjuk dulu.
+
+"Ajari saya materi di bawah ini.
+1. Jelaskan dulu seperti teman yang lagi ngegosip: siapa tokohnya, siapa ngapain, siapa yang kena akibatnya. Pakai bahasa sehari-hari, faktanya tetap dari materi.
+2. Setelah itu tanya saya satu soal, lalu tunggu jawaban saya.
+3. Kalau saya salah, kasih petunjuk dulu, jangan langsung jawabannya.
+4. Ulangi sampai tiga soal, lalu sebutkan bagian mana yang masih perlu saya ulang.
+
+MATERI:
+[tempel materi atau catatan Anda]"
+
+Kalau AI memberi beberapa soal sekaligus, balas: "Satu soal dulu, tunggu jawaban saya."
+
+Kenapa harus ada soalnya? Dalam satu riset pada mahasiswa (November 2026), penjelasan AI yang lancar dibaca membuat peserta merasa lebih paham, tetapi nilai tesnya tidak terbukti lebih tinggi daripada penjelasan yang kurang lancar atau teks biasa. Gaya gosip cuma pintu masuk; soalnya yang mengecek apakah Anda sudah paham.
+
+Catatan:
+1. AI bisa salah menjelaskan. Cocokkan lagi dengan materi aslinya.
+2. Contoh di video dibuat dengan Claude (paket berbayar) pada 22 Des 2026, materinya definisi inflasi dari Bank Indonesia. Hasil di alat lain bisa berbeda.
+3. ChatGPT juga punya mode belajar resmi: ketik @study di awal pesan, lalu pilih Study.
+
+Sumber: OpenAI Help Center, "Using study mode in ChatGPT" (Des 2026); Zhang, Frontiers in Psychology (17 Nov 2026); Bank Indonesia, "Inflasi".
+
+Suara pada video ini dibuat dengan AI.
+
+Berikutnya mau yang mana? A) kartu hafalan, B) jadwal belajar. Tulis A atau B di komentar.
+
+#RumitJadiJelas #BukanSulap #BelajarPakaiAI #ChatGPT #TipsBelajar

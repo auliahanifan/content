@@ -1,0 +1,22 @@
+Diuji 22 Des 2026 dengan Claude (sesi baru, paket berbayar), prompt di prompt.txt, materi: definisi dan penyebab inflasi dari bi.go.id.
+
+[Claude, balasan 1, awal]
+Eh, sini deh, lagi rame nih soal si Inflasi.
+Orang sering salah tuduh. Ada satu barang naik harga, langsung teriak, "Wah, inflasi!" Padahal belum tentu. Dia baru layak disebut inflasi kalau harga barang dan jasa naik secara umum dan terus-menerus dalam jangka waktu tertentu. Kalau yang naik cuma satu atau dua barang, itu bukan inflasi, kecuali kenaikannya meluas atau bikin harga barang lain ikut naik.
+...
+Soal 1 dari 3
+Harga cabai di pasar naik tajam minggu ini, tapi harga barang lain tetap. Apakah ini sudah bisa disebut inflasi? Kasih alasannya, ya.
+
+[Pengguna]
+Iya, itu sudah inflasi, kan harganya naik tajam.
+
+[Claude, balasan 2]
+Belum tepat, tapi wajar kalau terkecoh, soalnya kata "tajam" memang bikin kesannya gawat.
+Petunjuknya: di definisi inflasi, yang jadi ukuran bukan seberapa tajam naiknya. Coba ingat lagi dua syarat yang harus dipenuhi kenaikan harga, lalu cek satu-satu ke kasus ini. Barang apa saja yang naik, dan sudah berapa lama?
+Jadi, menurut kamu kenaikan harga cabai tadi sudah inflasi atau belum? Kenapa?
+
+=== Uji prompt pendek (yang diucapkan di langkah satu), sesi Claude baru, 22 Des 2026 ===
+[Pengguna] Jelaskan seperti teman yang lagi ngegosip. + materi inflasi yang sama
+[Claude, awal]
+Eh, sini deh, duduk dulu. Lo udah denger belum soal si Inflasi? Itu lho, yang bikin duit lo rasanya makin nggak ada harganya.
+Jadi gini. Banyak yang salah paham sama dia. Cabai naik dikit, langsung pada teriak, "Tuh, inflasi!" Padahal belum tentu, say. Kalau yang naik cuma satu-dua barang, itu mah si cabai lagi drama sendiri. Baru disebut inflasi kalau harga barang dan jasa naiknya rame-rame dan terus-terusan.

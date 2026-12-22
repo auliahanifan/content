@@ -1,0 +1,563 @@
+{
+ "style": "kanvas",
+ "character": "paper",
+ "series": "bukan-sulap",
+ "topic": "Aulia Rahman · Bukan Sulap",
+ "tail": 1.5,
+ "payoff": 9,
+ "langkahPertama": "Satu, tempel materi Anda, lalu ketik: jelaskan seperti teman yang lagi ngegosip.",
+ "keywords": [
+  "ngegosip"
+ ],
+ "captionFix": {
+  "25": "inflasi:"
+ },
+ "seriesLine": {
+  "from": 59,
+  "to": 63
+ },
+ "loop": {
+  "text": "Prompt di akhir",
+  "from": 9,
+  "until": 138
+ },
+ "hook": {
+  "until": 8,
+  "items": [
+   {
+    "kind": "evidence",
+    "src": "bukti/gosip.png",
+    "source": "balasan asli Claude · 22 Des 2026",
+    "w": 700,
+    "mark": {
+     "at": 1,
+     "rects": [
+      {
+       "x": 4.55,
+       "y": 56.6,
+       "w": 28.73,
+       "h": 7.44
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "punch": [
+  8,
+  33,
+  55,
+  82,
+  104,
+  141
+ ],
+ "lines": [
+  {
+   "from": 0,
+   "split": 0,
+   "key": [
+    8
+   ]
+  },
+  {
+   "from": 9,
+   "split": 10,
+   "key": [
+    11
+   ]
+  },
+  {
+   "from": 15,
+   "split": 16,
+   "key": [
+    20
+   ]
+  },
+  {
+   "from": 21,
+   "split": 24,
+   "key": [
+    25
+   ]
+  },
+  {
+   "from": 26,
+   "split": 29,
+   "key": [
+    33
+   ]
+  },
+  {
+   "from": 34,
+   "split": 34,
+   "key": [
+    35
+   ]
+  },
+  {
+   "from": 38,
+   "split": 39,
+   "key": [
+    41
+   ]
+  },
+  {
+   "from": 45,
+   "split": 46,
+   "key": [
+    47
+   ]
+  },
+  {
+   "from": 50,
+   "split": 54,
+   "key": [
+    55
+   ]
+  },
+  {
+   "from": 59,
+   "split": 59,
+   "key": [
+    60
+   ]
+  },
+  {
+   "from": 64,
+   "split": 71,
+   "key": [
+    73
+   ]
+  },
+  {
+   "from": 74,
+   "split": 76,
+   "key": [
+    77
+   ]
+  },
+  {
+   "from": 80,
+   "split": 82,
+   "key": [
+    83
+   ]
+  },
+  {
+   "from": 86,
+   "split": 87,
+   "key": [
+    88
+   ]
+  },
+  {
+   "from": 90,
+   "split": 91,
+   "key": [
+    93
+   ]
+  },
+  {
+   "from": 94,
+   "split": 96,
+   "key": [
+    98
+   ]
+  },
+  {
+   "from": 100,
+   "split": 104,
+   "key": [
+    104
+   ]
+  },
+  {
+   "from": 105,
+   "split": 107,
+   "key": [
+    107
+   ]
+  },
+  {
+   "from": 109,
+   "split": 111,
+   "key": [
+    112
+   ]
+  },
+  {
+   "from": 117,
+   "split": 120,
+   "key": [
+    121
+   ]
+  },
+  {
+   "from": 125,
+   "split": 128,
+   "key": [
+    129
+   ]
+  },
+  {
+   "from": 134,
+   "split": 134,
+   "key": [
+    135
+   ]
+  },
+  {
+   "from": 138,
+   "split": 141,
+   "key": [
+    141
+   ]
+  },
+  {
+   "from": 142,
+   "split": 142,
+   "key": [
+    142
+   ]
+  },
+  {
+   "from": 147,
+   "split": 150,
+   "key": [
+    150
+   ]
+  }
+ ],
+ "panels": [
+  {
+   "at": 9,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "chatsim",
+     "app": "AI chat",
+     "items": [
+      {
+       "at": 10,
+       "side": "user",
+       "text": "[materi atau catatan saya]"
+      },
+      {
+       "at": 15,
+       "side": "user",
+       "text": "Jelaskan seperti teman yang lagi ngegosip."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 21,
+   "char": "none",
+   "topic": "Bukan Sulap · belajar pakai AI",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "bukti/gosip.png",
+     "source": "balasan asli Claude · 22 Des 2026",
+     "w": 780,
+     "mark": {
+      "at": 32,
+      "rects": [
+       {
+        "x": 4.55,
+        "y": 56.6,
+        "w": 28.73,
+        "h": 7.44
+       }
+      ]
+     },
+     "note": {
+      "at": 35,
+      "text": "belum tentu, say",
+      "x": 56,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 38,
+   "char": "right",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Lalu minta diuji",
+     "items": [
+      {
+       "at": 39,
+       "text": "Satu soal dulu",
+       "doneAt": 42
+      },
+      {
+       "at": 42,
+       "text": "AI menunggu",
+       "doneAt": 45
+      },
+      {
+       "at": 45,
+       "text": "Jawab tanpa lihat materi",
+       "doneAt": 49,
+       "tone": "accent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 50,
+   "char": "none",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "bukti/soal.png",
+     "source": "balasan asli Claude · 22 Des 2026",
+     "w": 780,
+     "mark": {
+      "at": 54,
+      "rects": [
+       {
+        "x": 4.55,
+        "y": 72.89,
+        "w": 27.69,
+        "h": 6.44
+       }
+      ]
+     },
+     "note": {
+      "at": 57,
+      "text": "petunjuk, bukan jawaban",
+      "x": 30,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 64,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "w": 560,
+     "tag": "ENAK DIBACA",
+     "title": "Terasa paham",
+     "text": "belum tentu bisa menjawab",
+     "icon": {
+      "name": "book",
+      "color": "sky"
+     },
+     "tone": "sky"
+    }
+   ]
+  },
+  {
+   "at": 74,
+   "char": "none",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "bukti/riset.png",
+     "source": "Frontiers in Psychology · 17 Nov 2026",
+     "w": 860,
+     "mark": {
+      "at": 82,
+      "rects": [
+       {
+        "x": 40.67,
+        "y": 51.01,
+        "w": 42.24,
+        "h": 12.75
+       },
+       {
+        "x": 3.64,
+        "y": 65.77,
+        "w": 16.84,
+        "h": 12.75
+       }
+      ]
+     },
+     "note": {
+      "at": 84,
+      "text": "nilai tes: beda tak terbukti",
+      "x": 26,
+      "y": 102
+     }
+    }
+   ]
+  },
+  {
+   "at": 90,
+   "char": "none",
+   "items": [
+    {
+     "kind": "row",
+     "gap": 30,
+     "op": "vs",
+     "items": [
+      {
+       "kind": "card",
+       "at": 90,
+       "w": 400,
+       "tag": "NONTON",
+       "title": "Terasa bisa",
+       "icon": {
+        "name": "play",
+        "color": "sky"
+       },
+       "tone": "sky"
+      },
+      {
+       "kind": "card",
+       "at": 96,
+       "w": 400,
+       "tag": "NYEMPLUNG",
+       "title": "Baru teruji",
+       "icon": {
+        "name": "zap",
+        "color": "accent"
+       },
+       "tone": "accent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 100,
+   "char": "none",
+   "items": [
+    {
+     "kind": "flow",
+     "items": [
+      {
+       "at": 100,
+       "label": "gosip: pintu masuk",
+       "name": "chat",
+       "color": "sky"
+      },
+      {
+       "at": 104,
+       "label": "soal: nyemplung",
+       "name": "check",
+       "color": "good"
+      }
+     ],
+     "size": 200
+    }
+   ]
+  },
+  {
+   "at": 109,
+   "char": "right",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Paket gratis bisa",
+     "items": [
+      {
+       "at": 113,
+       "text": "ChatGPT",
+       "doneAt": 113,
+       "tone": "good"
+      },
+      {
+       "at": 114,
+       "text": "Claude",
+       "doneAt": 114,
+       "tone": "good"
+      },
+      {
+       "at": 116,
+       "text": "Gemini",
+       "doneAt": 116,
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 117,
+   "char": "left",
+   "pose": "stop",
+   "items": [
+    {
+     "kind": "card",
+     "w": 560,
+     "tag": "AI BISA SALAH",
+     "title": "Cocokkan ke materi asli",
+     "icon": {
+      "name": "warning",
+      "color": "warn"
+     },
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "at": 125,
+   "char": "none",
+   "items": [
+    {
+     "kind": "row",
+     "gap": 30,
+     "items": [
+      {
+       "kind": "card",
+       "at": 127,
+       "w": 440,
+       "tag": "A",
+       "title": "Kartu hafalan",
+       "icon": {
+        "name": "file",
+        "color": "good"
+       },
+       "tone": "good"
+      },
+      {
+       "kind": "card",
+       "at": 131,
+       "w": 440,
+       "tag": "B",
+       "title": "Jadwal belajar",
+       "icon": {
+        "name": "clock",
+        "color": "sky"
+       },
+       "tone": "sky"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 138,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "w": 560,
+     "tag": "DI CAPTION",
+     "title": "Prompt lengkap, tinggal salin",
+     "icon": {
+      "name": "gift",
+      "color": "good"
+     },
+     "tone": "good",
+     "text": "Simpan dulu biar nggak lupa"
+    }
+   ]
+  }
+ ]
+}
