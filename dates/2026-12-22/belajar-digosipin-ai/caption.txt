@@ -21,7 +21,7 @@ Kenapa harus ada soalnya? Dalam satu riset pada mahasiswa (November 2026), penje
 Catatan:
 1. AI bisa salah menjelaskan. Cocokkan lagi dengan materi aslinya.
 2. Contoh di video dibuat dengan Claude (paket berbayar) pada 22 Des 2026, materinya definisi inflasi dari Bank Indonesia. Hasil di alat lain bisa berbeda.
-3. ChatGPT juga punya mode belajar resmi: ketik @study di awal pesan, lalu pilih Study.
+3. ChatGPT juga punya mode belajar resmi: di web, klik tombol +, cari Study, lalu pilih.
 
 Sumber: OpenAI Help Center, "Using study mode in ChatGPT" (Des 2026); Zhang, Frontiers in Psychology (17 Nov 2026); Bank Indonesia, "Inflasi".
 
