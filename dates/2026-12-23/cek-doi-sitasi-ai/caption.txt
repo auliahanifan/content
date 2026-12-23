@@ -1,0 +1,26 @@
+Cara cek daftar pustaka skripsi dari AI (ChatGPT, Gemini, Claude) lewat DOI, gratis di doi.org
+
+DOI itu nomor pengenal artikel ilmiah, biasanya diawali 10. dan ada di ujung sitasi.
+
+Cek satu-satu sebelum masuk skripsi:
+1. Buka doi.org, tempel DOI-nya di kotak "Try resolving a DOI name", lalu kirim.
+2. Muncul "DOI Not Found"? Cek dulu salinannya. Masih tidak ada, cari judul persisnya di Google Scholar. Hasil bertanda [CITATION] belum membuktikan artikelnya ada.
+   Tidak semua artikel punya DOI. Kalau sitasinya tanpa DOI, langsung cari judulnya.
+3. Kalau terbuka, cocokkan judul, penulis, dan tahunnya. DOI yang asli bisa saja milik artikel lain.
+4. Baca abstraknya: benar mendukung kalimat Anda, atau cuma mirip topiknya? Kalau jadi dikutip, baca bagian yang relevan di artikelnya.
+5. Tidak ditemukan di mana pun? Jangan dipakai sampai Anda memegang sumber aslinya.
+
+Kenapa bisa karangan? AI bahasa belajar menebak kata berikutnya. Pola daftar pustaka mudah ditiru, tetapi detail seperti nomor dan judul yang tepat tidak bisa ditebak hanya dari pola.
+
+Catatan:
+1. Angka 85 dari 300 berasal dari satu riset (Critical Care Explorations, Agustus 2026): tiga model AI, pencarian web dimatikan, bidang perawatan kritis saraf. Hasilnya berbeda jauh antar model, dari 8% sampai 50%.
+2. Tidak semua sitasi AI salah. Dalam uji kecil dengan Claude untuk video ini (23 Des 2026), 12 DOI yang ditulisnya untuk topik umum cocok semua judul dan penulisnya. Pencarian web pun belum menjamin sitasinya benar. Karena itu dicek, bukan ditebak.
+3. "DOI Not Found" di video adalah contoh dengan nomor karangan, bukan keluaran AI.
+
+Sumber: doi.org; bantuan Google Scholar; Seifi & Seyfi, Critical Care Explorations (25 Agu 2026); OpenAI, "Does ChatGPT tell the truth?" dan "Why language models hallucinate".
+
+Suara pada video ini dibuat dengan AI.
+
+Berikutnya mau yang mana? A) cara cari jurnal, B) cara merangkum jurnal. Tulis A atau B di komentar.
+
+#RumitJadiJelas #BukanSulap #Skripsi #Mahasiswa #AI

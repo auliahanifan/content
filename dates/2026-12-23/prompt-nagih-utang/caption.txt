@@ -1,0 +1,31 @@
+Cara membuat pesan WA menagih utang teman pakai AI (ChatGPT, Gemini, atau Claude), dengan cara menulis prompt dari panduan resmi pembuat ChatGPT
+
+OpenAI menulis: "You don't need technical syntax or a rigid formula." Artinya, Anda tidak perlu bahasa teknis atau rumus kaku.
+
+Yang cukup Anda sebut:
+1. Hasil yang Anda mau.
+2. Konteksnya: siapa, berapa, kapan.
+3. Bentuknya: nada dan panjangnya.
+4. Belum sesuai? Balas dan minta bagian itu diubah, tanpa mulai dari awal.
+Bila perlu, tambahkan batasannya: apa yang tidak boleh.
+
+Prompt siap salin, ganti isinya sesuai kasus Anda:
+
+"Buatkan pesan WA buat nagih utang teman. Dia teman kantor, pinjam 300 ribu bulan lalu buat bensin, janjinya balik pas gajian tanggal 25. Tujuannya dia transfer minggu ini tanpa merasa dipermalukan. Maksimal tiga kalimat, santai, tanpa emoji."
+
+Jika hasilnya terlalu kaku, balas: "Buat lebih santai dan lebih singkat."
+
+Untuk tugas sederhana, prompt pendek sering sudah cukup. Untuk tugas yang lebih besar atau penting, tambahkan bagian yang membantu saja.
+
+Catatan:
+1. Contoh di video memakai cerita rekaan dan dibuat dengan Claude (model Sonnet, lewat Claude Code) pada 23 Des 2026, masing-masing satu kali percobaan. Hasil di ChatGPT atau Gemini bisa berbeda.
+2. Tidak perlu menulis nama lengkap, nomor HP, atau nomor rekening teman Anda ke AI.
+3. Baca ulang pesannya sebelum dikirim.
+
+Sumber: OpenAI, "Prompting" (diakses 23 Des 2026); OpenAI Help Center, "How do I create a good prompt for an AI model?" dan "Prompt engineering best practices for ChatGPT" (Des 2026).
+
+Suara pada video ini dibuat dengan AI.
+
+Berikutnya, Anda ingin yang mana? A) prompt untuk meminta izin, B) prompt untuk membalas komplain. Tulis A atau B di komentar.
+
+#RumitJadiJelas #BukanSulap #ChatGPT #PromptAI #BelajarAI

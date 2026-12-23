@@ -1,0 +1,598 @@
+{
+ "style": "kanvas",
+ "character": "paper",
+ "series": "bukan-sulap",
+ "topic": "Aulia Rahman · Bukan Sulap",
+ "tail": 1.5,
+ "payoff": 10,
+ "langkahPertama": "Satu, sebut hasil yang Anda mau: pesan WA buat nagih utang.",
+ "keywords": [
+  "utang"
+ ],
+ "captionMerge": [
+  {
+   "from": 80,
+   "to": 82,
+   "text": "300 ribu"
+  }
+ ],
+ "seriesLine": {
+  "from": 88,
+  "to": 92
+ },
+ "loop": {
+  "text": "Prompt di akhir",
+  "from": 21,
+  "until": 145
+ },
+ "hook": {
+  "until": 9,
+  "items": [
+   {
+    "kind": "evidence",
+    "src": "bukti/dengan.png",
+    "source": "hasil asli Claude · cerita rekaan",
+    "w": 700
+   }
+  ]
+ },
+ "punch": [
+  9,
+  38,
+  58,
+  76,
+  117,
+  145
+ ],
+ "lines": [
+  {
+   "from": 0,
+   "split": 0,
+   "key": [
+    1
+   ]
+  },
+  {
+   "from": 5,
+   "split": 5,
+   "key": [
+    6
+   ]
+  },
+  {
+   "from": 10,
+   "split": 11,
+   "key": [
+    12
+   ]
+  },
+  {
+   "from": 16,
+   "split": 17,
+   "key": [
+    20
+   ]
+  },
+  {
+   "from": 21,
+   "split": 22,
+   "key": [
+    23
+   ]
+  },
+  {
+   "from": 24,
+   "split": 24,
+   "key": [
+    27
+   ]
+  },
+  {
+   "from": 28,
+   "split": 28,
+   "key": [
+    29
+   ]
+  },
+  {
+   "from": 30,
+   "split": 31,
+   "key": [
+    32
+   ]
+  },
+  {
+   "from": 33,
+   "split": 33,
+   "key": [
+    33
+   ]
+  },
+  {
+   "from": 37,
+   "split": 38,
+   "key": [
+    39
+   ]
+  },
+  {
+   "from": 40,
+   "split": 42,
+   "key": [
+    45
+   ]
+  },
+  {
+   "from": 46,
+   "split": 48,
+   "key": [
+    50
+   ]
+  },
+  {
+   "from": 51,
+   "split": 53,
+   "key": [
+    52
+   ]
+  },
+  {
+   "from": 55,
+   "split": 56,
+   "key": [
+    58
+   ]
+  },
+  {
+   "from": 60,
+   "split": 61,
+   "key": [
+    63
+   ]
+  },
+  {
+   "from": 64,
+   "split": 66,
+   "key": [
+    69
+   ]
+  },
+  {
+   "from": 70,
+   "split": 70,
+   "key": [
+    70
+   ]
+  },
+  {
+   "from": 73,
+   "split": 75,
+   "key": [
+    74
+   ]
+  },
+  {
+   "from": 76,
+   "split": 77,
+   "key": [
+    78
+   ]
+  },
+  {
+   "from": 83,
+   "split": 84,
+   "key": [
+    85
+   ]
+  },
+  {
+   "from": 88,
+   "split": 88,
+   "key": [
+    89
+   ]
+  },
+  {
+   "from": 93,
+   "split": 94,
+   "key": [
+    98
+   ]
+  },
+  {
+   "from": 100,
+   "split": 103,
+   "key": [
+    104
+   ]
+  },
+  {
+   "from": 107,
+   "split": 107,
+   "key": [
+    109
+   ]
+  },
+  {
+   "from": 113,
+   "split": 116,
+   "key": [
+    117
+   ]
+  },
+  {
+   "from": 118,
+   "split": 118,
+   "key": [
+    120
+   ]
+  },
+  {
+   "from": 122,
+   "split": 123,
+   "key": [
+    124
+   ]
+  },
+  {
+   "from": 128,
+   "split": 129,
+   "key": [
+    130
+   ]
+  },
+  {
+   "from": 132,
+   "split": 133,
+   "key": [
+    134
+   ]
+  },
+  {
+   "from": 138,
+   "split": 138,
+   "key": [
+    140
+   ]
+  },
+  {
+   "from": 141,
+   "split": 141,
+   "key": [
+    142
+   ]
+  },
+  {
+   "from": 145,
+   "split": 146,
+   "key": [
+    148
+   ]
+  },
+  {
+   "from": 149,
+   "split": 149,
+   "key": [
+    149
+   ]
+  },
+  {
+   "from": 154,
+   "split": 155,
+   "key": [
+    154
+   ]
+  },
+  {
+   "from": 158,
+   "split": 159,
+   "key": [
+    159
+   ]
+  }
+ ],
+ "panels": [
+  {
+   "at": 10,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Prompt = yang Anda ketik ke AI",
+     "items": [
+      {
+       "at": 10,
+       "text": "1. Hasil yang dimau",
+       "doneAt": 13
+      },
+      {
+       "at": 16,
+       "text": "pesan WA nagih utang",
+       "tone": "accent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 21,
+   "char": "right",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "2. Konteksnya",
+     "items": [
+      {
+       "at": 24,
+       "text": "Siapa: teman kantor",
+       "doneAt": 25
+      },
+      {
+       "at": 26,
+       "text": "Berapa: 300 ribu",
+       "doneAt": 27
+      },
+      {
+       "at": 28,
+       "text": "Kapan: tanggal 25",
+       "doneAt": 29
+      }
+     ]
+    }
+   ],
+   "topic": "Bukan Sulap · cara nulis prompt"
+  },
+  {
+   "at": 30,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "3. Bentuknya",
+     "items": [
+      {
+       "at": 33,
+       "text": "Santai",
+       "doneAt": 33
+      },
+      {
+       "at": 34,
+       "text": "Maksimal tiga kalimat",
+       "doneAt": 36
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 37,
+   "char": "none",
+   "pose": "smartphone",
+   "items": [
+    {
+     "kind": "chatsim",
+     "app": "Simulasi chat AI",
+     "items": [
+      {
+       "at": 38,
+       "side": "user",
+       "text": "Buat lebih santai dan lebih singkat."
+      },
+      {
+       "at": 46,
+       "side": "ai",
+       "text": "Oke, saya ubah bagian itu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 51,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "bukti/openai.png",
+     "source": "OpenAI · learn.chatgpt.com · Prompting",
+     "w": 780,
+     "mark": {
+      "at": 55,
+      "rects": [
+       {
+        "x": 62.6,
+        "y": 68.4,
+        "w": 24.1,
+        "h": 5.4
+       },
+       {
+        "x": 7.3,
+        "y": 75,
+        "w": 55.3,
+        "h": 5.4
+       }
+      ]
+     },
+     "note": {
+      "at": 58,
+      "text": "nggak perlu rumus kaku",
+      "x": 40,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 60,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "bukti/tanpa.png",
+     "source": "Claude (AI chat, mirip ChatGPT) · 23 Des 2026",
+     "w": 780,
+     "note": {
+      "at": 68,
+      "text": "masih kurung kosong",
+      "x": 46,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 73,
+   "char": "none",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "bukti/dengan.png",
+     "source": "Claude · cerita rekaan · 23 Des 2026",
+     "w": 800,
+     "note": {
+      "at": 79,
+      "text": "tinggal cek, lalu kirim",
+      "x": 46,
+      "y": 102
+     }
+    }
+   ]
+  },
+  {
+   "at": 93,
+   "char": "none",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "flow",
+     "size": 130,
+     "items": [
+      {
+       "at": 93,
+       "label": "Anda tulis",
+       "name": "chat",
+       "color": "sky"
+      },
+      {
+       "at": 95,
+       "label": "dipakai AI",
+       "name": "check",
+       "color": "good"
+      },
+      {
+       "at": 100,
+       "label": "sisanya ditebak?",
+       "name": "warning",
+       "color": "warn"
+      }
+     ]
+    }
+   ],
+   "zoom": 0.85
+  },
+  {
+   "at": 107,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "card",
+     "w": 560,
+     "tag": "NITIP BELANJA",
+     "title": "\"Beli sabun\"",
+     "icon": {
+      "name": "chat",
+      "color": "accent"
+     },
+     "tone": "accent",
+     "text": "tanpa merek, jangan kaget beda"
+    }
+   ]
+  },
+  {
+   "at": 122,
+   "char": "right",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Prompt pendek cukup, asal ada",
+     "items": [
+      {
+       "at": 123,
+       "text": "Hasil yang dimau",
+       "doneAt": 125,
+       "tone": "good"
+      },
+      {
+       "at": 126,
+       "text": "Konteks penting",
+       "doneAt": 129,
+       "tone": "good"
+      },
+      {
+       "at": 130,
+       "text": "Bentuknya",
+       "doneAt": 131,
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 132,
+   "char": "none",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "row",
+     "gap": 30,
+     "items": [
+      {
+       "kind": "card",
+       "at": 136,
+       "w": 420,
+       "tag": "A",
+       "title": "Minta izin",
+       "tone": "good"
+      },
+      {
+       "kind": "card",
+       "at": 139,
+       "w": 420,
+       "tag": "B",
+       "title": "Balas komplain",
+       "tone": "sky"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 145,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "w": 560,
+     "tag": "DI CAPTION",
+     "title": "Prompt lengkap, tinggal salin",
+     "icon": {
+      "name": "gift",
+      "color": "good"
+     },
+     "tone": "good",
+     "text": "Simpan dulu biar nggak lupa"
+    }
+   ]
+  }
+ ]
+}

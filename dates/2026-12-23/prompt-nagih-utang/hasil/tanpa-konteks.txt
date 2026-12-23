@@ -1,0 +1,8 @@
+PROMPT: Buatkan pesan WA buat nagih utang teman.
+(Claude Sonnet, 23 Des 2026, sekali jalan)
+
+Halo [Nama], apa kabar? Semoga sehat ya.
+
+Aku mau ngingetin soal pinjaman kamu yang Rp[jumlah] waktu [tanggal/keperluan]. Kalau sudah ada, boleh tolong ditransfer paling lambat [tanggal]? Ke [bank/e-wallet] [nomor rekening] a.n. [nama kamu].
+
+Kalau belum bisa sekaligus, kabarin aja ya, bisa kita atur dicicil. Makasih banyak 🙏

@@ -1,0 +1,22 @@
+[HOOK 0–3 dtk]
+Ucap: Nagih utang teman nggak enak? Suruh AI Anda yang nulis.
+Layar: Nagih utang teman nggak enak?
+Visual: kartu pesan WA hasil Claude yang utuh ("Bro, mau ngingetin soal 300 ribu ..."), berlabel cerita rekaan. Detik 3-6: teks nama "Aulia Rahman" di layar.
+Janji: prompt
+Langkah pertama: Satu, sebut hasil yang Anda mau: pesan WA buat nagih utang.
+Syarat: ChatGPT, Gemini, atau Claude paket gratis · chat teks · Rp0 · hasil bisa beda antar alat dan tiap kali dicoba
+Istilah: prompt (permintaan yang diketik ke AI) · konteks (siapa, berapa, kapan) · AI (ChatGPT, Gemini, atau Claude)
+
+Satu, sebut hasil yang Anda mau: pesan WA buat nagih utang.
+Dua, kasih konteksnya: siapa orangnya, pinjam berapa, janjinya kapan.
+Tiga, sebut bentuknya: santai, maksimal tiga kalimat.
+Empat, belum pas? Balas aja, minta bagian itu diubah. Nggak perlu mulai dari awal.
+Pembuat ChatGPT sendiri bilang, prompt nggak perlu rumus kaku.
+Ini contoh dari Claude. Tanpa konteks, yang keluar kurung kosong: nama, jumlah, tanggal.
+Dikasih konteks, jadinya: "Bro, mau ngingetin soal tiga ratus ribu yang buat bensin bulan lalu."
+Bukan sulap. Begini cara kerjanya.
+AI menyusun jawaban dari yang Anda tulis. Yang nggak ditulis, bisa kosong atau ditebak.
+Kayak nitip belanja ke orang rumah. Kalau cuma bilang "beli sabun", jangan kaget mereknya beda.
+Jadi, prompt pendek sering sudah cukup, asal info pentingnya ada.
+Berikutnya mau prompt buat minta izin atau balas komplain? Tulis A atau B.
+Prompt-nya ada di caption. Simpan dulu biar nggak lupa. Follow, berikutnya kita bikin sesuai pilihan Anda.
