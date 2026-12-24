@@ -231,6 +231,7 @@ const Bukti: React.FC = () => {
   const box = (t: number, x: number, y: number, h: string, s: string, ok?: boolean) => <Abs x={x} y={y} w={700}><In t={t}><Card style={{padding: '24px 32px', height: 150, background: ok ? C.okBg : '#fff', borderColor: ok ? C.ok : C.line}}><div style={{fontSize: 36, fontWeight: 800}}>{h}</div><div style={{fontSize: 32, color: ok ? C.ink : C.mute, marginTop: 6}}>{s}</div></Card></In></Abs>;
   return <>
     <Title t={at(14)}>Cara kedua: theorem proving, menyusun bukti</Title>
+    <Abs x={110} y={420} w={1700}><In t={at(14) + 0.4} out={root - 0.1} style={{fontSize: 60, fontWeight: 700, textAlign: 'center', lineHeight: 1.35}}>Bagi semua kemungkinan jadi beberapa kasus,<br />lalu buktikan tiap kasusnya</In></Abs>
     <Abs x={560} y={262} w={800}><In t={root}><div style={{background: C.code, color: C.codeInk, borderRadius: 16, height: 110, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 38, fontWeight: 700}}>Saldo awal ≥ 0, lalu ada penarikan</div></In></Abs>
     <svg style={svg}>
       <Arrow t={A} d="M760 372L760 412L460 412L460 450" /><Arrow t={B} d="M1160 372L1160 412L1460 412L1460 450" />
@@ -316,7 +317,7 @@ const Ai: React.FC = () => {
     <Title t={r + 0.2} out={z}>AI diminta menulis kode sekaligus buktinya</Title>
     <Title t={z + 0.2}>Menentukan aturannya tetap tugas kita</Title>
     {flow.map(([a, b, t], n) => <Abs key={n} x={110 + n * 580} y={400} w={540}><In t={t} out={r}><Card style={{height: 260, padding: 36, background: n === 2 ? C.okBg : '#fff', borderColor: n === 2 ? C.ok : C.line}}><div style={{fontSize: 34, color: C.mute, fontWeight: 700}}>{a}</div><div style={{fontSize: 50, fontWeight: 800, marginTop: 12, lineHeight: 1.2}}>{b}</div></Card></In></Abs>)}
-    <Abs x={110} y={300}><In t={r} out={z}><Shot src="assets/img/arxiv-kutipan.png" w={1700} ratio={1775 / 246} t={at(20, 'Tingkat berhasilnya')} marks={[[1, 50, 42.5, 16.5]]} label="Bursuc dkk., A benchmark for vericoding, arXiv 2509.22908, 2025" /></In></Abs>
+    <Abs x={110} y={300}><In t={r} out={z}><Shot src="assets/img/arxiv-kutipan.png" w={1700} ratio={1775 / 246} t={at(20, 'Tingkat berhasilnya')} marks={[[1, 50, 46.2, 16.5]]} label="Bursuc dkk., A benchmark for vericoding, arXiv 2509.22908, 2025" /></In></Abs>
     {now < z + 0.3 && <In t={0} out={z}>{bar(660, 'Dafny', 82, at(20, 'delapan puluh'))}{bar(790, 'Lean', 27, at(20, 'baru dua'))}</In>}
     <Abs x={110} y={420} w={1700}><In t={z} style={{display: 'flex', alignItems: 'stretch', gap: 40}}><Card style={{flex: 1, borderColor: C.ink}}><div style={{fontSize: 34, color: C.mute, fontWeight: 700}}>Manusia</div><div style={{fontSize: 48, fontWeight: 800, marginTop: 10}}>Apa yang harus selalu benar?</div></Card><Card style={{flex: 1}}><div style={{fontSize: 34, color: C.mute, fontWeight: 700}}>AI dan pemeriksa</div><div style={{fontSize: 48, fontWeight: 800, marginTop: 10}}>Kode dan buktinya</div></Card></In></Abs>
   </>;
