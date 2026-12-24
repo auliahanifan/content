@@ -1,0 +1,27 @@
+Cara membuat video animasi pakai Claude dari satu prompt, tanpa pasang skill tambahan. Prompt siap salin di bawah.
+
+Prompt (ganti bagian dalam kurung siku):
+"Buatkan animasi penjelasan dalam satu file HTML, ukuran 9:16, sekitar 20 detik, jalan otomatis dan berulang. Topiknya: [topik Anda]. Lima adegan, tiap adegan satu kalimat besar dan satu ilustrasi sederhana yang bergerak. Latar krem, teks hitam tebal, satu warna aksen, transisi halus antaradegan."
+
+Langkah:
+1. Buka chat Claude di laptop (web atau aplikasi desktop), tempel prompt di atas, lalu ganti topiknya.
+2. Tunggu hasilnya muncul sebagai artifact (jendela hasil di samping chat).
+3. Rekam area animasinya saja dengan perekam layar bawaan. Windows 11: Snipping Tool. Mac: Shift + Command + 5.
+4. Mau revisi? Tulis satu kalimat, misalnya "warnanya hijau" atau "adegan 3 lebih pelan".
+
+Artifact tidak muncul? Buka Settings > Capabilities, nyalakan "Create and edit files" (di tampilan lama: "Cloud code execution and file creation"), lalu kirim ulang prompt-nya. Paket Team atau Enterprise: pengaturannya dipegang admin.
+
+Kenapa bisa: Claude tidak membuat file video. Claude menulis kode halaman web, lalu browser memainkannya di layar.
+
+Catatan:
+- Artifact tersedia di semua paket Claude, termasuk Free. Jatah pemakaian tetap berlaku.
+- Contoh hujan di video dibuat Claude (model Sonnet, lewat Claude Code) pada 24 Des 2026 dari prompt di atas, satu kali percobaan. Prompt ini belum diuji di akun Free, dan hasil Anda bisa berbeda.
+- Cek lagi isi kalimatnya sebelum dipakai.
+- Video ini sendiri dibuat dengan Claude Code dan Remotion.
+
+Sumber: Claude Help Center, "What are artifacts and how do I use them?" (22 Des 2026).
+Suara pada video ini dibuat dengan AI.
+
+Berikutnya, Anda ingin yang mana? A) animasi ini dikasih suara, B) grafik bergerak dari data jualan. Tulis A atau B di komentar.
+
+#RumitJadiJelas #BukanSulap #Claude #AnimasiAI #BelajarAI

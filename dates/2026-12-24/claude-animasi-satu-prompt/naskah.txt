@@ -1,0 +1,23 @@
+[HOOK 0–3 dtk]
+Ucap: Animasi ini dibuat Claude dari satu prompt. Prompt-nya tinggal Anda salin.
+Layar: Animasi ini dibuat Claude dari satu prompt
+Visual: animasi "kenapa hujan bisa turun" buatan Claude yang bergerak di bingkai HP. Detik 3-6: nama "Aulia Rahman" sebagai teks di layar.
+Janji: prompt
+Langkah pertama: Satu, buka chat Claude di laptop, tempel prompt ini, lalu ganti topiknya.
+Syarat: chat Claude di laptop (web atau desktop) · semua paket termasuk Free, jatah pemakaian berlaku · setelan Create and edit files menyala · perekam layar bawaan laptop
+Istilah: prompt (perintah yang diketik ke AI) · artifact (jendela hasil di samping chat) · browser (aplikasi pembuka web, misalnya Chrome)
+
+Satu, buka chat Claude di laptop, tempel prompt ini, lalu ganti topiknya.
+Isinya minta animasi penjelasan dalam satu halaman web, bentuknya tegak buat HP, sekitar dua puluh detik. Lima adegan, tiap adegan satu kalimat besar dan satu ilustrasi yang bergerak.
+Contoh tadi topiknya kenapa hujan bisa turun. Topik Anda bisa cara pesan di toko, atau bahan presentasi besok.
+Dua, tunggu Claude selesai menulis. Hasilnya muncul di samping chat, namanya artifact.
+Tiga, rekam layarnya, pilih area animasinya aja. Rekaman itu yang jadi video Anda.
+Nah, kok bisa cuma dari tulisan? Bukan sulap. Begini cara kerjanya.
+Yang ditulis Claude di sini bukan file video, tapi kode. Mirip naskah panggung: air menguap, awan muncul, lalu hujan turun.
+Browser Anda yang jadi aktornya. Ia membaca naskah itu, lalu memainkannya di layar, berulang-ulang.
+Makanya merevisinya gampang. Mau warnanya hijau? Adegan tiga lebih pelan? Balas satu kalimat aja di chat. Claude mengubah naskahnya, lalu browser memainkannya lagi.
+Terus, kalau artifact-nya nggak muncul gimana? Buka Settings, pilih Capabilities, lalu nyalakan Create and edit files. Habis itu, kirim ulang prompt-nya.
+Fitur artifact ada di semua paket Claude, termasuk Free.
+Jadi, animasi tadi sebenarnya naskah panggung. Claude yang menulis, browser yang main, Anda sutradaranya.
+Berikutnya mau yang mana? A, animasi ini dikasih suara. B, grafik bergerak dari data jualan. Komentar A atau B.
+Prompt lengkapnya ada di caption. Simpan dulu biar nggak lupa. Follow, berikutnya kita bikin sesuai pilihan Anda.

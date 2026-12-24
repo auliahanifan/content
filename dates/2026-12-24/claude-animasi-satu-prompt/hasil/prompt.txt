@@ -1,0 +1,1 @@
+Buatkan animasi penjelasan dalam satu file HTML, ukuran 9:16, sekitar 20 detik, jalan otomatis dan berulang. Topiknya: [topik Anda]. Lima adegan, tiap adegan satu kalimat besar dan satu ilustrasi sederhana yang bergerak. Latar krem, teks hitam tebal, satu warna aksen, transisi halus antaradegan.

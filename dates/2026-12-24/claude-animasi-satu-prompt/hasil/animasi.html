@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kenapa hujan bisa turun?</title>
+<style>
+  :root { --krem:#f5eedc; --hitam:#111; --aksen:#1f6fe5; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:100%; height:100%; overflow:hidden; background:#000; }
+  #panggung {
+    position:absolute; left:50%; top:50%; width:1080px; height:1920px;
+    background:var(--krem); color:var(--hitam); overflow:hidden;
+    transform-origin:center; transform:translate(-50%,-50%) scale(var(--s,.4));
+    font-family:"Arial Black", "Helvetica Neue", Arial, system-ui, sans-serif;
+  }
+  .adegan {
+    position:absolute; inset:0; display:flex; flex-direction:column; align-items:center;
+    padding:220px 80px 0; opacity:0; transform:translateY(60px);
+    transition:opacity .7s ease, transform .7s ease;
+  }
+  .adegan.aktif { opacity:1; transform:none; }
+  .adegan.lewat { transform:translateY(-60px); }
+  h1 { font-size:88px; line-height:1.18; font-weight:900; text-align:center; min-height:440px; letter-spacing:-1px; }
+  h1 em { font-style:normal; color:var(--aksen); }
+  svg { width:920px; height:920px; margin-top:80px; overflow:visible; }
+  svg * { transform-box:fill-box; transform-origin:center; }
+  .garis { fill:none; stroke:var(--hitam); stroke-width:14; stroke-linecap:round; stroke-linejoin:round; }
+  .awan { fill:#fff; stroke:var(--hitam); stroke-width:14; stroke-linejoin:round; }
+  .air { fill:var(--aksen); }
+
+  .matahari { animation:putar 12s linear infinite; }
+  .ombak { animation:geser 2s ease-in-out infinite alternate; }
+  .uap { animation:naik 2s linear infinite; }
+  .dingin { animation:mengambang 2.4s ease-in-out infinite alternate; }
+  .kumpul { animation:kumpul 2s ease-out infinite; }
+  .gemuk { animation:gemuk 2s ease-in-out infinite alternate; }
+  .berat { animation:berat 1.6s ease-in-out infinite alternate; }
+  .jatuh { animation:jatuh 1.1s linear infinite; }
+  .riak { animation:riak 1.1s ease-out infinite; }
+  .d1 { animation-delay:-.2s; } .d2 { animation-delay:-.55s; } .d3 { animation-delay:-.9s; }
+  .d4 { animation-delay:-1.3s; } .d5 { animation-delay:-1.7s; }
+
+  @keyframes putar { to { transform:rotate(360deg); } }
+  @keyframes geser { from { transform:translateX(-30px); } to { transform:translateX(30px); } }
+  @keyframes naik { 0% { transform:translateY(80px); opacity:0; } 25%,70% { opacity:1; } 100% { transform:translateY(-200px); opacity:0; } }
+  @keyframes mengambang { from { transform:translateY(-18px); } to { transform:translateY(18px); } }
+  @keyframes kumpul { 0% { transform:translate(var(--x),var(--y)); opacity:0; } 30% { opacity:1; } 100% { transform:translate(0,0); opacity:1; } }
+  @keyframes gemuk { from { transform:scale(.6); } to { transform:scale(1.25); } }
+  @keyframes berat { from { transform:translateY(-15px) scale(1); } to { transform:translateY(45px) scale(1.06); } }
+  @keyframes jatuh { 0% { transform:translateY(0); opacity:0; } 15% { opacity:1; } 100% { transform:translateY(360px); opacity:1; } }
+  @keyframes riak { from { transform:scale(.2); opacity:1; } to { transform:scale(1.5); opacity:0; } }
+
+  #titik { position:absolute; bottom:110px; left:0; width:100%; display:flex; justify-content:center; gap:24px; }
+  #titik i { width:28px; height:28px; border-radius:14px; background:#1113; transition:width .5s, background .5s; }
+  #titik i.aktif { width:96px; background:var(--aksen); }
+</style>
+</head>
+<body>
+<main id="panggung">
+
+  <!-- 1. Penguapan -->
+  <section class="adegan">
+    <h1>Matahari memanaskan air sampai <em>menguap</em>.</h1>
+    <svg viewBox="0 0 800 800">
+      <g class="matahari">
+        <circle cx="400" cy="170" r="90" class="air"/>
+        <path class="garis" d="M400 20v30M400 290v30M250 170h30M520 170h30M294 64l21 21M485 255l21 21M294 276l21-21M485 85l21-21"/>
+      </g>
+      <g class="garis" style="stroke:var(--aksen)">
+        <path class="uap" d="M220 590q-40-40 0-80t0-80"/>
+        <path class="uap d3" d="M400 590q-40-40 0-80t0-80"/>
+        <path class="uap d5" d="M580 590q-40-40 0-80t0-80"/>
+      </g>
+      <path class="garis ombak" d="M60 660q42-42 85 0t85 0t85 0t85 0t85 0t85 0t85 0t85 0"/>
+      <path class="garis ombak d4" d="M60 730q42-42 85 0t85 0t85 0t85 0t85 0t85 0t85 0t85 0"/>
+    </svg>
+  </section>
+
+  <!-- 2. Uap naik dan mendingin -->
+  <section class="adegan">
+    <h1>Uap air naik, lalu <em>mendingin</em> di langit.</h1>
+    <svg viewBox="0 0 800 800">
+      <g class="air">
+        <circle class="uap" cx="220" cy="620" r="34"/>
+        <circle class="uap d2" cx="330" cy="520" r="24"/>
+        <circle class="uap d4" cx="430" cy="650" r="40"/>
+        <circle class="uap d1" cx="540" cy="500" r="28"/>
+        <circle class="uap d3" cx="610" cy="620" r="32"/>
+        <circle class="uap d5" cx="290" cy="350" r="26"/>
+        <circle class="uap d2" cx="500" cy="320" r="30"/>
+      </g>
+      <g class="garis dingin">
+        <path d="M200 60v120M148 90l104 60M148 150l104-60"/>
+        <path d="M600 90v120M548 120l104 60M548 180l104-60"/>
+        <path d="M400 0v90M361 22l78 46M361 68l78-46"/>
+      </g>
+      <path class="garis" d="M710 700V300m-45 55l45-55 45 55"/>
+    </svg>
+  </section>
+
+  <!-- 3. Kondensasi -->
+  <section class="adegan">
+    <h1>Di sana uap jadi tetes kecil yang membentuk <em>awan</em>.</h1>
+    <svg viewBox="0 0 800 800">
+      <path class="awan dingin" d="M190 560C60 560 50 380 190 370C180 230 370 170 440 290C530 200 690 270 650 390C780 400 760 560 620 560Z"/>
+      <g class="air">
+        <circle class="kumpul" style="--x:-260px;--y:-200px" cx="250" cy="450" r="22"/>
+        <circle class="kumpul d2" style="--x:-200px;--y:250px" cx="330" cy="490" r="18"/>
+        <circle class="kumpul d4" style="--x:0px;--y:-300px" cx="390" cy="380" r="24"/>
+        <circle class="kumpul d1" style="--x:40px;--y:280px" cx="430" cy="470" r="20"/>
+        <circle class="kumpul d3" style="--x:250px;--y:-220px" cx="510" cy="390" r="18"/>
+        <circle class="kumpul d5" style="--x:270px;--y:200px" cx="570" cy="470" r="24"/>
+      </g>
+    </svg>
+  </section>
+
+  <!-- 4. Tetes bergabung dan memberat -->
+  <section class="adegan">
+    <h1>Tetes-tetes itu bergabung sampai terlalu <em>berat</em>.</h1>
+    <svg viewBox="0 0 800 800">
+      <g class="berat">
+        <path class="awan" style="fill:#d9d6cc" d="M150 540C10 540 0 340 160 325C150 160 370 90 450 230C550 130 730 210 690 350C830 360 810 540 660 540Z"/>
+        <g class="air">
+          <circle class="gemuk" cx="250" cy="420" r="42"/>
+          <circle class="gemuk d3" cx="400" cy="380" r="54"/>
+          <circle class="gemuk d5" cx="560" cy="430" r="46"/>
+          <circle class="gemuk d2" cx="350" cy="480" r="28"/>
+          <circle class="gemuk d4" cx="480" cy="490" r="30"/>
+        </g>
+      </g>
+      <path class="garis" d="M300 640v100m-40-40l40 40 40-40M500 640v100m-40-40l40 40 40-40"/>
+    </svg>
+  </section>
+
+  <!-- 5. Hujan -->
+  <section class="adegan">
+    <h1>Akhirnya tetes itu jatuh sebagai <em>hujan</em>!</h1>
+    <svg viewBox="0 0 800 800">
+      <g class="air">
+        <path class="jatuh" d="M180 300q34 50 34 70a34 34 0 0 1-68 0q0-20 34-70z"/>
+        <path class="jatuh d3" d="M290 290q34 50 34 70a34 34 0 0 1-68 0q0-20 34-70z"/>
+        <path class="jatuh d1" d="M400 310q34 50 34 70a34 34 0 0 1-68 0q0-20 34-70z"/>
+        <path class="jatuh d4" d="M510 290q34 50 34 70a34 34 0 0 1-68 0q0-20 34-70z"/>
+        <path class="jatuh d2" d="M620 300q34 50 34 70a34 34 0 0 1-68 0q0-20 34-70z"/>
+      </g>
+      <path class="awan" d="M170 300C40 300 40 130 180 120C180-10 370-50 440 60C530-20 680 40 650 150C780 160 760 300 630 300Z"/>
+      <g class="garis" style="stroke:var(--aksen)">
+        <ellipse class="riak" cx="200" cy="750" rx="70" ry="20"/>
+        <ellipse class="riak d2" cx="400" cy="760" rx="70" ry="20"/>
+        <ellipse class="riak d4" cx="600" cy="750" rx="70" ry="20"/>
+      </g>
+    </svg>
+  </section>
+
+  <div id="titik"><i></i><i></i><i></i><i></i><i></i></div>
+</main>
+<script>
+  const panggung = document.getElementById('panggung');
+  const adegan = document.querySelectorAll('.adegan');
+  const titik = document.querySelectorAll('#titik i');
+  const LAMA = 4000; // 5 adegan x 4 detik = 20 detik
+
+  function skala() {
+    panggung.style.setProperty('--s', Math.min(innerWidth / 1080, innerHeight / 1920));
+  }
+  addEventListener('resize', skala);
+  skala();
+
+  let i = 0;
+  function tampil(n) {
+    adegan.forEach((a, k) => {
+      a.classList.toggle('aktif', k === n);
+      a.classList.toggle('lewat', k === (n + adegan.length - 1) % adegan.length);
+    });
+    titik.forEach((t, k) => t.classList.toggle('aktif', k === n));
+  }
+  tampil(0);
+  setInterval(() => tampil(i = (i + 1) % adegan.length), LAMA);
+</script>
+</body>
+</html>
