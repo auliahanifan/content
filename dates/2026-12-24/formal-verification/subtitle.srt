@@ -1,0 +1,491 @@
+1
+00:00:00,000 --> 00:00:03,240
+Kode ini punya bug, padahal semua tesnya hijau.
+
+2
+00:00:03,540 --> 00:00:06,000
+Saldonya seratus ribu, ditarik dua kali,
+
+3
+00:00:06,000 --> 00:00:08,680
+dan sekarang saldonya minus seratus ribu.
+
+4
+00:00:09,280 --> 00:00:12,440
+Di video ini kita cari bug itu dengan formal verification,
+
+5
+00:00:12,720 --> 00:00:15,920
+yaitu memeriksa program memakai logika matematika.
+
+6
+00:00:16,280 --> 00:00:17,960
+Tes biasa mencoba beberapa contoh.
+
+7
+00:00:18,260 --> 00:00:22,040
+Formal verification memeriksa semua kemungkinan di dalam model yang
+
+8
+00:00:22,040 --> 00:00:22,640
+kita buat.
+
+9
+00:00:23,220 --> 00:00:24,200
+Kita lihat dulu kodenya.
+
+10
+00:00:24,640 --> 00:00:27,340
+Fungsi tarik mengecek apakah saldonya cukup.
+
+11
+00:00:27,560 --> 00:00:29,340
+Kalau cukup, saldonya dikurangi.
+
+12
+00:00:29,880 --> 00:00:31,580
+Kalau tidak, permintaannya ditolak.
+
+13
+00:00:32,170 --> 00:00:33,770
+Saya tulis tiga tes.
+
+14
+00:00:34,190 --> 00:00:36,030
+Saldo cukup, berhasil.
+
+15
+00:00:36,390 --> 00:00:38,370
+Saldo kurang, ditolak.
+
+16
+00:00:38,730 --> 00:00:42,510
+Ditarik dua kali berturut-turut, yang kedua ditolak.
+
+17
+00:00:42,850 --> 00:00:44,010
+Semuanya lolos.
+
+18
+00:00:44,700 --> 00:00:47,980
+Sekarang bayangkan dua permintaan masuk hampir bersamaan,
+
+19
+00:00:48,440 --> 00:00:50,140
+dari HP dan dari ATM.
+
+20
+00:00:50,620 --> 00:00:51,880
+HP mengecek saldo.
+
+21
+00:00:52,280 --> 00:00:53,860
+Seratus ribu, cukup.
+
+22
+00:00:54,240 --> 00:00:55,960
+Sebelum saldonya sempat dikurangi,
+
+23
+00:00:56,340 --> 00:00:57,500
+ATM ikut mengecek.
+
+24
+00:00:57,860 --> 00:01:00,140
+Masih seratus ribu, jadi cukup juga.
+
+25
+00:01:00,680 --> 00:01:03,160
+Lalu HP mengurangi saldo, jadi nol.
+
+26
+00:01:03,580 --> 00:01:04,800
+ATM juga mengurangi.
+
+27
+00:01:05,240 --> 00:01:07,220
+Saldonya jadi minus seratus ribu.
+
+28
+00:01:07,840 --> 00:01:10,260
+Bug seperti ini namanya race condition:
+
+29
+00:01:10,820 --> 00:01:12,980
+hasilnya tergantung siapa yang jalan duluan.
+
+30
+00:01:13,440 --> 00:01:17,080
+Tes tadi tidak menemukannya, karena tes hanya mencoba urutan yang
+
+31
+00:01:17,080 --> 00:01:18,100
+terpikir oleh kita.
+
+32
+00:01:18,860 --> 00:01:21,100
+Formal verification butuh tiga bahan.
+
+33
+00:01:21,320 --> 00:01:22,480
+Pertama, aturan:
+
+34
+00:01:22,940 --> 00:01:24,480
+apa yang harus selalu benar.
+
+35
+00:01:24,660 --> 00:01:25,640
+Kedua, model:
+
+36
+00:01:26,200 --> 00:01:28,020
+langkah apa saja yang bisa terjadi.
+
+37
+00:01:28,500 --> 00:01:29,780
+Ketiga, pemeriksa:
+
+38
+00:01:30,260 --> 00:01:33,300
+alat yang mencari apakah ada langkah yang melanggar aturan.
+
+39
+00:01:34,070 --> 00:01:36,390
+Aturan untuk contoh kita pendek saja.
+
+40
+00:01:36,890 --> 00:01:38,950
+Saldo tidak boleh kurang dari nol.
+
+41
+00:01:39,270 --> 00:01:43,570
+Aturan yang harus benar di setiap keadaan seperti ini disebut invariant.
+
+42
+00:01:44,260 --> 00:01:45,240
+Lalu modelnya.
+
+43
+00:01:45,240 --> 00:01:50,260
+Saya memakai TLA+, bahasa untuk menggambarkan cara kerja sistem.
+
+44
+00:01:50,260 --> 00:01:53,400
+Perhatikan dua label ini, Cek dan Kurangi.
+
+45
+00:01:53,920 --> 00:01:55,880
+Setiap label adalah satu langkah.
+
+46
+00:01:56,300 --> 00:01:58,760
+Di antara dua langkah, proses lain boleh menyela,
+
+47
+00:01:59,000 --> 00:02:00,360
+persis seperti ATM tadi.
+
+48
+00:02:01,120 --> 00:02:02,760
+Sekarang pemeriksanya bekerja.
+
+49
+00:02:02,760 --> 00:02:04,700
+Dia mulai dari keadaan awal:
+
+50
+00:02:04,700 --> 00:02:07,180
+saldo seratus, belum ada yang jalan.
+
+51
+00:02:07,180 --> 00:02:11,940
+Dari sini ada dua kemungkinan, HP duluan atau ATM duluan.
+
+52
+00:02:11,940 --> 00:02:15,400
+Dari tiap keadaan, dia telusuri lagi semua langkah berikutnya,
+
+53
+00:02:15,400 --> 00:02:16,820
+sampai tidak ada yang tersisa.
+
+54
+00:02:16,820 --> 00:02:20,060
+Untuk contoh ini, totalnya cuma sepuluh keadaan.
+
+55
+00:02:20,060 --> 00:02:22,100
+Dan satu di antaranya melanggar aturan.
+
+56
+00:02:22,980 --> 00:02:25,380
+Ini hasil aslinya waktu saya jalankan.
+
+57
+00:02:25,380 --> 00:02:28,280
+Aturan Saldo Aman dilanggar.
+
+58
+00:02:28,280 --> 00:02:32,700
+Yang paling berguna, alatnya menunjukkan urutan kejadiannya.
+
+59
+00:02:32,700 --> 00:02:36,720
+Dua-duanya mengecek dulu, baru dua-duanya mengurangi.
+
+60
+00:02:36,720 --> 00:02:39,570
+Urutan seperti ini disebut counterexample,
+
+61
+00:02:39,570 --> 00:02:42,330
+contoh kasus yang mematahkan aturan.
+
+62
+00:02:42,330 --> 00:02:45,420
+Jadi kita langsung tahu di mana salahnya.
+
+63
+00:02:46,190 --> 00:02:49,970
+Perbaikannya, mengecek dan mengurangi harus jadi satu langkah yang
+
+64
+00:02:49,970 --> 00:02:51,290
+tidak bisa disela.
+
+65
+00:02:51,410 --> 00:02:53,850
+Di model, label Kurangi saya hapus.
+
+66
+00:02:54,310 --> 00:02:58,050
+Di aplikasi sungguhan, ini bisa dikerjakan dengan mengunci baris
+
+67
+00:02:58,050 --> 00:02:59,950
+saldo di database selama transaksi.
+
+68
+00:03:00,820 --> 00:03:02,020
+Saya jalankan lagi.
+
+69
+00:03:02,020 --> 00:03:04,180
+Keadaannya tinggal empat.
+
+70
+00:03:04,180 --> 00:03:08,340
+Semuanya diperiksa, dan tidak ada yang melanggar.
+
+71
+00:03:08,340 --> 00:03:12,480
+Di model ini, saldo minus tidak mungkin terjadi.
+
+72
+00:03:13,270 --> 00:03:15,670
+Cara barusan namanya model checking.
+
+73
+00:03:15,890 --> 00:03:18,670
+Semua keadaan ditelusuri satu per satu.
+
+74
+00:03:18,670 --> 00:03:21,830
+Kelemahannya, jumlah keadaan cepat sekali membengkak.
+
+75
+00:03:22,030 --> 00:03:23,950
+Dua penarikan, empat keadaan.
+
+76
+00:03:23,950 --> 00:03:26,570
+Sepuluh penarikan, sudah seribu dua puluh empat.
+
+77
+00:03:26,930 --> 00:03:29,850
+Dan hasilnya hanya berlaku untuk ukuran yang kita periksa.
+
+78
+00:03:30,470 --> 00:03:32,270
+Cara kedua namanya theorem proving.
+
+79
+00:03:32,690 --> 00:03:36,490
+Di sini kita menyusun bukti, seperti di pelajaran matematika.
+
+80
+00:03:36,910 --> 00:03:38,970
+Penarikan hanya punya dua kemungkinan.
+
+81
+00:03:39,410 --> 00:03:41,290
+Kalau jumlahnya tidak melebihi saldo,
+
+82
+00:03:41,650 --> 00:03:43,250
+sisanya pasti nol atau lebih.
+
+83
+00:03:43,790 --> 00:03:47,530
+Kalau melebihi, permintaannya ditolak dan saldonya tetap.
+
+84
+00:03:47,830 --> 00:03:48,910
+Dua-duanya aman.
+
+85
+00:03:49,850 --> 00:03:52,570
+Ini bukti yang sama, ditulis dengan bahasa Lean.
+
+86
+00:03:52,970 --> 00:03:55,170
+Komputer memeriksa setiap langkah logikanya,
+
+87
+00:03:55,170 --> 00:03:56,530
+dan buktinya diterima.
+
+88
+00:03:56,930 --> 00:03:58,910
+Untuk satu penarikan yang tidak disela,
+
+89
+00:03:58,990 --> 00:04:01,410
+hasilnya berlaku untuk semua bilangan bulat,
+
+90
+00:04:01,710 --> 00:04:03,550
+berapa pun saldo dan jumlahnya.
+
+91
+00:04:04,210 --> 00:04:05,130
+Tapi ada jebakannya.
+
+92
+00:04:05,650 --> 00:04:09,010
+Misalnya fungsi tarik saya ganti jadi selalu menolak.
+
+93
+00:04:09,010 --> 00:04:12,310
+Saldonya tidak pernah minus, jadi buktinya tetap diterima.
+
+94
+00:04:12,310 --> 00:04:15,570
+Padahal tidak ada orang yang bisa mengambil uangnya.
+
+95
+00:04:15,570 --> 00:04:18,790
+Komputer hanya membuktikan aturan yang kita tulis.
+
+96
+00:04:18,790 --> 00:04:21,390
+Kalau aturannya kurang lengkap, dia tidak akan protes.
+
+97
+00:04:22,320 --> 00:04:25,620
+Modelnya juga bisa berbeda dari kode yang benar-benar jalan.
+
+98
+00:04:25,820 --> 00:04:29,780
+Karena itu, tes, review, dan monitoring tetap dibutuhkan.
+
+99
+00:04:30,640 --> 00:04:34,780
+Di dunia nyata, Amazon Web Services memakai TLA+ sejak tahun
+
+100
+00:04:34,780 --> 00:04:35,520
+dua ribu sebelas.
+
+101
+00:04:36,180 --> 00:04:39,140
+Di DynamoDB, mereka menemukan tiga bug.
+
+102
+00:04:39,660 --> 00:04:43,180
+Sebagian baru muncul setelah urutan tiga puluh lima langkah.
+
+103
+00:04:43,600 --> 00:04:47,100
+Urutan sepanjang itu sulit sekali terpikir waktu menulis tes.
+
+104
+00:04:47,910 --> 00:04:52,170
+Contoh lain, seL4, sebuah kernel sistem operasi.
+
+105
+00:04:52,170 --> 00:04:55,070
+Kode C-nya dibuktikan sesuai dengan spesifikasinya.
+
+106
+00:04:55,070 --> 00:04:58,490
+Tim pembuatnya juga menulis terbuka apa saja asumsinya,
+
+107
+00:04:58,490 --> 00:05:01,450
+misalnya perangkat kerasnya dianggap bekerja dengan benar.
+
+108
+00:05:02,030 --> 00:05:03,990
+Lalu apa hubungannya dengan AI?
+
+109
+00:05:04,390 --> 00:05:07,910
+AI bisa menulis kode lebih cepat daripada kita membacanya.
+
+110
+00:05:08,350 --> 00:05:10,030
+Kalau kodenya datang bersama bukti,
+
+111
+00:05:10,470 --> 00:05:12,270
+komputer bisa memeriksa bukti itu.
+
+112
+00:05:12,810 --> 00:05:14,830
+Di sebuah penelitian tahun dua ribu dua puluh lima,
+
+113
+00:05:15,790 --> 00:05:18,450
+AI diminta menulis kode sekaligus buktinya.
+
+114
+00:05:18,870 --> 00:05:21,910
+Tingkat berhasilnya delapan puluh dua persen di bahasa Dafny,
+
+115
+00:05:22,330 --> 00:05:24,830
+tetapi baru dua puluh tujuh persen di Lean.
+
+116
+00:05:25,410 --> 00:05:27,250
+Menentukan aturannya tetap tugas kita.
+
+117
+00:05:28,050 --> 00:05:29,770
+Jadi, kapan perlu dipakai?
+
+118
+00:05:30,230 --> 00:05:33,830
+Untuk halaman profil, tes biasa umumnya sudah cukup.
+
+119
+00:05:33,830 --> 00:05:37,650
+Untuk uang, izin akses, atau data yang diubah bersamaan,
+
+120
+00:05:38,170 --> 00:05:39,670
+mulai dari satu pertanyaan:
+
+121
+00:05:40,050 --> 00:05:42,950
+apa yang tidak boleh terjadi, dalam urutan apa pun?
+
+122
+00:05:43,390 --> 00:05:45,290
+Tulis jawabannya dalam satu kalimat.
+
+123
+00:05:45,630 --> 00:05:47,090
+Itu aturan pertama Anda.

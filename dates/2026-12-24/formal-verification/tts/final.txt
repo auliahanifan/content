@@ -1,0 +1,43 @@
+Kode ini punya bug, padahal semua tesnya hijau. Saldonya seratus ribu, ditarik dua kali, dan sekarang saldonya minus seratus ribu.
+
+Di video ini kita cari bug itu dengan formal verification, yaitu memeriksa program memakai logika matematika. Tes biasa mencoba beberapa contoh. Formal verification memeriksa semua kemungkinan di dalam model yang kita buat.
+
+Kita lihat dulu kodenya. Fungsi tarik mengecek apakah saldonya cukup. Kalau cukup, saldonya dikurangi. Kalau tidak, permintaannya ditolak.
+
+Saya tulis tiga tes. Saldo cukup, berhasil. Saldo kurang, ditolak. Ditarik dua kali berturut-turut, yang kedua ditolak. Semuanya lolos.
+
+Sekarang bayangkan dua permintaan masuk hampir bersamaan, dari HP dan dari ATM. HP mengecek saldo. Seratus ribu, cukup. Sebelum saldonya sempat dikurangi, ATM ikut mengecek. Masih seratus ribu, jadi cukup juga. Lalu HP mengurangi saldo, jadi nol. ATM juga mengurangi. Saldonya jadi minus seratus ribu.
+
+Bug seperti ini namanya race condition: hasilnya tergantung siapa yang jalan duluan. Tes tadi tidak menemukannya, karena tes hanya mencoba urutan yang terpikir oleh kita.
+
+Formal verification butuh tiga bahan. Pertama, aturan: apa yang harus selalu benar. Kedua, model: langkah apa saja yang bisa terjadi. Ketiga, pemeriksa: alat yang mencari apakah ada langkah yang melanggar aturan.
+
+Aturan untuk contoh kita pendek saja. Saldo tidak boleh kurang dari nol. Aturan yang harus benar di setiap keadaan seperti ini disebut invariant.
+
+Lalu modelnya. Saya memakai T L A plus, bahasa untuk menggambarkan cara kerja sistem. Perhatikan dua label ini, Cek dan Kurangi. Setiap label adalah satu langkah. Di antara dua langkah, proses lain boleh menyela, persis seperti ATM tadi.
+
+Sekarang pemeriksanya bekerja. Dia mulai dari keadaan awal: saldo seratus, belum ada yang jalan. Dari sini ada dua kemungkinan, HP duluan atau ATM duluan. Dari tiap keadaan, dia telusuri lagi semua langkah berikutnya, sampai tidak ada yang tersisa. Untuk contoh ini, totalnya cuma sepuluh keadaan. Dan satu di antaranya melanggar aturan.
+
+Ini hasil aslinya waktu saya jalankan. Aturan Saldo Aman dilanggar. Yang paling berguna, alatnya menunjukkan urutan kejadiannya. Dua-duanya mengecek dulu, baru dua-duanya mengurangi. Urutan seperti ini disebut counterexample, contoh kasus yang mematahkan aturan. Jadi kita langsung tahu di mana salahnya.
+
+Perbaikannya, mengecek dan mengurangi harus jadi satu langkah yang tidak bisa disela. Di model, label Kurangi saya hapus. Di aplikasi sungguhan, ini bisa dikerjakan dengan mengunci baris saldo di database selama transaksi.
+
+Saya jalankan lagi. Keadaannya tinggal empat. Semuanya diperiksa, dan tidak ada yang melanggar. Di model ini, saldo minus tidak mungkin terjadi.
+
+Cara barusan namanya model checking. Semua keadaan ditelusuri satu per satu. Kelemahannya, jumlah keadaan cepat sekali membengkak. Dua penarikan, empat keadaan. Sepuluh penarikan, sudah seribu dua puluh empat. Dan hasilnya hanya berlaku untuk ukuran yang kita periksa.
+
+Cara kedua namanya theorem proving. Di sini kita menyusun bukti, seperti di pelajaran matematika. Penarikan hanya punya dua kemungkinan. Kalau jumlahnya tidak melebihi saldo, sisanya pasti nol atau lebih. Kalau melebihi, permintaannya ditolak dan saldonya tetap. Dua-duanya aman.
+
+Ini bukti yang sama, ditulis dengan bahasa Lean. Komputer memeriksa setiap langkah logikanya, dan buktinya diterima. Untuk satu penarikan yang tidak disela, hasilnya berlaku untuk semua bilangan bulat, berapa pun saldo dan jumlahnya.
+
+Tapi ada jebakannya. Misalnya fungsi tarik saya ganti jadi selalu menolak. Saldonya tidak pernah minus, jadi buktinya tetap diterima. Padahal tidak ada orang yang bisa mengambil uangnya. Komputer hanya membuktikan aturan yang kita tulis. Kalau aturannya kurang lengkap, dia tidak akan protes.
+
+Modelnya juga bisa berbeda dari kode yang benar-benar jalan. Karena itu, tes, review, dan monitoring tetap dibutuhkan.
+
+Di dunia nyata, Amazon Web Services memakai T L A plus sejak tahun dua ribu sebelas. Di DynamoDB, mereka menemukan tiga bug. Sebagian baru muncul setelah urutan tiga puluh lima langkah. Urutan sepanjang itu sulit sekali terpikir waktu menulis tes.
+
+Contoh lain, S E L empat, sebuah kernel sistem operasi. Kode C-nya dibuktikan sesuai dengan spesifikasinya. Tim pembuatnya juga menulis terbuka apa saja asumsinya, misalnya perangkat kerasnya dianggap bekerja dengan benar.
+
+Lalu apa hubungannya dengan AI? AI bisa menulis kode lebih cepat daripada kita membacanya. Kalau kodenya datang bersama bukti, komputer bisa memeriksa bukti itu. Di sebuah penelitian tahun dua ribu dua puluh lima, AI diminta menulis kode sekaligus buktinya. Tingkat berhasilnya delapan puluh dua persen di bahasa Dafny, tetapi baru dua puluh tujuh persen di Lean. Menentukan aturannya tetap tugas kita.
+
+Jadi, kapan perlu dipakai? Untuk halaman profil, tes biasa umumnya sudah cukup. Untuk uang, izin akses, atau data yang diubah bersamaan, mulai dari satu pertanyaan: apa yang tidak boleh terjadi, dalam urutan apa pun? Tulis jawabannya dalam satu kalimat. Itu aturan pertama Anda.

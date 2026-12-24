@@ -1,0 +1,33 @@
+TLC2 Version 2026.12.24.010009 (rev: 8650790)
+Warning: Please run the Java VM, which executes TLC with a throughput optimized garbage collector, by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 60 and seed 8649689152679271568 with 1 worker on 4 cores with 3420MB heap and 64MB offheap memory [pid: 3467] (Linux 6.18.44-fc-v5705 amd64, Ubuntu 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Starting... (2026-12-24 14:24:56)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-24 14:24:56.
+Error: Invariant SaldoAman is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ saldo = 100
+/\ pc = [HP |-> "Cek", ATM |-> "Cek"]
+
+State 2: <Cek("HP") line 29, col 14 to line 33, col 30 of module TarikSaldo>
+/\ saldo = 100
+/\ pc = [HP |-> "Kurangi", ATM |-> "Cek"]
+
+State 3: <Cek("ATM") line 29, col 14 to line 33, col 30 of module TarikSaldo>
+/\ saldo = 100
+/\ pc = [HP |-> "Kurangi", ATM |-> "Kurangi"]
+
+State 4: <Kurangi("HP") line 35, col 18 to line 37, col 54 of module TarikSaldo>
+/\ saldo = 0
+/\ pc = [HP |-> "Done", ATM |-> "Kurangi"]
+
+State 5: <Kurangi("ATM") line 35, col 18 to line 37, col 54 of module TarikSaldo>
+/\ saldo = -100
+/\ pc = [HP |-> "Done", ATM |-> "Done"]
+
+13 states generated, 10 distinct states found, 1 states left on queue.
+The depth of the complete state graph search is 5.
+Finished in 00s at (2026-12-24 14:24:56)
+Trace exploration spec path: ./TarikSaldo_TTrace_1798122296.tla

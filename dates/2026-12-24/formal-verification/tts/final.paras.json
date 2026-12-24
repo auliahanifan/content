@@ -1,0 +1,112 @@
+[
+ {
+  "text": "Kode ini punya bug, padahal semua tesnya hijau. Saldonya seratus ribu, ditarik dua kali, dan sekarang saldonya minus seratus ribu.",
+  "start": 0.0,
+  "end": 8.682
+ },
+ {
+  "text": "Di video ini kita cari bug itu dengan formal verification, yaitu memeriksa program memakai logika matematika. Tes biasa mencoba beberapa contoh. Formal verification memeriksa semua kemungkinan di dalam model yang kita buat.",
+  "start": 9.282,
+  "end": 22.623
+ },
+ {
+  "text": "Kita lihat dulu kodenya. Fungsi tarik mengecek apakah saldonya cukup. Kalau cukup, saldonya dikurangi. Kalau tidak, permintaannya ditolak.",
+  "start": 23.223,
+  "end": 31.57
+ },
+ {
+  "text": "Saya tulis tiga tes. Saldo cukup, berhasil. Saldo kurang, ditolak. Ditarik dua kali berturut-turut, yang kedua ditolak. Semuanya lolos.",
+  "start": 32.17,
+  "end": 44.096
+ },
+ {
+  "text": "Sekarang bayangkan dua permintaan masuk hampir bersamaan, dari HP dan dari ATM. HP mengecek saldo. Seratus ribu, cukup. Sebelum saldonya sempat dikurangi, ATM ikut mengecek. Masih seratus ribu, jadi cukup juga. Lalu HP mengurangi saldo, jadi nol. ATM juga mengurangi. Saldonya jadi minus seratus ribu.",
+  "start": 44.696,
+  "end": 67.24
+ },
+ {
+  "text": "Bug seperti ini namanya race condition: hasilnya tergantung siapa yang jalan duluan. Tes tadi tidak menemukannya, karena tes hanya mencoba urutan yang terpikir oleh kita.",
+  "start": 67.84,
+  "end": 78.258
+ },
+ {
+  "text": "Formal verification butuh tiga bahan. Pertama, aturan: apa yang harus selalu benar. Kedua, model: langkah apa saja yang bisa terjadi. Ketiga, pemeriksa: alat yang mencari apakah ada langkah yang melanggar aturan.",
+  "start": 78.858,
+  "end": 93.467
+ },
+ {
+  "text": "Aturan untuk contoh kita pendek saja. Saldo tidak boleh kurang dari nol. Aturan yang harus benar di setiap keadaan seperti ini disebut invariant.",
+  "start": 94.067,
+  "end": 103.659
+ },
+ {
+  "text": "Lalu modelnya. Saya memakai T L A plus, bahasa untuk menggambarkan cara kerja sistem. Perhatikan dua label ini, Cek dan Kurangi. Setiap label adalah satu langkah. Di antara dua langkah, proses lain boleh menyela, persis seperti ATM tadi.",
+  "start": 104.259,
+  "end": 120.516
+ },
+ {
+  "text": "Sekarang pemeriksanya bekerja. Dia mulai dari keadaan awal: saldo seratus, belum ada yang jalan. Dari sini ada dua kemungkinan, HP duluan atau ATM duluan. Dari tiap keadaan, dia telusuri lagi semua langkah berikutnya, sampai tidak ada yang tersisa. Untuk contoh ini, totalnya cuma sepuluh keadaan. Dan satu di antaranya melanggar aturan.",
+  "start": 121.116,
+  "end": 142.375
+ },
+ {
+  "text": "Ini hasil aslinya waktu saya jalankan. Aturan Saldo Aman dilanggar. Yang paling berguna, alatnya menunjukkan urutan kejadiannya. Dua-duanya mengecek dulu, baru dua-duanya mengurangi. Urutan seperti ini disebut counterexample, contoh kasus yang mematahkan aturan. Jadi kita langsung tahu di mana salahnya.",
+  "start": 142.975,
+  "end": 165.586
+ },
+ {
+  "text": "Perbaikannya, mengecek dan mengurangi harus jadi satu langkah yang tidak bisa disela. Di model, label Kurangi saya hapus. Di aplikasi sungguhan, ini bisa dikerjakan dengan mengunci baris saldo di database selama transaksi.",
+  "start": 166.186,
+  "end": 180.217
+ },
+ {
+  "text": "Saya jalankan lagi. Keadaannya tinggal empat. Semuanya diperiksa, dan tidak ada yang melanggar. Di model ini, saldo minus tidak mungkin terjadi.",
+  "start": 180.817,
+  "end": 192.667
+ },
+ {
+  "text": "Cara barusan namanya model checking. Semua keadaan ditelusuri satu per satu. Kelemahannya, jumlah keadaan cepat sekali membengkak. Dua penarikan, empat keadaan. Sepuluh penarikan, sudah seribu dua puluh empat. Dan hasilnya hanya berlaku untuk ukuran yang kita periksa.",
+  "start": 193.267,
+  "end": 209.869
+ },
+ {
+  "text": "Cara kedua namanya theorem proving. Di sini kita menyusun bukti, seperti di pelajaran matematika. Penarikan hanya punya dua kemungkinan. Kalau jumlahnya tidak melebihi saldo, sisanya pasti nol atau lebih. Kalau melebihi, permintaannya ditolak dan saldonya tetap. Dua-duanya aman.",
+  "start": 210.469,
+  "end": 229.253
+ },
+ {
+  "text": "Ini bukti yang sama, ditulis dengan bahasa Lean. Komputer memeriksa setiap langkah logikanya, dan buktinya diterima. Untuk satu penarikan yang tidak disela, hasilnya berlaku untuk semua bilangan bulat, berapa pun saldo dan jumlahnya.",
+  "start": 229.853,
+  "end": 243.608
+ },
+ {
+  "text": "Tapi ada jebakannya. Misalnya fungsi tarik saya ganti jadi selalu menolak. Saldonya tidak pernah minus, jadi buktinya tetap diterima. Padahal tidak ada orang yang bisa mengambil uangnya. Komputer hanya membuktikan aturan yang kita tulis. Kalau aturannya kurang lengkap, dia tidak akan protes.",
+  "start": 244.208,
+  "end": 261.721
+ },
+ {
+  "text": "Modelnya juga bisa berbeda dari kode yang benar-benar jalan. Karena itu, tes, review, dan monitoring tetap dibutuhkan.",
+  "start": 262.321,
+  "end": 270.043
+ },
+ {
+  "text": "Di dunia nyata, Amazon Web Services memakai T L A plus sejak tahun dua ribu sebelas. Di DynamoDB, mereka menemukan tiga bug. Sebagian baru muncul setelah urutan tiga puluh lima langkah. Urutan sepanjang itu sulit sekali terpikir waktu menulis tes.",
+  "start": 270.643,
+  "end": 287.313
+ },
+ {
+  "text": "Contoh lain, S E L empat, sebuah kernel sistem operasi. Kode C-nya dibuktikan sesuai dengan spesifikasinya. Tim pembuatnya juga menulis terbuka apa saja asumsinya, misalnya perangkat kerasnya dianggap bekerja dengan benar.",
+  "start": 287.913,
+  "end": 301.429
+ },
+ {
+  "text": "Lalu apa hubungannya dengan AI? AI bisa menulis kode lebih cepat daripada kita membacanya. Kalau kodenya datang bersama bukti, komputer bisa memeriksa bukti itu. Di sebuah penelitian tahun dua ribu dua puluh lima, AI diminta menulis kode sekaligus buktinya. Tingkat berhasilnya delapan puluh dua persen di bahasa Dafny, tetapi baru dua puluh tujuh persen di Lean. Menentukan aturannya tetap tugas kita.",
+  "start": 302.029,
+  "end": 327.454
+ },
+ {
+  "text": "Jadi, kapan perlu dipakai? Untuk halaman profil, tes biasa umumnya sudah cukup. Untuk uang, izin akses, atau data yang diubah bersamaan, mulai dari satu pertanyaan: apa yang tidak boleh terjadi, dalam urutan apa pun? Tulis jawabannya dalam satu kalimat. Itu aturan pertama Anda.",
+  "start": 328.054,
+  "end": 347.148
+ }
+]
