@@ -1,0 +1,13 @@
+Dibuat 25 Des 2026, Claude Sonnet lewat Claude Code, satu kali percobaan. Prompt: hasil/prompt.txt. Jawaban "Anda" sengaja dibuat salah.
+
+[Claude]
+Hi, good evening. I have a room booked for tonight. My name is Sam Carter. Can you check my booking, please?
+
+[Anda]
+Good evening, Mr. Carter. I already prepare your room yesterday.
+
+[Claude]
+Versi benar: "Good evening, Mr. Carter. I already prepared your room yesterday."
+Alasannya: kejadiannya kemarin, jadi "prepare" harus bentuk lampau, "prepared".
+
+Thank you! What time is breakfast?

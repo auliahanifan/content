@@ -1,0 +1,22 @@
+[HOOK 0–3 dtk]
+Ucap: Catatan jualan berantakan? Suruh Claude jadiin Excel.
+Layar: Catatan jualan berantakan?
+Visual: catatan jualan mentah di atas, tabel Excel hasil Claude di bawahnya. Detik 3-6: teks nama "Aulia Rahman" di layar, dan "Claude: AI chat, mirip ChatGPT".
+Janji: perintah lengkap (prompt)
+Langkah pertama: Satu, tempel catatannya apa adanya ke chat Claude.
+Syarat: Claude paket Free · fitur Create and edit files (bawaannya menyala) · Rp0 · ada batas pemakaian, bikin file lebih boros dari chat biasa
+Istilah: Claude (AI chat, mirip ChatGPT) · prompt (perintah yang diketik ke AI) · kode (instruksi untuk komputer) · paket Free
+
+Satu, tempel catatannya apa adanya ke chat Claude.
+Dua, sebut kolomnya, misalnya nama, barang, jumlah, harga, dan status bayar.
+Tiga, larang Claude menebak. Catatan yang nggak jelas, minta ditandai.
+Empat, minta file Excel. Totalnya pakai rumus, dan bikin daftar yang belum lunas.
+Contohnya, sepuluh catatan ini jadi satu tabel. Yang belum lunas masuk satu daftar. Yang status bayarnya belum jelas, dipisah.
+Bukan sulap. Begini cara kerjanya.
+Claude menulis kode, yaitu instruksi buat komputer. Kode itu yang menyusun file Excel-nya.
+Karena totalnya berupa rumus, Excel yang menghitung. Klik angka totalnya di Excel, rumusnya kelihatan.
+Kayak struk belanja: ada rinciannya, bukan cuma jumlah akhirnya.
+Cara ini bisa dipakai di paket Free.
+Sebelum menagih, cocokkan dulu tabelnya dengan catatan asli.
+Berikutnya mau yang mana? A, grafik penjualan. B, rekap stok. Tulis A atau B.
+Perintah lengkapnya ada di caption. Simpan dulu biar nggak lupa. Follow, berikutnya kita bikin sesuai pilihan Anda.

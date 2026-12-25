@@ -1,0 +1,30 @@
+Cara mengubah catatan jualan menjadi file Excel pakai Claude (AI chat, mirip ChatGPT), bisa di paket Free. Prompt siap salin di bawah.
+
+Prompt (tempel catatan Anda di baris terakhir):
+"Ini catatan jualan saya. Jadikan satu file Excel (.xlsx).
+1. Kolomnya: tanggal, nama, barang, jumlah, harga satuan, total, status bayar. Satu barang satu baris.
+2. Kalau ada yang tidak jelas, jangan ditebak. Kosongkan selnya, lalu tulis alasannya di kolom "Perlu dicek".
+3. Semua total pakai rumus Excel, bukan angka ketikan.
+4. Buat satu sheet lagi berisi daftar yang belum lunas.
+[tempel catatan Anda di sini]"
+
+Langkah:
+1. Buka chat Claude, tempel prompt dan catatan Anda, lalu kirim.
+2. Unduh file Excel-nya dari chat.
+3. Baca kolom "Perlu dicek": pastikan tafsiran Claude benar, lalu lengkapi yang masih kosong.
+4. Cocokkan dengan catatan asli sebelum dipakai menagih.
+
+File tidak muncul? Buka Settings > Capabilities, pastikan "Create and edit files" menyala (di tampilan lama: "Code execution and file creation").
+
+Catatan:
+1. Sepuluh catatan di video adalah contoh rekaan. File Excel-nya dibuat Claude (model Sonnet, lewat Claude Code) pada 25 Des 2026, satu kali percobaan, dan tampilannya di video diringkas supaya terbaca. Hasil Anda bisa berbeda. Anda cukup memakai chat Claude biasa.
+2. Paket Free punya batas pemakaian, dan membuat file memakai jatah lebih banyak daripada chat biasa.
+3. Anda tidak perlu menyertakan nomor HP atau alamat pembeli. Inisial nama pun cukup.
+
+Sumber: Claude Help Center, "Create and edit files with Claude", dan claude.com/pricing (dicek 25 Des 2026).
+
+Suara pada video ini dibuat dengan AI.
+
+Berikutnya, Anda ingin yang mana? A) grafik penjualan, B) rekap stok. Tulis A atau B di komentar.
+
+#RumitJadiJelas #BukanSulap #Claude #Excel #UMKM

@@ -1,0 +1,7 @@
+Ini catatan jualan saya. Jadikan satu file Excel (.xlsx).
+1. Kolomnya: tanggal, nama, barang, jumlah, harga satuan, total, status bayar. Satu barang satu baris.
+2. Kalau ada yang tidak jelas, jangan ditebak. Kosongkan selnya, lalu tulis alasannya di kolom "Perlu dicek".
+3. Semua total pakai rumus Excel, bukan angka ketikan.
+4. Buat satu sheet lagi berisi daftar yang belum lunas.
+
+[tempel catatan Anda di sini]

@@ -1,0 +1,29 @@
+Latihan ngobrol bahasa Inggris pakai Claude (AI chat, mirip ChatGPT), bisa di paket Free. Prompt siap salin di bawah.
+
+Prompt (ganti perannya sesuai kebutuhan Anda):
+"Saya mau latihan ngobrol bahasa Inggris. Kamu jadi tamu hotel, saya resepsionisnya.
+Aturannya:
+1. Satu pertanyaan per giliran, lalu tunggu saya jawab.
+2. Tiap jawaban saya salah, tulis versi benarnya dan alasannya satu kalimat dalam bahasa Indonesia, baru lanjut ke pertanyaan berikutnya.
+3. Pakai kalimat pendek dan kata sehari-hari.
+Mulai sekarang."
+
+Langkah:
+1. Buka chat Claude, tempel prompt di atas, ganti perannya bila perlu, lalu kirim.
+2. Jawab sebisanya. Salah tidak apa-apa, itu yang dikoreksi.
+3. Ingin latihan bicara? Pilih dulu bahasa Inggris (di HP: Settings > Voice and dictation > Language), lalu di chat yang sama ketuk ikon gelombang suara di sebelah mikrofon. Ucapan Anda diubah menjadi teks, bisa salah tangkap, dan koreksinya bukan penilaian pelafalan.
+
+Kenapa bisa: tiap Anda membalas, Claude menerima lagi obrolan sebelumnya, termasuk aturan di pesan pertama. Jika obrolan sudah sangat panjang, tempel ulang aturannya.
+
+Catatan:
+1. Contoh di video dibuat dengan Claude (model Sonnet, lewat Claude Code) pada 25 Des 2026, satu kali percobaan. Jawaban yang salah memang disengaja. Hasil Anda bisa berbeda. Anda cukup memakai chat Claude biasa di paket Free.
+2. Paket Free punya batas pemakaian, dan obrolan suara ikut dihitung.
+3. Claude bisa keliru. Untuk hal penting, misalnya ujian atau surat resmi, cek lagi ke kamus atau pengajar.
+
+Sumber: Claude Help Center, "Use voice mode" (Des 2026); Claude Academy, "How to choose between voice mode and dictation" (diakses 25 Des 2026).
+
+Suara pada video ini dibuat dengan AI.
+
+Berikutnya, Anda ingin yang mana? A) wawancara kerja, B) telepon pelanggan. Tulis A atau B di komentar.
+
+#RumitJadiJelas #BukanSulap #Claude #BelajarBahasaInggris #BelajarAI

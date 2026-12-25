@@ -1,0 +1,14 @@
+Catatan jualan berantakan? Suruh Claude jadiin Excel.
+Satu, tempel catatannya apa adanya ke chat Claude.
+Dua, sebut kolomnya, misalnya nama, barang, jumlah, harga, dan status bayar.
+Tiga, larang Claude menebak. Catatan yang nggak jelas, minta ditandai.
+Empat, minta file Excel. Totalnya pakai rumus, dan bikin daftar yang belum lunas.
+Contohnya, sepuluh catatan ini jadi satu tabel. Yang belum lunas masuk satu daftar. Yang status bayarnya belum jelas, dipisah.
+Bukan sulap. Begini cara kerjanya.
+Claude menulis kode, yaitu instruksi buat komputer. Kode itu yang menyusun file Excel-nya.
+Karena totalnya berupa rumus, Excel yang menghitung. Klik angka totalnya di Excel, rumusnya kelihatan.
+Kayak struk belanja: ada rinciannya, bukan cuma jumlah akhirnya.
+Cara ini bisa dipakai di paket Free.
+Sebelum menagih, cocokkan dulu tabelnya dengan catatan asli.
+Berikutnya mau yang mana? A, grafik penjualan. B, rekap stok. Tulis A atau B.
+Perintah lengkapnya ada di caption. Simpan dulu biar nggak lupa. Follow, berikutnya kita bikin sesuai pilihan Anda.

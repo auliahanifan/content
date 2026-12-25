@@ -1,0 +1,643 @@
+{
+ "style": "kanvas",
+ "character": "paper",
+ "series": "bukan-sulap",
+ "topic": "Aulia Rahman · Bukan Sulap",
+ "tail": 1.5,
+ "payoff": 7,
+ "langkahPertama": "Satu, tempel catatannya apa adanya ke chat Claude.",
+ "keywords": [
+  "Excel"
+ ],
+ "captionMerge": [
+  {
+   "from": 0,
+   "to": 6,
+   "text": "Catatan jualan berantakan? Suruh Claude jadiin Excel."
+  }
+ ],
+ "seriesLine": {
+  "from": 68,
+  "to": 72
+ },
+ "loop": {
+  "text": "Prompt di akhir",
+  "from": 15,
+  "until": 138
+ },
+ "hook": {
+  "until": 6,
+  "items": [
+   {
+    "kind": "evidence",
+    "src": "bukti/hook.png",
+    "source": "contoh · hasil asli Claude",
+    "w": 700
+   }
+  ]
+ },
+ "punch": [
+  6,
+  29,
+  55,
+  83,
+  98,
+  138
+ ],
+ "lines": [
+  {
+   "from": 0,
+   "split": 0,
+   "key": [
+    6
+   ]
+  },
+  {
+   "from": 7,
+   "split": 8,
+   "key": [
+    8
+   ]
+  },
+  {
+   "from": 12,
+   "split": 12,
+   "key": [
+    14
+   ]
+  },
+  {
+   "from": 15,
+   "split": 16,
+   "key": [
+    17
+   ]
+  },
+  {
+   "from": 18,
+   "split": 19,
+   "key": [
+    20
+   ]
+  },
+  {
+   "from": 23,
+   "split": 24,
+   "key": [
+    24
+   ]
+  },
+  {
+   "from": 26,
+   "split": 27,
+   "key": [
+    29
+   ]
+  },
+  {
+   "from": 30,
+   "split": 34,
+   "key": [
+    35
+   ]
+  },
+  {
+   "from": 36,
+   "split": 37,
+   "key": [
+    39
+   ]
+  },
+  {
+   "from": 40,
+   "split": 41,
+   "key": [
+    42
+   ]
+  },
+  {
+   "from": 43,
+   "split": 45,
+   "key": [
+    48
+   ]
+  },
+  {
+   "from": 49,
+   "split": 50,
+   "key": [
+    51
+   ]
+  },
+  {
+   "from": 53,
+   "split": 54,
+   "key": [
+    55
+   ]
+  },
+  {
+   "from": 56,
+   "split": 56,
+   "key": [
+    58
+   ]
+  },
+  {
+   "from": 59,
+   "split": 60,
+   "key": [
+    61
+   ]
+  },
+  {
+   "from": 62,
+   "split": 63,
+   "key": [
+    66
+   ]
+  },
+  {
+   "from": 68,
+   "split": 68,
+   "key": [
+    69
+   ]
+  },
+  {
+   "from": 73,
+   "split": 74,
+   "key": [
+    75
+   ]
+  },
+  {
+   "from": 76,
+   "split": 77,
+   "key": [
+    79
+   ]
+  },
+  {
+   "from": 80,
+   "split": 83,
+   "key": [
+    85
+   ]
+  },
+  {
+   "from": 86,
+   "split": 87,
+   "key": [
+    89
+   ]
+  },
+  {
+   "from": 90,
+   "split": 90,
+   "key": [
+    92
+   ]
+  },
+  {
+   "from": 93,
+   "split": 94,
+   "key": [
+    95
+   ]
+  },
+  {
+   "from": 98,
+   "split": 98,
+   "key": [
+    98
+   ]
+  },
+  {
+   "from": 100,
+   "split": 101,
+   "key": [
+    101
+   ]
+  },
+  {
+   "from": 103,
+   "split": 104,
+   "key": [
+    104
+   ]
+  },
+  {
+   "from": 105,
+   "split": 107,
+   "key": [
+    108
+   ]
+  },
+  {
+   "from": 109,
+   "split": 111,
+   "key": [
+    115
+   ]
+  },
+  {
+   "from": 116,
+   "split": 117,
+   "key": [
+    117
+   ]
+  },
+  {
+   "from": 118,
+   "split": 118,
+   "key": [
+    118
+   ]
+  },
+  {
+   "from": 121,
+   "split": 122,
+   "key": [
+    123
+   ]
+  },
+  {
+   "from": 124,
+   "split": 125,
+   "key": [
+    127
+   ]
+  },
+  {
+   "from": 128,
+   "split": 129,
+   "key": [
+    129
+   ]
+  },
+  {
+   "from": 131,
+   "split": 132,
+   "key": [
+    132
+   ]
+  },
+  {
+   "from": 134,
+   "split": 134,
+   "key": [
+    135
+   ]
+  },
+  {
+   "from": 138,
+   "split": 138,
+   "key": [
+    142
+   ]
+  },
+  {
+   "from": 143,
+   "split": 143,
+   "key": [
+    143
+   ]
+  },
+  {
+   "from": 148,
+   "split": 148,
+   "key": [
+    148
+   ]
+  },
+  {
+   "from": 152,
+   "split": 152,
+   "key": [
+    153
+   ]
+  }
+ ],
+ "panels": [
+  {
+   "at": 7,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "chatsim",
+     "app": "Claude · mirip ChatGPT",
+     "items": [
+      {
+       "at": 7,
+       "side": "user",
+       "text": "bu rina brownies 2 loyang @65rb lunas"
+      },
+      {
+       "at": 10,
+       "side": "user",
+       "text": "pak dedi brownis 1 65.000 blm bayar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 15,
+   "char": "right",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "2. Sebut kolomnya",
+     "items": [
+      {
+       "at": 19,
+       "text": "Nama + barang",
+       "doneAt": 20
+      },
+      {
+       "at": 21,
+       "text": "Jumlah + harga",
+       "doneAt": 22
+      },
+      {
+       "at": 24,
+       "text": "Status bayar",
+       "doneAt": 25
+      }
+     ]
+    }
+   ],
+   "topic": "Bukan Sulap · catatan ke Excel"
+  },
+  {
+   "at": 26,
+   "char": "none",
+   "pose": "stop",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "bukti/cek.png",
+     "source": "contoh · hasil asli Claude, 25 Des 2026",
+     "w": 820,
+     "note": {
+      "at": 34,
+      "text": "ditandai, bukan ditebak",
+      "x": 42,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 36,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "4. Minta hasilnya",
+     "items": [
+      {
+       "at": 37,
+       "text": "File Excel (.xlsx)",
+       "doneAt": 39
+      },
+      {
+       "at": 40,
+       "text": "Total pakai rumus",
+       "doneAt": 42
+      },
+      {
+       "at": 45,
+       "text": "Daftar belum lunas",
+       "doneAt": 48,
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 49,
+   "char": "none",
+   "pose": "setuju",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "bukti/tabel.png",
+     "source": "contoh rekaan · hasil asli Claude (diringkas)",
+     "w": 800
+    }
+   ]
+  },
+  {
+   "at": 56,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "bukti/belum.png",
+     "source": "contoh rekaan · hasil asli Claude (diringkas)",
+     "w": 800,
+     "note": {
+      "at": 62,
+      "text": "yang belum jelas dipisah",
+      "x": 42,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 68,
+   "char": "right",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "illus",
+     "name": "recipe-kitchen",
+     "steps": [
+      74,
+      80
+     ],
+     "labels": [
+      "kolom: nama, barang",
+      "total = jumlah x harga",
+      "simpan jadi .xlsx"
+     ]
+    }
+   ]
+  },
+  {
+   "at": 86,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "bukti/rumus.png",
+     "source": "sheet Penjualan · contoh rekaan",
+     "w": 820,
+     "mark": {
+      "at": 93,
+      "rects": [
+       {
+        "x": 73.5,
+        "y": 41,
+        "w": 22.5,
+        "h": 16
+       }
+      ]
+     },
+     "note": {
+      "at": 98,
+      "text": "rumusnya kelihatan",
+      "x": 46,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 100,
+   "char": "left",
+   "pose": "menjelaskan",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Kayak struk belanja",
+     "items": [
+      {
+       "at": 101,
+       "text": "Bu Rina: 2 x 65.000"
+      },
+      {
+       "at": 104,
+       "text": "Rinciannya ada",
+       "doneAt": 104,
+       "tone": "good"
+      },
+      {
+       "at": 107,
+       "text": "Total: 130.000",
+       "tone": "accent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 109,
+   "char": "none",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "evidence",
+     "src": "bukti/free.png",
+     "source": "claude.com/pricing · dicek 25 Des 2026",
+     "w": 780,
+     "mark": {
+      "at": 111,
+      "rects": [
+       {
+        "x": 43.25,
+        "y": 92.5,
+        "w": 17.98,
+        "h": 5.6
+       }
+      ]
+     },
+     "note": {
+      "at": 114,
+      "text": "ada batas pemakaian",
+      "x": 46,
+      "y": 101
+     }
+    }
+   ]
+  },
+  {
+   "at": 116,
+   "char": "left",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "checklist",
+     "title": "Sebelum menagih",
+     "items": [
+      {
+       "at": 118,
+       "text": "Buka catatan asli"
+      },
+      {
+       "at": 120,
+       "text": "Cocokkan tabelnya",
+       "doneAt": 123,
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 124,
+   "char": "none",
+   "pose": "berpikir",
+   "items": [
+    {
+     "kind": "row",
+     "gap": 30,
+     "items": [
+      {
+       "kind": "card",
+       "at": 128,
+       "w": 440,
+       "tag": "A",
+       "title": "Grafik jualan",
+       "icon": {
+        "name": "money",
+        "color": "good"
+       },
+       "tone": "good"
+      },
+      {
+       "kind": "card",
+       "at": 131,
+       "w": 440,
+       "tag": "B",
+       "title": "Rekap stok",
+       "icon": {
+        "name": "folder",
+        "color": "sky"
+       },
+       "tone": "sky"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 138,
+   "char": "left",
+   "pose": "menunjuk",
+   "items": [
+    {
+     "kind": "card",
+     "w": 560,
+     "tag": "DI CAPTION",
+     "title": "Prompt lengkap, tinggal salin",
+     "text": "Simpan dulu biar nggak lupa",
+     "icon": {
+      "name": "gift",
+      "color": "good"
+     },
+     "tone": "good"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+[HOOK 0–3 dtk]
+Ucap: Malu ngobrol Inggris? Latihan dulu sama Claude.
+Layar: Malu ngobrol Inggris?
+Visual: obrolan asli dengan Claude: jawaban Inggris yang salah, dan versi benarnya di bawahnya. Detik 3-6: teks nama "Aulia Rahman" di layar.
+Janji: prompt
+Langkah pertama: Satu, kasih peran: Claude jadi tamu hotel, Anda resepsionisnya.
+Syarat: Claude paket Free · chat teks atau voice mode · Rp0 · ada batas pemakaian · latihan ketik dan voice mode sama-sama ada di paket Free
+Istilah: Claude (AI chat, mirip ChatGPT) · prompt (perintah yang diketik ke AI) · voice mode (ngobrol pakai suara) · paket Free
+
+Satu, kasih peran: Claude jadi tamu hotel, Anda resepsionisnya.
+Dua, kasih aturan: satu pertanyaan per giliran, lalu tunggu Anda jawab.
+Tiga, minta dikoreksi: tiap Anda salah, Claude tulis versi benarnya, plus alasannya dalam bahasa Indonesia.
+Contohnya, resepsionisnya sengaja jawab salah: "I already prepare your room yesterday."
+Claude membetulkan jadi "prepared". Alasannya, kejadiannya kemarin. Habis itu, tamunya nanya lagi.
+Bukan sulap. Begini cara kerjanya.
+Tiap Anda membalas, Claude membaca lagi obrolannya dari atas, termasuk aturan tadi. Makanya perannya ikut terbawa.
+Kayak Anda baca ulang chat dari atas sebelum membalas.
+Mau latihan ngomong? Pakai voice mode, ngobrol pakai suara. Ketik atau ngomong, bisa di paket Free.
+Koreksinya bisa keliru, jadi untuk hal penting, cek lagi.
+Berikutnya mau latihan apa? A, wawancara kerja. B, telepon pelanggan. Tulis A atau B.
+Prompt-nya ada di caption. Simpan dulu biar nggak lupa. Follow, berikutnya kita bikin sesuai pilihan Anda.
