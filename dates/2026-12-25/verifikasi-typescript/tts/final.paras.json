@@ -1,0 +1,77 @@
+[
+ {
+  "text": "Fungsi ini menghitung harga setelah diskon. Harga seratus ribu, diskon dua puluh ribu, hasilnya delapan puluh ribu. Benar. Tapi kalau diskonnya seratus lima puluh ribu? Hasilnya minus lima puluh ribu. Tokonya malah berutang ke pembeli.",
+  "start": 0.0,
+  "end": 14.586
+ },
+ {
+  "text": "Kita pakai satu fungsi TypeScript ini untuk menjawab tiga pertanyaan. Apa bedanya unit test dengan formal verification? Bagaimana caranya di TypeScript? Dan selain itu, ada cara memeriksa apa lagi?",
+  "start": 15.186,
+  "end": 27.276
+ },
+ {
+  "text": "Mulai dari unit test. Kita pilih satu contoh, lalu kita tulis jawaban yang benar. Harga seratus ribu, diskon dua puluh ribu, harus delapan puluh ribu. Komputer menjalankan fungsinya, lalu mencocokkan hasilnya. Cocok, jadi tesnya hijau.",
+  "start": 27.875,
+  "end": 42.456
+ },
+ {
+  "text": "Masalahnya, unit test hanya tahu contoh yang kita tulis. Kalau kita lupa menulis contoh diskon yang lebih besar dari harga, bug-nya tidak ketahuan. Tesnya tetap hijau.",
+  "start": 43.056,
+  "end": 54.112
+ },
+ {
+  "text": "Formal verification mulai dari arah lain. Yang kita tulis adalah aturan. Harga akhir tidak boleh kurang dari nol, berapa pun harga dan diskonnya. Lalu komputer mencoba membuktikan aturan itu.",
+  "start": 54.712,
+  "end": 66.795
+ },
+ {
+  "text": "Tapi angka kan tidak ada habisnya. Bagaimana cara memeriksa semuanya? Jawabannya, angkanya tidak dicoba satu per satu. Semua kemungkinan dibagi jadi dua kelompok. Kelompok pertama, diskonnya tidak lebih besar dari harga. Hasilnya pasti nol atau lebih, jadi aman. Kelompok kedua, diskonnya lebih besar dari harga. Hasilnya pasti minus. Nah, di sini bug-nya.",
+  "start": 67.395,
+  "end": 89.054
+ },
+ {
+  "text": "Sekarang kita perbaiki. Kalau diskonnya lebih besar dari harga, hasilnya nol. Kelompok kedua jadi aman juga. Semua angka pasti masuk ke salah satu kelompok. Jadi aturannya terbukti untuk semua angka.",
+  "start": 89.654,
+  "end": 105.602
+ },
+ {
+  "text": "Jadi bedanya begini. Unit test bilang, contoh ini benar. Formal verification bilang, aturan ini benar untuk semua kemungkinan.",
+  "start": 106.202,
+  "end": 114.814
+ },
+ {
+  "text": "Lalu bagaimana caranya di TypeScript? TypeScript belum punya alat bawaan untuk membuktikan aturan seperti ini. Salah satu caranya, bagian yang penting ditulis dengan bahasa Dafny. Bentuknya mirip fungsi biasa, ditambah satu baris aturan.",
+  "start": 115.414,
+  "end": 129.431
+ },
+ {
+  "text": "Waktu saya periksa versi yang lama, Dafny menolak. Aturannya tidak bisa dibuktikan. Setelah fungsinya diperbaiki, Dafny menerima. Nol error.",
+  "start": 130.031,
+  "end": 139.604
+ },
+ {
+  "text": "Setelah terbukti, Dafny bisa menerjemahkannya ke JavaScript. Kode TypeScript Anda memanggilnya lewat satu fungsi penghubung. Tapi ingat, yang terbukti hanya fungsi itu. Tampilan, API, dan database tetap perlu dites.",
+  "start": 140.204,
+  "end": 154.539
+ },
+ {
+  "text": "Belum mau belajar bahasa baru? Ada jalan tengah, namanya fast-check. Kita tetap menulis aturan, lalu komputer mencoba banyak angka acak. Di contoh ini, dia menemukan harga nol dan diskon satu. Hasilnya minus satu. Ini belum jadi bukti, tapi jangkauannya jauh lebih luas daripada contoh yang kita tulis sendiri.",
+  "start": 155.139,
+  "end": 177.533
+ },
+ {
+  "text": "Pertanyaan terakhir. Selain formal verification, ada apa lagi? Kita lihat dari fungsi yang sama. Pemeriksa tipe menangkap harga yang diisi teks, padahal harusnya angka. Code review, teman Anda bertanya, memangnya diskon boleh lebih besar dari harga? Tes, mencoba beberapa contoh. Validasi, menolak diskon yang tidak masuk akal waktu aplikasinya berjalan.",
+  "start": 178.133,
+  "end": 198.962
+ },
+ {
+  "text": "Semuanya termasuk verification, yaitu memastikan program bekerja sesuai yang kita mau. Formal verification salah satunya, yang paling ketat dan paling banyak usahanya.",
+  "start": 199.562,
+  "end": 210.791
+ },
+ {
+  "text": "Jadi, mulai dari mana? Untuk kode sehari-hari, pakai pemeriksa tipe, review, dan unit test. Untuk hitungan uang, tambahkan fast-check. Kalau salah sedikit saja akibatnya besar, baru pertimbangkan formal verification. Kalau mau ingat satu hal saja, ingat ini. Tes mencoba contoh. Formal verification membuktikan aturan.",
+  "start": 211.391,
+  "end": 233.092
+ }
+]

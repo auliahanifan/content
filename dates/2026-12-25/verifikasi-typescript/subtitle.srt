@@ -1,0 +1,351 @@
+1
+00:00:00,000 --> 00:00:02,200
+Fungsi ini menghitung harga setelah diskon.
+
+2
+00:00:02,620 --> 00:00:05,620
+Harga seratus ribu, diskon dua puluh ribu,
+
+3
+00:00:05,780 --> 00:00:07,440
+hasilnya delapan puluh ribu.
+
+4
+00:00:07,599 --> 00:00:08,199
+Benar.
+
+5
+00:00:08,380 --> 00:00:10,779
+Tapi kalau diskonnya seratus lima puluh ribu?
+
+6
+00:00:10,939 --> 00:00:12,679
+Hasilnya minus lima puluh ribu.
+
+7
+00:00:12,939 --> 00:00:14,519
+Tokonya malah berutang ke pembeli.
+
+8
+00:00:15,189 --> 00:00:18,789
+Kita pakai satu fungsi TypeScript ini untuk menjawab tiga pertanyaan.
+
+9
+00:00:19,070 --> 00:00:21,910
+Apa bedanya unit test dengan formal verification?
+
+10
+00:00:22,730 --> 00:00:24,190
+Bagaimana caranya di TypeScript?
+
+11
+00:00:24,190 --> 00:00:27,109
+Dan selain itu, ada cara memeriksa apa lagi?
+
+12
+00:00:27,879 --> 00:00:28,960
+Mulai dari unit test.
+
+13
+00:00:29,260 --> 00:00:32,460
+Kita pilih satu contoh, lalu kita tulis jawaban yang benar.
+
+14
+00:00:32,859 --> 00:00:35,560
+Harga seratus ribu, diskon dua puluh ribu,
+
+15
+00:00:35,560 --> 00:00:37,030
+harus delapan puluh ribu.
+
+16
+00:00:37,280 --> 00:00:40,170
+Komputer menjalankan fungsinya, lalu mencocokkan hasilnya.
+
+17
+00:00:40,579 --> 00:00:42,359
+Cocok, jadi tesnya hijau.
+
+18
+00:00:43,060 --> 00:00:46,899
+Masalahnya, unit test hanya tahu contoh yang kita tulis.
+
+19
+00:00:47,359 --> 00:00:50,880
+Kalau kita lupa menulis contoh diskon yang lebih besar dari harga,
+
+20
+00:00:51,299 --> 00:00:52,500
+bug-nya tidak ketahuan.
+
+21
+00:00:52,979 --> 00:00:54,079
+Tesnya tetap hijau.
+
+22
+00:00:54,710 --> 00:00:57,229
+Formal verification mulai dari arah lain.
+
+23
+00:00:57,750 --> 00:00:59,329
+Yang kita tulis adalah aturan.
+
+24
+00:00:59,969 --> 00:01:02,090
+Harga akhir tidak boleh kurang dari nol,
+
+25
+00:01:02,409 --> 00:01:03,969
+berapa pun harga dan diskonnya.
+
+26
+00:01:04,390 --> 00:01:06,609
+Lalu komputer mencoba membuktikan aturan itu.
+
+27
+00:01:07,400 --> 00:01:09,129
+Tapi angka kan tidak ada habisnya.
+
+28
+00:01:09,659 --> 00:01:11,159
+Bagaimana cara memeriksa semuanya?
+
+29
+00:01:11,629 --> 00:01:14,469
+Jawabannya, angkanya tidak dicoba satu per satu.
+
+30
+00:01:14,969 --> 00:01:16,909
+Semua kemungkinan dibagi jadi dua kelompok.
+
+31
+00:01:17,159 --> 00:01:20,040
+Kelompok pertama, diskonnya tidak lebih besar dari harga.
+
+32
+00:01:20,409 --> 00:01:22,799
+Hasilnya pasti nol atau lebih, jadi aman.
+
+33
+00:01:23,200 --> 00:01:25,939
+Kelompok kedua, diskonnya lebih besar dari harga.
+
+34
+00:01:26,239 --> 00:01:27,340
+Hasilnya pasti minus.
+
+35
+00:01:27,760 --> 00:01:29,000
+Nah, di sini bug-nya.
+
+36
+00:01:29,650 --> 00:01:31,450
+Sekarang kita perbaiki.
+
+37
+00:01:31,930 --> 00:01:34,569
+Kalau diskonnya lebih besar dari harga,
+
+38
+00:01:34,909 --> 00:01:35,790
+hasilnya nol.
+
+39
+00:01:36,090 --> 00:01:38,090
+Kelompok kedua jadi aman juga.
+
+40
+00:01:38,650 --> 00:01:41,950
+Semua angka pasti masuk ke salah satu kelompok.
+
+41
+00:01:42,170 --> 00:01:45,510
+Jadi aturannya terbukti untuk semua angka.
+
+42
+00:01:46,200 --> 00:01:47,859
+Jadi bedanya begini.
+
+43
+00:01:47,980 --> 00:01:50,260
+Unit test bilang, contoh ini benar.
+
+44
+00:01:50,480 --> 00:01:54,659
+Formal verification bilang, aturan ini benar untuk semua kemungkinan.
+
+45
+00:01:55,409 --> 00:01:57,189
+Lalu bagaimana caranya di TypeScript?
+
+46
+00:01:57,489 --> 00:02:01,090
+TypeScript belum punya alat bawaan untuk membuktikan aturan seperti
+
+47
+00:02:01,090 --> 00:02:01,689
+ini.
+
+48
+00:02:01,689 --> 00:02:05,849
+Salah satu caranya, bagian yang penting ditulis dengan bahasa Dafny.
+
+49
+00:02:06,250 --> 00:02:09,389
+Bentuknya mirip fungsi biasa, ditambah satu baris aturan.
+
+50
+00:02:10,030 --> 00:02:11,949
+Waktu saya periksa versi yang lama,
+
+51
+00:02:12,270 --> 00:02:13,150
+Dafny menolak.
+
+52
+00:02:13,509 --> 00:02:15,210
+Aturannya tidak bisa dibuktikan.
+
+53
+00:02:15,689 --> 00:02:18,590
+Setelah fungsinya diperbaiki, Dafny menerima.
+
+54
+00:02:18,590 --> 00:02:19,509
+Nol error.
+
+55
+00:02:20,199 --> 00:02:23,439
+Setelah terbukti, Dafny bisa menerjemahkannya ke JavaScript.
+
+56
+00:02:23,979 --> 00:02:27,379
+Kode TypeScript Anda memanggilnya lewat satu fungsi penghubung.
+
+57
+00:02:27,800 --> 00:02:30,419
+Tapi ingat, yang terbukti hanya fungsi itu.
+
+58
+00:02:30,979 --> 00:02:34,300
+Tampilan, API, dan database tetap perlu dites.
+
+59
+00:02:35,139 --> 00:02:37,139
+Belum mau belajar bahasa baru?
+
+60
+00:02:37,419 --> 00:02:39,939
+Ada jalan tengah, namanya fast-check.
+
+61
+00:02:40,439 --> 00:02:44,719
+Kita tetap menulis aturan, lalu komputer mencoba banyak angka acak.
+
+62
+00:02:45,280 --> 00:02:48,840
+Di contoh ini, dia menemukan harga nol dan diskon satu.
+
+63
+00:02:49,319 --> 00:02:50,680
+Hasilnya minus satu.
+
+64
+00:02:51,139 --> 00:02:55,800
+Ini belum jadi bukti, tapi jangkauannya jauh lebih luas daripada
+
+65
+00:02:55,800 --> 00:02:57,479
+contoh yang kita tulis sendiri.
+
+66
+00:02:58,129 --> 00:02:59,030
+Pertanyaan terakhir.
+
+67
+00:02:59,030 --> 00:03:01,530
+Selain formal verification, ada apa lagi?
+
+68
+00:03:02,009 --> 00:03:03,270
+Kita lihat dari fungsi yang sama.
+
+69
+00:03:03,770 --> 00:03:06,389
+Pemeriksa tipe menangkap harga yang diisi teks,
+
+70
+00:03:06,389 --> 00:03:07,689
+padahal harusnya angka.
+
+71
+00:03:07,969 --> 00:03:09,830
+Code review, teman Anda bertanya,
+
+72
+00:03:10,370 --> 00:03:12,449
+memangnya diskon boleh lebih besar dari harga?
+
+73
+00:03:12,789 --> 00:03:14,689
+Tes, mencoba beberapa contoh.
+
+74
+00:03:15,030 --> 00:03:18,469
+Validasi, menolak diskon yang tidak masuk akal waktu aplikasinya
+
+75
+00:03:18,469 --> 00:03:19,069
+berjalan.
+
+76
+00:03:19,560 --> 00:03:24,240
+Semuanya termasuk verification, yaitu memastikan program bekerja
+
+77
+00:03:24,240 --> 00:03:25,379
+sesuai yang kita mau.
+
+78
+00:03:25,860 --> 00:03:27,939
+Formal verification salah satunya,
+
+79
+00:03:27,939 --> 00:03:30,659
+yang paling ketat dan paling banyak usahanya.
+
+80
+00:03:31,389 --> 00:03:32,830
+Jadi, mulai dari mana?
+
+81
+00:03:33,330 --> 00:03:36,110
+Untuk kode sehari-hari, pakai pemeriksa tipe,
+
+82
+00:03:36,469 --> 00:03:37,969
+review, dan unit test.
+
+83
+00:03:38,409 --> 00:03:40,830
+Untuk hitungan uang, tambahkan fast-check.
+
+84
+00:03:41,210 --> 00:03:43,389
+Kalau salah sedikit saja akibatnya besar,
+
+85
+00:03:43,870 --> 00:03:45,849
+baru pertimbangkan formal verification.
+
+86
+00:03:46,430 --> 00:03:48,909
+Kalau mau ingat satu hal saja, ingat ini.
+
+87
+00:03:49,370 --> 00:03:50,449
+Tes mencoba contoh.
+
+88
+00:03:50,789 --> 00:03:53,030
+Formal verification membuktikan aturan.

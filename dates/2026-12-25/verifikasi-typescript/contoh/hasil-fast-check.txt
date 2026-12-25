@@ -1,0 +1,7 @@
+   × versi awal: tidak pernah negatif 10ms
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+Error: Property failed after 1 tests
+Counterexample: [0,1]
+ ❯ throwError node_modules/fast-check/lib/fast-check.js:1055:9
+Caused by: Error: Property failed by returning false
+      Tests  1 failed | 1 passed (2)

@@ -1,0 +1,12 @@
+Harga.dfy(4,8): Error: a postcondition could not be proved on this return path
+  |
+4 |   harga - diskon
+  |         ^
+
+Harga.dfy(2,36): Related location: this is the postcondition that could not be proved
+  |
+2 |   ensures HargaAkhir(harga, diskon) >= 0
+  |                                     ^^
+
+
+Dafny program verifier finished with 0 verified, 1 error
